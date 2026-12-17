@@ -1,0 +1,262 @@
+{
+  "id": 147,
+  "type": "transactional",
+  "cluster": "brand-and-model-reviews",
+  "slug": "worx-landroid-wr147-wr155-review",
+  "primaryKeyword": "worx landroid wr147 wr155 review",
+  "secondaryKeywords": [
+    "worx landroid wr147 wr155 review amazon",
+    "worx landroid m wr147",
+    "worx landroid l wr155",
+    "modular wire review comparison"
+  ],
+  "title": "Worx Landroid M WR147 & L WR155 Review: Modular Wire Value",
+  "metaDescription": "Analyzing Worx's modular boundary-wire mowers: Cut-to-Edge offset disc, PowerShare 20V batteries, add-on ACS/Off-Limits cost, and comparison vs Husqvarna 115H.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Modular Wire Review",
+  "directAnswer": "For most quarter-acre US yards, the Worx Landroid M WR147 delivers the strongest 5-year value when paired with an optional ACS ultrasonic module, while the Worx Landroid L WR155 wins for half-acre properties needing a 6.0Ah PowerShare pack. Compared with a $65/visit US mowing crew ($7,800 over five years), either Landroid saves roughly $6,100–$6,450 while keeping electricity under $16/year.",
+  "keyTakeaways": [
+    "WR147, WR155, and WR165 cut from 1.5\" to 3.5\", fitting Tall Fescue better than Gardena's 0.8\"–2.0\" deck.",
+    "Worx models climb 35% (20°) slopes, outperforming the Husqvarna 115H's 30% interior and 15% edge limits.",
+    "At $0.16/kWh, a WR147 uses ~68 kWh/year ($10.88), while a WR155 consumes ~98 kWh/year ($15.68).",
+    "Versus a $65/visit US lawn crew ($1,560/year), a $950 WR147 breaks even in roughly 7.5 mowing months."
+  ],
+  "comparisonTable": {
+    "caption": "2026 Worx Landroid & Wire-Guided Rival Specifications Comparison",
+    "headers": [
+      "Model",
+      "Capacity/Fit",
+      "Nav Tech or Build",
+      "Max Slope or Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Worx Landroid M WR147",
+        "0.25 acre (10,890 sq ft)",
+        "AIA wire + Wi-Fi + modular ACS bay",
+        "35% (20°) / 1.5\"–3.5\" cut",
+        "$899–$1,099"
+      ],
+      [
+        "Worx Landroid L WR155",
+        "0.50 acre (21,780 sq ft)",
+        "AIA wire + Wi-Fi + 6.0Ah PowerShare",
+        "35% (20°) / 1.5\"–3.5\" cut",
+        "$1,199–$1,499"
+      ],
+      [
+        "Worx Landroid S WR165",
+        "0.125 acre (5,445 sq ft)",
+        "AIA wire + Wi-Fi + 2.0Ah PowerShare",
+        "35% (20°) / 1.5\"–3.5\" cut",
+        "$699–$899"
+      ],
+      [
+        "Husqvarna Automower 115H (4G)",
+        "0.40 acre (17,424 sq ft)",
+        "Guide + boundary wire + 4G cellular",
+        "30% (17°) / 2.0\"–3.6\" cut",
+        "$599–$799"
+      ],
+      [
+        "Gardena Sileno City",
+        "0.125 acre (5,400 sq ft)",
+        "Guide wire + CorridorCut + Bluetooth",
+        "35% (19°) / 0.8\"–2.0\" cut",
+        "$599–$799"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "WR147 ($999) + ACS ($160) + Find My Landroid ($220) = $1,379, exceeding a Husqvarna 115H (4G) by ~$680.",
+        "title": "TCO Checkpoint: When Modular Costs More"
+      },
+      "heading": "Modular Sensor Add-Ons vs. Factory 4G: True Installed Cost",
+      "id": "modular-add-ons-vs-factory-4g-math",
+      "paragraphs": [
+        "Worx prices the Landroid M WR147 and L WR155 on a modular hardware model: you buy the core boundary-wire chassis first, then snap in accessories only if your lot requires them. On open rectangular lawns free of scattered trees or toys, running the stock WR147 saves $160–$380 upfront. Complex yards, however, quickly expand the add-on ledger. Installing WA0860 ACS ultrasonic eyes ($160) stops repeated bumper impacts against trunks, while WA0863 Off-Limits strips ($140) isolate mulch beds without re-splicing perimeter wire.",
+        "If you want cellular theft alerts, adding WA0862 Find My Landroid ($220) pushes a WR147 past $1,250—nearly double a Husqvarna Automower 115H (4G) that ships with 4G and a guide wire installed. Price every needed module upfront."
+      ]
+    },
+    {
+      "bullets": [
+        "0.75mm double-edged razor blades: swap every 6 weeks (~$15/year)",
+        "PowerShare Li-Ion pack: 800-cycle lifespan (~4 years before $85–$115 swap)"
+      ],
+      "heading": "AIA Boundary Routing, Slope Traction, and 5-Year US Energy Math",
+      "id": "boundary-wire-physics-and-5-year-us-kwh",
+      "paragraphs": [
+        "Unlike Husqvarna and Gardena models that return down a center guide wire, Worx Landroid units follow the perimeter wire counterclockwise back to base. Because Worx offsets its cutting disc right to the outer wheel line, Cut-to-Edge passes trim within an inch of sidewalks, halving weekly string-trimmer chores. On soft spring soil, repeated wheel-on-wire return trips can compress a faint track unless you enable random-distance offset return in the app.",
+        "Electricity barely registers on US utility bills. At the $0.16/kWh national average (ranging from $0.12/kWh in Texas to $0.32/kWh in California), a WR147 using 68 kWh/year costs $10.88 annually ($54.40 over five years). Even a half-acre WR155 at 98 kWh/year adds just $15.68/year."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Worx uses the same 20V PowerShare slide interface across the WR165, WR147, and WR155. Dropping a 6.0Ah (120Wh) pack into a WR147 extends single-charge mowing from roughly 90 minutes to over 135 minutes, though recharge times lengthen slightly on the standard charger and app acreage limits remain fixed.",
+      "question": "Can I swap a 6.0Ah PowerShare battery into the Worx Landroid M WR147?"
+    },
+    {
+      "answer": "Yes, because the WR147, WR155, and WR165 navigate via an electromagnetic 18-gauge perimeter wire rather than RTK satellite signals. Heavy oak or pine canopy never interrupts mowing paths or boundary tracking. You only need reliable 2.4GHz Wi-Fi near the dock for firmware updates and rain-delay syncing.",
+      "question": "Do Worx Landroid mowers work under dense tree canopy where GPS robots struggle?"
+    },
+    {
+      "answer": "Under normal US turf conditions, flip or replace the three 0.75mm razor blades every 5 to 7 weeks—about four to five sets per 30-week season. A 30-pack of stainless blades and screws costs roughly $15–$18 on Amazon, keeping annual blade costs below a single rotary blade sharpening.",
+      "question": "How often do Worx Landroid WR147 and WR155 blades need replacing?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mammotion-luba-rtk-relocation-and-map-shift-rules",
+    "segway-navimow-x3-series-review",
+    "segway-navimow-h1500n-h3000n-vf-review",
+    "best-robot-lawn-mowers-1-acre-large-yards"
+  ],
+  "amazonBrandsModels": [
+    "Worx Landroid M WR147",
+    "Worx Landroid L WR155",
+    "Worx Landroid S WR165",
+    "Husqvarna Automower 115H (4G)",
+    "Gardena Sileno City"
+  ],
+  "products": [
+    {
+      "badge": "Best Quarter-Acre Value",
+      "bestFor": "Suburban 0.15–0.25 acre yards wanting modular upgrades",
+      "brand": "Worx",
+      "cons": [
+        "Stock rear treads can spin on damp clay near tight corners",
+        "Perimeter-wire return routing creates faint wear tracks along edges"
+      ],
+      "cuttingHeight": "1.5\" – 3.5\" (manual dial)",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid M WR147",
+      "navigationTech": "Boundary wire + AIA algorithm + Wi-Fi",
+      "priceTier": "$899–$1,099",
+      "pros": [
+        "Cut-to-Edge offset blade trims within 1 inch of borders",
+        "Modular bays add ACS obstacle avoidance or Off-Limits strips later",
+        "Swappable 20V 4.0Ah PowerShare battery fits Worx cordless tools"
+      ],
+      "queryES": "Worx Landroid M WR147 robot cortacesped",
+      "queryUS": "Worx Landroid M WR147 robotic lawn mower",
+      "rivalComparison": "Compared with the Husqvarna Automower 115H (4G), the WR147 trims closer to patio edges and climbs steeper 35% interior slopes, whereas the 115H includes factory 4G cellular tracking and a dedicated guide wire that cuts boundary-following lawn ruts.",
+      "summary": "Built around a 20V 4.0Ah (80Wh) PowerShare battery and an offset 7.5-inch three-blade Cut-to-Edge disc, the Worx Landroid M WR147 hits the sweet spot for quarter-acre US lawns. Its 1.5\"–3.5\" cutting range handles Tall Fescue, Ryegrass, and St. Augustine without scalping crowns. Rather than charging upfront for sensors every yard doesn't need, Worx includes plug-and-play bays for the WA0860 ACS obstacle module ($160) and WA0862 cellular tracker ($220). Over five US seasons, electricity averages $54 total ($0.16/kWh), while 0.75mm replacement blades add roughly $65 across 1,500 operating hours.",
+      "yardCapacity": "0.25 acre (10,890 sq ft)"
+    },
+    {
+      "badge": "Best Half-Acre PowerShare Pick",
+      "bestFor": "Complex 0.30–0.50 acre lawns with tool-shared PowerShare batteries",
+      "brand": "Worx",
+      "cons": [
+        "Lacks a center guide wire, slowing long-distance dock returns",
+        "Adding ACS and RadioLink modules pushes total cost near $1,700"
+      ],
+      "cuttingHeight": "1.5\" – 3.5\" (manual dial)",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid L WR155",
+      "navigationTech": "Boundary wire + AIA algorithm + Wi-Fi",
+      "priceTier": "$1,199–$1,499",
+      "pros": [
+        "120Wh 6.0Ah battery sustains long 2-hour mowing cycles",
+        "Floating deck adapts to divots without scalping turf crowns",
+        "8-inch cutting swath clears 0.50-acre zones faster than WR147"
+      ],
+      "queryES": "Worx Landroid L WR155 robot cortacesped 2000m2",
+      "queryUS": "Worx Landroid L WR155 1/2 acre robotic mower",
+      "rivalComparison": "Against the Worx Landroid M WR147, the WR155 adds a 50% larger 6.0Ah battery, a wider 8-inch deck, and a floating blade guard that handles bumpy turf better, justifying its $300–$400 premium once a yard exceeds 12,000 square feet.",
+      "summary": "Stepping up to a 20V 6.0Ah (120Wh) PowerShare battery and an 8-inch floating cutting disc, the Worx Landroid L WR155 covers up to 21,780 square feet on a single boundary loop. Its brushless motors deliver roughly 120 minutes of runtime per charge, trimming daily dock trips on half-acre Kentucky Bluegrass or Zoysia properties. The floating deck tracks minor turf undulations to prevent scalping, while modular ports accept Worx's WA0864 RadioLink when router Wi-Fi fades past 150 feet. Five-year operating expenses stay modest: ~$78 in US electricity, $85 in blades, and one $115 battery refresh.",
+      "yardCapacity": "0.50 acre (21,780 sq ft)"
+    },
+    {
+      "badge": "Best Compact Starter",
+      "bestFor": "Townhouse and small suburban turf plots under 5,000 sq ft",
+      "brand": "Worx",
+      "cons": [
+        "Stock 2.0Ah battery requires frequent recharges on thick grass",
+        "Lighter 18-lb rear axle loses traction faster on wet pine needles"
+      ],
+      "cuttingHeight": "1.5\" – 3.5\" (manual dial)",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid S WR165",
+      "navigationTech": "Boundary wire + AIA algorithm + Wi-Fi",
+      "priceTier": "$699–$899",
+      "pros": [
+        "3.5-inch max height supports northern cool-season turf health",
+        "Narrow chassis navigates tight 36-inch gates and pathways",
+        "Accepts higher-capacity 4.0Ah PowerShare packs for longer runs"
+      ],
+      "queryES": "Worx Landroid S WR165 robot cortacesped 500m2",
+      "queryUS": "Worx Landroid S WR165 1/8 acre robotic mower",
+      "rivalComparison": "Next to the Gardena Sileno City, the WR165 raises max cutting height from 2.0 inches to 3.5 inches for northern Tall Fescue and supports add-on ultrasonic obstacle sensing, though Gardena runs noticeably quieter at 57 dBA.",
+      "summary": "The Worx Landroid S WR165 packs the same 1.5\"–3.5\" cutting height and 35% slope capability as larger Landroids into an 18-pound chassis powered by a 20V 2.0Ah (40Wh) battery. Built for fenced 1/8-acre lots, its compact frame clears 36-inch side gates that block wider mowers. Owners can drop in a spare 4.0Ah PowerShare pack for double runtime without swapping docks. Across five years on a 4,500-square-foot lawn, electricity averages $36 total ($0.16/kWh), and annual blades stay under $14, easily beating a $45/visit push-mow service.",
+      "yardCapacity": "0.125 acre (5,445 sq ft)"
+    },
+    {
+      "badge": "Best Guide-Wire & 4G Value",
+      "bestFor": "High-cut cool-season lawns up to 0.4 acre needing 4G theft alerts",
+      "brand": "Husqvarna",
+      "cons": [
+        "15% slope cap along boundary wire limits steep hillside edges",
+        "No ultrasonic obstacle add-on; relies on physical bumper contact"
+      ],
+      "cuttingHeight": "2.0\" – 3.6\" (high-cut dial)",
+      "maxSlope": "30% (17°) interior / 15% edge",
+      "name": "Husqvarna Automower 115H (4G)",
+      "navigationTech": "Boundary + guide wire + 4G cellular",
+      "priceTier": "$599–$799",
+      "pros": [
+        "Included 4G cellular app control and theft tracking at no add-on cost",
+        "Dedicated guide wire prevents perimeter wheel ruts and speeds docking",
+        "2.0\"–3.6\" high-cut range suits thick US cool-season turf"
+      ],
+      "queryES": "Husqvarna Automower 115H 4G robot cortacesped",
+      "queryUS": "Husqvarna Automower 115H 4G robotic lawn mower",
+      "rivalComparison": "Against the Worx Landroid M WR147 and L WR155, the Automower 115H (4G) wins on price, guide-wire navigation, and factory 4G geofencing, though Worx climbs steeper 35% slopes, edges closer to borders, and uses tool-shared 20V batteries.",
+      "summary": "Husqvarna's Automower 115H (4G) undercuts most mid-size robots on Amazon street price while including a true center guide wire and 4G cellular control out of the box. Its 2.0\"–3.6\" high-cut deck protects Tall Fescue and St. Augustine root moisture during summer dry spells, and the 8.7-inch disc operates at a quiet 60 dBA. Though its 18V 2.0Ah pack runs shorter 60-minute cycles than the WR155, the guide wire prevents perimeter ruts and halves dock-return times. Five-year US ownership totals roughly $920–$1,100 including blades and one battery replacement.",
+      "yardCapacity": "0.40 acre (17,424 sq ft)"
+    },
+    {
+      "badge": "Best Low-Noise Warm-Season Pick",
+      "bestFor": "Compact warm-season Bermuda or Zoysia yards needing silent operation",
+      "brand": "Gardena",
+      "cons": [
+        "2.0-inch maximum cutting height scalps Tall Fescue and St. Augustine",
+        "Standard US version lacks Wi-Fi and cellular remote connectivity"
+      ],
+      "cuttingHeight": "0.8\" – 2.0\" (manual dial)",
+      "maxSlope": "35% (19°)",
+      "name": "Gardena Sileno City",
+      "navigationTech": "Boundary + guide wire + Bluetooth",
+      "priceTier": "$599–$799",
+      "pros": [
+        "57 dBA acoustic rating runs safely overnight near bedroom windows",
+        "CorridorCut and guide wire master 24-inch side passages cleanly",
+        "Washable IPX5 underside lets you rinse clippings with a garden hose"
+      ],
+      "queryES": "Gardena Sileno City robot cortacesped silencioso",
+      "queryUS": "Gardena Sileno City 5400 sq ft robotic lawn mower",
+      "rivalComparison": "Compared with the Worx Landroid S WR165, the Gardena Sileno City offers superior guide-wire corridor tracking, frost sensing, and a 57 dBA noise floor, but loses Wi-Fi app access and tops out at a 2.0-inch cut.",
+      "summary": "Engineered by Husqvarna Group for tight urban yards up to 5,400 square feet, the Gardena Sileno City pairs a 57 dBA brushless drive with CorridorCut navigation for narrow 24-inch alleys. Its frost sensor pauses early schedules near freezing to prevent tearing dormant turf. However, US shoppers must check deck height: the ceiling stops at 2.0 inches, suiting Bermuda or short Zoysia in Texas and Florida while scalping northern Fescue. Standard US trims rely on 33-foot Bluetooth instead of Wi-Fi, keeping five-year energy costs near $35 total.",
+      "yardCapacity": "0.125 acre (5,400 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Size Your Yard, Turf Height, and 5-Year Budget",
+    "paragraphs": [
+      "Start by measuring net mowable grass—subtracting your house footprint, driveway, and mulch beds—then buy at least 20% capacity headroom above that square footage. A 0.23-acre property with 9,200 square feet of grass runs comfortably on the Worx Landroid M WR147 (0.25-acre cap), whereas 14,000 square feet of turf requires stepping up to the Husqvarna 115H (4G) or Worx Landroid L WR155 so cycles finish before evening dew settles.",
+      "Next, match deck height to your regional grass species. Cool-season Tall Fescue and Kentucky Bluegrass across the Midwest and Northeast thrive between 3.0 and 3.5 inches to shade out crabgrass, favoring the WR147, WR155, WR165, and Husqvarna 115H. Warm-season Bermuda and Zoysia lawns in the Sunbelt prefer 1.0 to 2.0 inches, where the Gardena Sileno City excels. Also check perimeter slopes: if edges exceed 15%, pick a Worx 35%-rated chassis over the 115H.",
+      "Finally, budget five-year upkeep alongside purchase price. Expect $75–$90 for 0.75mm replacement blades, $15 for waterproof gel wire splices after aerator nicks, $55–$80 in US electricity, and one battery swap around year four ($85–$115). Compared against $7,800 in five-year US mowing bills ($65/visit × 24 annual cuts), total robotic ownership stays under $1,350."
+    ]
+  },
+  "wordCount": 1851,
+  "readTimeMinutes": 9
+}

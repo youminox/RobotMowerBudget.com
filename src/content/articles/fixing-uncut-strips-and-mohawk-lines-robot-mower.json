@@ -1,0 +1,163 @@
+{
+  "id": 174,
+  "type": "informational",
+  "cluster": "maintenance-and-troubleshooting",
+  "slug": "fixing-uncut-strips-and-mohawk-lines-robot-mower",
+  "primaryKeyword": "why does my robot lawn mower leave uncut strips of grass",
+  "secondaryKeywords": [
+    "why does my robot lawn mower leave uncut strips of grass guide",
+    "cut quality fixes robot mower",
+    "us residential lawn automation",
+    "segway navimow i110n"
+  ],
+  "title": "Why Your Robot Mower Leaves Uncut Strips or 'Mohawk' Lines",
+  "metaDescription": "Solve missed grass ribbons caused by low overlap settings, bent dull blades, wheel drift on side hills, or overly spaced weekly schedules.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Cut Quality Fixes",
+  "directAnswer": "A robot lawn mower leaves uncut strips or \"mohawk\" lines because of wheel slip on slopes above 20% (11.3°), GPS/RTK multipath drift exceeding 1.5 inches, dull 0.6mm–0.75mm blades folding tough tall fescue, or wide path spacing. Tightening lane overlap by 15%–20% and replacing blades every 4–6 weeks ($0.65/blade) eliminates missed strips for under $0.08/day in electricity.",
+  "keyTakeaways": [
+    "Excessive lane spacing causes most parallel mohawk lines; increasing overlap to 2.0–2.5 inches closes systematic gaps.",
+    "RTK canopy multipath shifts tracks 2–6 inches under oaks or eaves, requiring antenna relocation or vision-assisted mapping.",
+    "Dull 0.6mm–0.75mm blades bend thick St. Augustine or tall fescue; fresh sets every 150 hours cost $18–$32/year.",
+    "Adding a weekly cross-cut pass uses 0.09–0.16 kWh ($0.02 at $0.16/kWh), beating $65–$95 lawn crew visits."
+  ],
+  "comparisonTable": {
+    "caption": "Uncut Strip Causes and US Fix Costs",
+    "headers": [
+      "Root Cause",
+      "Turf Symptom",
+      "Affected Models",
+      "Engineering Fix",
+      "Annual Cost"
+    ],
+    "rows": [
+      [
+        "RTK Signal Drift",
+        "Wavy 2–6 in. bands near walls/trees",
+        "Segway Navimow i110N, LUBA 2 AWD 3000",
+        "Move antenna to open sky; enable vision assist",
+        "$0 or $35 mount"
+      ],
+      [
+        "Slope Wheel Slip",
+        "Diagonal ridges over 20% (11.3°) grade",
+        "2WD units on damp clay turf",
+        "Mow dry afternoons; add stainless cleats",
+        "$25–$45 cleats"
+      ],
+      [
+        "Wide Lane Spacing",
+        "Parallel 1–3 in. ridges on flat turf",
+        "Systematic planners in speed mode",
+        "Raise overlap 15%–20%; rotate cut 45°–90°",
+        "+$2.50/yr kWh"
+      ],
+      [
+        "Dull Razor Blades",
+        "Shredded grass strips down disk center",
+        "0.6mm–0.9mm pivoting blade disks",
+        "Install 0.75mm titanium blades every 4–6 wks",
+        "$18–$32/yr packs"
+      ],
+      [
+        "Wheel Flattening",
+        "Pressed lines rebounding after 2 hrs",
+        "24–42 lb decks in >3.5 in. grass",
+        "Mow 4–5x weekly (one-third rule)",
+        "+$2–$3.50/yr kWh"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "The Segway Navimow i110N cuts a 7.1-inch swath, while the LUBA 2 AWD 3000 spans 15.7 inches. Set custom path spacing to 75%–80% of blade-tip width rather than chassis width to preserve overlap on turns.",
+        "title": "Deck-to-Track Calibration Check"
+      },
+      "heading": "How RTK Multipath Drift and Lane Spacing Create Parallel Mohawk Ridges",
+      "id": "rtk-drift-and-systematic-lane-gaps",
+      "paragraphs": [
+        "Unlike older boundary-wire robots that bounce randomly, systematic mowers drive laser-straight parallel tracks—making tiny tracking errors immediately obvious. When an RTK-and-vision mower like the Segway Navimow i110N or a dual-disk Mammotion LUBA 2 AWD 3000 passes beside brick chimneys, metal sheds, or dense oak canopies, satellite signals bounce off vertical surfaces. That multipath reflection introduces 1.5 to 6.0 inches of lateral drift, pushing adjacent passes apart and leaving untouched ribbons between wheel tracks.",
+        "Default efficiency settings compound this gap on 0.25- to 0.75-acre US residential lots. Apps often ship with barely 1.0 inch of lane overlap to maximize rated acres per charge. Narrowing path spacing by 15%–20% and alternating mowing angles by 45° or 90° weekly erases parallel mohawks without hardware upgrades."
+      ]
+    },
+    {
+      "bullets": [
+        "Delay morning timers past 10:30 AM so dew evaporates off waxy tall fescue blades.",
+        "Bolt stainless traction cleats ($25–$45) onto 2WD hubs for slopes exceeding 20% (11.3°).",
+        "Scrub compacted wet clippings out of rear tire tread lugs every 14 days.",
+        "Verify floating-deck suspension movement before cutting above 3.0 inches on bumpy lawns."
+      ],
+      "heading": "Wheel Slip and Why Slopes Above 20% Trigger Diagonal Missed Stripes",
+      "id": "wheel-slip-and-slope-traction-loss",
+      "paragraphs": [
+        "Even with accurate GNSS coordinates, tire slip knocks a lightweight robot off its target heading. On dewy morning Kentucky bluegrass or damp clay subsoils, 2WD mowers climbing grades between 18% (10.2°) and 30% (16.7°) lose rear lateral grip. The uphill wheel tracks straight while the downhill drive hub slips, yawing the cutting disk 3° to 8° and carving widening wedge-shaped mohawks across slopes.",
+        "Undulating tree roots and lawn crowns also tip rigid chassis laterally, lifting blades from a 2.5-inch setting to 3.6 inches over localized dips. Shifting schedules into dry 1:00 PM–5:00 PM windows restores tire bite, while all-wheel-drive models like the LUBA 2 AWD 3000 hold straight lines up to 80% (38.6°) slopes."
+      ]
+    },
+    {
+      "heading": "Blade Thickness, Tip Speed, and Why Grass Folds Instead of Shearing",
+      "id": "blade-dullness-and-turf-bending-physics",
+      "paragraphs": [
+        "When homeowners ask why does my robot lawn mower leave uncut strips of grass directly down the center of a pass, blade fatigue is the prime suspect. Robot decks spin lightweight 0.6mm to 0.9mm pivoting razor blades at 2,800 to 3,200 RPM, generating far less rotational inertia than a steel 21-inch gas rotary bar.",
+        "After striking grit, acorn caps, or mulch edges, rounded razor steel folds tough St. Augustine stolons, Bermuda runners, or thick turf-type tall fescue sideways underneath the deck skid plate. Twenty minutes later, pressed blades spring back upright as ragged uncut strips. Replacing 0.75mm titanium-coated blades every 150 operating hours ($18–$32/year) restores crisp shearing and lowers motor load."
+      ]
+    },
+    {
+      "heading": "Wheel-Track Flattening in Tall US Turf and the One-Third Rule",
+      "id": "wheel-track-flattening-and-one-third-rule",
+      "paragraphs": [
+        "Tall fescue (maintained at 3.0–4.0 inches) and dense Zoysia (1.5–2.5 inches) challenge 24- to 42-pound robotic chassis whenever rain delays mowing. Once turf exceeds 4.2 inches, front caster wheels and rear drive treads crush wet grass flat against the soil before the cutting disk passes overhead. Because robotic decks lack strong vacuum lift, flattened tire lines rebound uncut two hours after docking.",
+        "Running frequent micro-mulching schedules—4 to 5 cycles weekly trimming just 0.15 to 0.25 inches per pass—prevents canopy mat-down completely. After spring rainstorms push grass past 4.5 inches, make one initial knock-down pass with a walk-behind mower so your robot stays within the agronomic one-third cutting rule."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Dull blades force brushless cut motors to pull 15%–22% higher amperage through summer grass, heating battery cells. Spending $24/year on sharp 0.75mm blades preserves 1,200+ charge cycles and delays $220–$340 pack replacements.",
+        "title": "5-Year Battery TCO: Sharp Steel Protects Lithium Cells"
+      },
+      "heading": "Budget Math: Corrective Mowing Passes vs. US Lawn Service Visits",
+      "id": "electricity-tco-of-corrective-passes",
+      "paragraphs": [
+        "Many owners adopting US residential lawn automation avoid tighter lane spacing or double cross-cut passes out of concern for electricity costs. On a 0.35-acre suburban lawn (15,246 sq ft), a full cycle draws roughly 85 Wh to 140 Wh from a 4.0Ah–10.0Ah lithium pack. Increasing overlap by 20% plus adding one weekly angled pass uses just 18 to 26 extra kWh over a 28-week US season.",
+        "At the $0.16/kWh national residential average ($0.11/kWh in Washington up to $0.34/kWh in California or Massachusetts), those cut quality fixes add only $2.88 to $8.84 per year. Meanwhile, hiring a commercial US lawn crew at $65 to $95 per visit totals $1,820 to $2,660 annually for the same stripe-free finish."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Replace pivoting 0.6mm–0.9mm razor blades every 4 to 6 weeks, or roughly every 150 mowing hours during peak spring growth. Grit, twigs, and mulch edges quickly round thin steel tips, causing grass to fold rather than shear. Buying bulk 30-packs on Amazon keeps annual blade costs between $18 and $32.",
+      "question": "How often should I replace robot mower blades to stop missed grass strips?"
+    },
+    {
+      "answer": "Yes, most Navimow i110N missed strips clear up via app adjustments before relocating hardware. Increase schedules to four weekly mows, toggle alternating cutting directions in map settings, and confirm the external RTK antenna sits at least 6.5 feet from metal siding or roof eaves that bounce satellite signals.",
+      "question": "Can I fix uncut lines on a Segway Navimow i110N without moving the charging dock?"
+    },
+    {
+      "answer": "A narrow center mohawk on a LUBA 2 AWD 3000 usually stems from path spacing exceeding 11.8 inches on uneven terrain, or heavy damp grass deflecting the dual disks apart. Tightening path spacing to 9.8–10.6 inches and installing fresh 0.75mm blades eliminates center strips cleanly.",
+      "question": "Why does my Mammotion LUBA 2 AWD 3000 leave a center line on slopes?"
+    },
+    {
+      "answer": "Adding one full cross-hatch corrective pass each week consumes roughly 0.65 to 1.05 kWh per month on a third-acre lawn. At the $0.16/kWh US average, that adds $0.10 to $0.17 monthly—or under $0.36 per month even in high-rate utility states like California or Connecticut at $0.34/kWh.",
+      "question": "How much extra electricity does a weekly cross-cut pass cost in the US?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-robot-mower-fails-to-dock-or-misses-charging-contacts",
+    "pet-safety-dog-waste-avoidance-and-kids-yard-rules",
+    "hoa-rules-noise-ordinances-and-neighbor-etiquette",
+    "how-to-build-flush-mowing-strip-eliminate-trimming"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i110N",
+    "Mammotion LUBA 2 AWD 3000"
+  ],
+  "wordCount": 1255,
+  "readTimeMinutes": 6
+}

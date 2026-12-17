@@ -1,0 +1,151 @@
+{
+  "id": 152,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "robot-mowers-and-pop-up-sprinkler-heads-irrigation-setup",
+  "primaryKeyword": "will a robot lawn mower damage pop up sprinkler heads",
+  "secondaryKeywords": [
+    "will a robot lawn mower damage pop up sprinkler heads guide",
+    "irrigation compatibility robot mower",
+    "us residential lawn automation",
+    "segway navimow i110n"
+  ],
+  "title": "Pop-Up Sprinkler Heads & Robot Mowers: Zero-Damage Rules",
+  "metaDescription": "Why flush retracted rotors are safe, when tilted sprinkler heads get sliced, and how to offset irrigation schedules 3 hours before mowing starts.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Irrigation Compatibility",
+  "directAnswer": "No, a robot lawn mower will not damage properly installed pop-up sprinkler heads when caps sit flush and runtimes never overlap. Standard US spray and rotor heads retract within 0.25 inches of soil grade, easily clearing a mower's 2.0 to 3.6-inch deck. Impacts only happen when risers stay popped up or frost heave lifts caps past 1.0 inch.",
+  "keyTakeaways": [
+    "Separate schedules by 2+ hours: irrigate 4:00-6:30 AM and start mowing after 8:30 AM.",
+    "Keep retracted caps within 0.0 to +0.25 inches of soil; reset heads above 0.5 inches.",
+    "Set 2.5-3.5 inch cut heights on a Segway Navimow i110N or Husqvarna Automower 430XH.",
+    "Preventing two $135 rotor repairs protects your $1.60-$3.20/month ($0.16/kWh) automated mowing savings."
+  ],
+  "comparisonTable": {
+    "caption": "Sprinkler Head Clearance, Impact Risk, and US Repair Costs",
+    "headers": [
+      "Sprinkler Condition",
+      "Height vs. Soil",
+      "2.5\"-3.5\" Cut Risk",
+      "US Repair Cost"
+    ],
+    "rows": [
+      [
+        "Flush Retracted Head",
+        "0.0\" to +0.25\"",
+        "None; clears deck",
+        "$0 (spring check)"
+      ],
+      [
+        "Frost-Heaved Head",
+        "+0.75\" to +1.5\"",
+        "Moderate if scalped",
+        "$12 DIY / $95 pro"
+      ],
+      [
+        "Active 4\"-6\" Riser",
+        "+4.0\" to +6.0\"",
+        "Severe; breaks nozzle",
+        "$35 DIY / $135-$190 pro"
+      ],
+      [
+        "Flush Valve-Box Lid",
+        "0.0\" to +0.25\"",
+        "Low; fix warped lids",
+        "$18-$28 lid swap"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Cutting tall fescue or St. Augustine at 2.75-3.25 inches deepens turf roots by 20% and maintains at least 2.5 inches of vertical clearance over every retracted nozzle.",
+        "title": "Agronomy Note: Height-of-Cut Buffer"
+      },
+      "heading": "Mechanical Clearance: Why Flush Heads Survive Spinning Razor Blades",
+      "id": "sprinkler-clearance-and-blade-physics",
+      "paragraphs": [
+        "Pop-up spray bodies and gear-drive rotors drop flush with the rootzone once irrigation pressure falls below 5 to 8 PSI. Because residential US mowers like the Segway Navimow i110N and Husqvarna Automower 430XH cut between 2.0 and 3.6 inches high, their recessed blade discs glide comfortably above properly seated PVC caps without touching wiper seals.",
+        "Even minor contact differs dramatically from a 21-inch gas rotary deck. Rather than a heavy steel bar spinning at 3,200 RPM with massive kinetic inertia, robotic mowers use three to six pivoting 0.6mm to 0.75mm razor blades. When a lightweight blade strikes hard ABS plastic, it pivots backward on its screw, absorbing impact before cracking a nozzle."
+      ]
+    },
+    {
+      "bullets": [
+        "Run a 2-minute spring zone test to catch gritty wiper seals blocking full retraction.",
+        "Lower heads sitting above +0.5 inches using flexible swing pipe to prevent cracked PVC.",
+        "Check valve-box lids quarterly; warped covers on 25% slopes can chip 0.6mm blades."
+      ],
+      "heading": "The Three Failure Modes That Actually Shear Pop-Up Risers",
+      "id": "three-failure-modes-that-break-sprinklers",
+      "paragraphs": [
+        "When homeowners report shredded sprinkler nozzles, overlapping schedules—not standard mowing height—are almost always responsible. A 4-inch or 6-inch pop-up riser extends directly into the 2.0 to 3.6-inch blade plane whenever a zone runs mid-day. Even at 1.3 feet per second, a mower crossing an active head can crack turrets, strip rotor gears, or snap blades.",
+        "Elevation creep causes the remaining field failures. Winter freeze-thaw cycles in USDA Zones 4 through 7 lift shallow heads 0.75 to 1.5 inches above soil grade, while sand trapped inside worn wiper seals keeps stems partially extended. Once a cap sits over 1.0 inch proud, low 1.2-inch cuts or wheel ruts invite repeated blade strikes."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Do not stake boundary-wire islands around flush heads on an Automower 430XH. Islands leave 16-inch unmowed rings requiring weekly trimming; resetting three proud heads takes 30 minutes and $12.",
+        "title": "Budget Tip: Skip Unnecessary Wire Islands"
+      },
+      "heading": "Zero-Overlap Scheduling and Smart Irrigation Interlocks",
+      "id": "zero-overlap-scheduling-and-interlocks",
+      "paragraphs": [
+        "Eliminating riser strikes costs zero hardware dollars when irrigation and mowing stay locked in separate time windows. Run watering zones between 4:00 AM and 6:30 AM, which curbs midday evaporation and limits fungal leaf-wetness across humid US summers. Delay mower departure until at least 8:30 AM so every zone depressurizes, drains, and retracts below turf grade.",
+        "Cloud-connected controls prevent surprises during heat waves or overseeding cycles. Link a smart Wi-Fi irrigation controller with your mower app's rain-delay schedule so neither machine runs blindly after storms. If you trigger manual midday watering for new seed, tap pause in your Segway Navimow or Automower app first so the chassis stays docked until risers drop."
+      ]
+    },
+    {
+      "bullets": [
+        "Segway Navimow i110N (0.25 acre, 30% slope): Draw virtual exclusions around temporary overseeding sprinklers.",
+        "Husqvarna Automower 430XH (0.8 acre, 45% slope): Lock 4:00-6:30 AM watering and <=0.25-inch caps.",
+        "Both models: Swap nicked blades every 4-6 weeks ($15-$25/year) to avoid shredded grass tips."
+      ],
+      "heading": "Segway Navimow i110N vs. Husqvarna Automower 430XH Around Irrigation",
+      "id": "segway-navimow-i110n-vs-automower-430xh",
+      "paragraphs": [
+        "Sensor architecture determines how your mower reacts if a sprinkler extends unexpectedly. The wire-free Segway Navimow i110N ($999-$1,299) pairs RTK satellite positioning with its VisionFence RGB camera to spot extended 4-inch risers or water sprays in daylight and steer around them. During overseeding weeks, you can also draw quick 18-inch virtual no-go zones inside the app.",
+        "By contrast, the Husqvarna Automower 430XH ($2,199-$2,499) uses buried boundary wire and physical bump sensors rather than obstacle cameras, making strict 4:00-6:30 AM irrigation lockouts mandatory. Its 45% (24-degree) slope traction and wide 2.0 to 3.6-inch high-cut deck handle uneven valve aprons and damp perimeter swales without wheel spin that would otherwise rut soil over shallow lines."
+      ]
+    },
+    {
+      "heading": "Sprinkler Repair Economics and 5-Year Automated Mowing TCO",
+      "id": "irrigation-repair-tco-and-electricity",
+      "paragraphs": [
+        "Protecting underground irrigation safeguards the financial case for robotic lawn care. US mowing services average $55 to $95 per weekly cut—$1,540 to $2,660 over a 28-week season, or $7,700 to $13,300 across five years. By comparison, a Segway Navimow i110N draws 10 to 14 kWh monthly, costing $1.60 to $2.24 per month at the $0.16/kWh US average ($2.70-$4.75 in $0.30+/kWh states).",
+        "Even a larger Husqvarna Automower 430XH uses just 15 to 20 kWh monthly ($2.40-$3.20/month at $0.16/kWh), plus $20 annually for blades. Including one $220 battery replacement in Year 4 keeps 5-year operating expenses under $400. Avoiding two $135 irrigation tech calls per year for sheared gear-drive rotors preserves more than $5,500 in net 5-year homeowner savings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, provided the cap retracts within 0.0 to 0.25 inches of soil grade and your mower cuts at 2.0 inches or higher. At that height, the recessed blade disc clears the cap completely. Just check heads every spring so winter frost heave never pushes plastic nozzles into the cutting zone.",
+      "question": "Can a robot lawn mower cut right over flush pop-up sprinkler heads safely?"
+    },
+    {
+      "answer": "An extended 4-inch or 6-inch riser sits squarely inside the 2.0 to 3.6-inch blade path. Impact typically snaps one or two 0.6mm-0.75mm razor blades ($1-$2), scuffs or cracks the ABS turret cap ($18-$35 DIY), and can strip internal rotor gears, costing $95 to $190 for a professional replacement.",
+      "question": "What happens if my robot mower hits a sprinkler while the zone is running?"
+    },
+    {
+      "answer": "No—wiring individual islands around flush heads creates dozens of 16-inch unmowed turf rings that demand weekly string trimming. Instead, spend 30 minutes lowering any high-set head with flexible 1/2-inch swing pipe so it sits flush with grade, and reserve islands strictly for protruding stone borders or exposed tree roots.",
+      "question": "Should I install boundary-wire islands around every pop-up sprinkler head in my yard?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-install-guide-wire-husqvarna-gardena",
+    "how-to-create-perimeter-wire-islands-around-trees-beds",
+    "extending-outdoor-wifi-mesh-coverage-for-robot-mower",
+    "dreame-roboticmower-a1-pro-a2-review"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i110N",
+    "Husqvarna Automower 430XH"
+  ],
+  "wordCount": 1123,
+  "readTimeMinutes": 5
+}

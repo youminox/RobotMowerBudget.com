@@ -1,0 +1,164 @@
+{
+  "id": 39,
+  "type": "informational",
+  "cluster": "maintenance-and-troubleshooting",
+  "slug": "fixing-rtk-signal-weak-and-positioning-float-errors",
+  "primaryKeyword": "fix robot mower rtk signal weak positioning float error",
+  "secondaryKeywords": [
+    "fix robot mower rtk signal weak positioning float error guide",
+    "rtk troubleshooting robot mower",
+    "us residential lawn automation",
+    "mammotion rtk l-bracket wall/roof mount"
+  ],
+  "title": "Fixing 'RTK Signal Weak' & 'Positioning Float' Errors Fast",
+  "metaDescription": "Diagnose obstructed base antennas, roof reflection multipath, LoRa link dropouts, and firmware ephemeris glitches without re-mapping your entire yard.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "RTK Troubleshooting",
+  "directAnswer": "To fix a robot mower RTK signal weak or positioning float error, elevate the RTK base station above roof eaves for an unobstructed 120° sky view, keep it 6+ feet from reflective stucco or Low-E glass, and verify at least 12 shared satellites. Adding a $39–$89 roof bracket or 10m extension cable typically restores 1-inch accuracy within 15 minutes.",
+  "keyTakeaways": [
+    "RTK Fix needs 12+ shared L1/L2 satellites and a 120° sky cone; Positioning Float widens error from 0.8 inches to 24+ inches.",
+    "Mounting above eaves via a $39–$49 Mammotion RTK L-Bracket Wall/Roof Mount stops 80%+ of wall-multipath dropouts on 0.25–0.75 acre lots.",
+    "A 2.5W RTK base burns 21.9 kWh/yr ($3.50/yr at $0.16/kWh), far cheaper than one $75–$95 emergency lawn-crew visit.",
+    "Never move a mapped RTK pole even 2 inches without re-syncing; torqued mounts prevent drift and keep 0.6mm–0.9mm blades cutting cleanly."
+  ],
+  "comparisonTable": {
+    "caption": "RTK Fault Modes, Fixes, and US Budget Impact",
+    "headers": [
+      "Fault Mode",
+      "Root Cause",
+      "Trigger Threshold",
+      "Fix & Hardware",
+      "Cost / Annual kWh"
+    ],
+    "rows": [
+      [
+        "RTK Signal Weak",
+        "Eaves blocking 120° sky cone",
+        "<12 shared satellites",
+        "Mammotion RTK L-Bracket Wall/Roof Mount",
+        "$39–$49 + $3.50/yr (22 kWh)"
+      ],
+      [
+        "Positioning Float",
+        "Multipath off stucco or glass",
+        "HDOP >2.0 (>4 in. drift)",
+        "Segway Navimow 10m Antenna Extension Kit",
+        "$69–$89 one-time"
+      ],
+      [
+        "LoRa Link Loss",
+        "915 MHz blocked by brick/hills",
+        "Packet lag >3.0 sec",
+        "Raise base to ridge; add 4G RTK",
+        "$0–$50/yr cellular"
+      ],
+      [
+        "Canopy Stall",
+        "Wet tree leaves blocking GNSS",
+        "<90° sky view >90 sec",
+        "Prune limbs to 8 ft; 3.2 in. cut",
+        "$0 (15 min DIY)"
+      ],
+      [
+        "Map Drift >6 in.",
+        "Shifted pole or loose clamp",
+        "Base shift >1.5 in.",
+        "Torque bolts; run app re-sync",
+        "$0 (saves $75 visit)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Healthy RTK Fix requires 18+ total satellites, 12+ shared satellites, and HDOP below 1.5. If shared count drops under 10 at the dock, relocate the base station first.",
+        "title": "Check Satellite Telemetry First"
+      },
+      "heading": "Why 'RTK Fix' Drops to 'Positioning Float' on US Lots",
+      "id": "rtk-fix-vs-float-diagnostics",
+      "paragraphs": [
+        "Consumer GPS offers 6 to 15 feet of accuracy—far too coarse for guiding a mower along paver edging or 25% (14°) slopes. To achieve 0.8- to 1.2-inch precision in US residential lawn automation, Real-Time Kinematic (RTK) mowers pair an onboard rover with a fixed reference station. Both receivers must track identical L1/L2 satellites while exchanging carrier-phase corrections at 1 Hz.",
+        "When overhangs or siding break integer phase lock, status drops from RTK Fix to Positioning Float. Accuracy degrades to 12–48 inches, triggering an automatic safety pause so 0.6mm–0.9mm spinning blades never cross boundaries. During a 30-minute float stall, active GNSS radios still pull power from the 100 Wh–216 Wh battery pack without mowing one square foot."
+      ]
+    },
+    {
+      "bullets": [
+        "Keep at least 6 feet of clearance from HVAC condensers, metal downspouts, and chain-link fences.",
+        "Plumb the RTK mast strictly vertical; a 5° tilt shifts boundary lines by 1.5–3 inches.",
+        "Secure 10m extension cables with UV zip ties and drip loops at wall entries."
+      ],
+      "heading": "Fixing Multipath and Sky-Cone Obstructions Above the Eaves",
+      "id": "clear-sky-cone-roof-mounting",
+      "paragraphs": [
+        "Ground-stake installations supplied in most boxes trigger the majority of rtk troubleshooting robot mower service tickets. Setting a 3-foot pole beside an exterior wall slices the antenna's 120° sky cone nearly in half. Worse, signals bouncing off vinyl siding, stucco wire lath, metal roofs, or Low-E glass arrive delayed, causing multipath noise that traps the unit in Positioning Float.",
+        "Elevating the reference dome above the roofline solves sky-masking and ground bounce together. On gable fascia, a rigid Mammotion RTK L-Bracket Wall/Roof Mount ($39–$49) clears asphalt shingles and gutters cleanly. When your charging dock sits under a covered patio, adding a Segway Navimow 10m Antenna Extension Kit ($69–$89) extends the antenna 32.8 feet onto an unobstructed upper eave."
+      ]
+    },
+    {
+      "heading": "Stabilizing the 915 MHz Correction Link and Tree-Canopy Corridors",
+      "id": "lora-radio-link-and-canopy-zones",
+      "paragraphs": [
+        "Even with 24 satellites locked overhead, an 'RTK Signal Weak' fault appears if the mower misses base correction packets. Most US units broadcast corrections on the 915 MHz ISM band. While 915 MHz penetrates wood framing better than 2.4 GHz Wi-Fi, brick chimneys, foil sheathing, and steep 35% (19°) terrain ridges can drop links on 0.5–1.0 acre lots.",
+        "Under dense maples or live oaks, onboard vision cameras and inertial measurement units (IMUs) bridge short GNSS dropouts for 15 to 45 feet. Still, narrow shaded side yards exceeding that budget stall mid-pass. Pruning lower limbs to 8 feet widens horizon angles, while setting cut height to 3.0–3.5 inches reduces wheel slip on damp turf so IMU odometry stays accurate."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Investing $57 in a roof bracket and stainless lag screws stops roughly 90% of soffit-related stalls. Skipping just one $75–$95 emergency lawn-crew visit delivers $18–$38 net savings in Year 1.",
+        "title": "Hardware ROI vs. One Crew Visit"
+      },
+      "heading": "The Real kWh, Battery, and TCO Cost of Repeated RTK Halts",
+      "id": "power-kwh-and-tco-cost-of-downtime",
+      "paragraphs": [
+        "From a utility budgeting standpoint, keeping an RTK base powered 24/7 costs pennies. A typical reference station draws 2.0 to 3.0 watts continuously, burning 17.5 to 26.3 kWh per year. At peak coastal US rates ($0.28–$0.34/kWh), annual power runs $4.90–$8.94; in Midwest and Southern states ($0.11–$0.16/kWh), homeowners pay just $1.93–$4.20 per year.",
+        "The real 5-year TCO hit stems from missed mowing windows. Two days of Positioning Float halts during spring surges push tall fescue or St. Augustine past a robot deck's 4.0-inch limit. Cutting overgrown 5-inch grass drains batteries 35% faster and triggers a $65–$95 lawn-crew rescue visit—more than paying for a $45 wall bracket or $79 extension kit immediately."
+      ]
+    },
+    {
+      "bullets": [
+        "Step 1 (2 min): Confirm a solid green base LED and 12+ shared satellites in app diagnostics.",
+        "Step 2 (3 min): Power-cycle the base and inspect coax or 4-pin lock rings for moisture.",
+        "Step 3 (5 min): Wipe wet clippings off vision lenses and check 0.6mm–0.9mm blades for balance.",
+        "Step 4 (5 min): If shared satellites remain under 12, mount above eaves and re-sync coordinates."
+      ],
+      "heading": "15-Minute Diagnostic Sequence Before You Remap Your Lawn",
+      "id": "five-step-field-recovery-checklist",
+      "paragraphs": [
+        "Avoid deleting your yard map at the first RTK alert; remapping a 0.5-acre lawn with three no-go islands takes 45 minutes and rarely cures poor geometry. Instead, run a targeted hardware triage at midday when satellite coverage peaks. Confirm first whether the bottleneck is low base SNR or a single shaded corridor along the mower's path.",
+        "Power-cycling the base station clears hung correction buffers in 60 seconds, while inspecting 4-pin waterproof plugs catches corrosion before summer humidity spikes. Only after securing the antenna on a rigid fascia or roof mount should you run your app's 'Base Relocated' sync—locking virtual perimeters within 1 inch of patio borders for the rest of the season."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, unless your model offers an in-app base-relocation offset tool. Moving the reference antenna changes the origin point for every saved boundary, so shifting it even 3 inches shifts your map identically. Fortunately, remapping a 0.35-acre yard takes 20–30 minutes once and eliminates daily float stalls permanently.",
+      "question": "Do I have to remap my whole yard after moving the RTK antenna to my roof?"
+    },
+    {
+      "answer": "No, unplugging the base station forces a cold GNSS ephemeris re-acquisition that takes 5–15 minutes and can trigger boundary drift if the mount is bumped. A 2.5W base station draws only 21.9 kWh annually—about $3.50/year at the $0.16/kWh US average—making continuous standby power far smarter.",
+      "question": "Can I unplug the RTK base station overnight to save electricity?"
+    },
+    {
+      "answer": "Wet leaves and water-logged turf absorb 1.5 GHz GNSS signals and increase multipath bounce off slick roofs or driveways. Raising cut height to 3.2 inches, delaying start schedules until 9:30 AM after dew dries, and elevating the base antenna above tree drip lines fixes most moisture-triggered float errors.",
+      "question": "Why does my robot mower get Positioning Float only after rain or morning dew?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-prevent-robot-lawn-mower-theft-security-guide",
+    "how-often-to-replace-robot-lawn-mower-blades",
+    "fall-winterization-and-battery-storage-checklist",
+    "best-camera-vision-robot-lawn-mowers"
+  ],
+  "amazonBrandsModels": [
+    "Mammotion RTK L-Bracket Wall/Roof Mount",
+    "Segway Navimow 10m Antenna Extension Kit"
+  ],
+  "wordCount": 1242,
+  "readTimeMinutes": 6
+}

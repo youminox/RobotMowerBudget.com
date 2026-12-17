@@ -1,0 +1,169 @@
+{
+  "id": 199,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "placing-charging-dock-under-deck-or-patio-overhang",
+  "primaryKeyword": "can you put robot mower charging station under a deck",
+  "secondaryKeywords": [
+    "can you put robot mower charging station under a deck guide",
+    "covered dock rules robot mower",
+    "us residential lawn automation",
+    "dreame roboticmower a1 pro"
+  ],
+  "title": "Can You Place a Robot Mower Charging Dock Under a Deck or Porch?",
+  "metaDescription": "Why boundary-wire and 3D LiDAR docks thrive under covered porches, while RTK docks lose satellite lock under roofs unless offset 6 feet clear.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Covered Dock Rules",
+  "directAnswer": "Yes, you can put a robot mower charging station under a deck or covered porch if you maintain 18 to 24 inches of vertical clearance, a 60-inch straight approach path, and clear sky access for GPS models. Boundary-wire and LiDAR units dock reliably under overhangs, whereas RTK-GPS docks need an elevated roof mount or open horizon.",
+  "keyTakeaways": [
+    "Navigation dictates placement: Boundary-wire units like the Husqvarna Automower 115H (4G) and 3D LiDAR models like the Dreame Roboticmower A1 Pro dock cleanly under 24-inch overhangs.",
+    "RTK-GPS needs roof mounting: Placing an RTK base under joists blocks L1/L2 satellites, requiring a $60–$90 Mammotion RTK L-Bracket Wall/Roof Mount.",
+    "Clearance prevents faults: Leave 36 inches of side clearance, a 60-inch straight runway, and ground sloped under 5% (2.9°).",
+    "Shade lowers 5-year TCO: Keeping 40–100 Wh batteries out of 115°F sun avoids $140–$220 premature pack swaps."
+  ],
+  "comparisonTable": {
+    "caption": "Under-Deck Charging Dock Compatibility, Clearance, and Cost Impact",
+    "headers": [
+      "Navigation System",
+      "Reference Hardware",
+      "Max Deck Overhang",
+      "Min. Clearance & Slope",
+      "5-Year Shade & Mount Impact"
+    ],
+    "rows": [
+      [
+        "Boundary Wire + IR",
+        "Husqvarna Automower 115H (4G)",
+        "Full deck coverage",
+        "18 in. high; 60 in. entry; ≤5% (2.9°)",
+        "Saves ~$160 battery wear; $0 mount"
+      ],
+      [
+        "3D OmniSense LiDAR",
+        "Dreame Roboticmower A1 Pro",
+        "Up to 8–10 ft deep",
+        "24 in. high; 60 in. entry; ≤5% (2.9°)",
+        "No satellite lock needed; $0 mount"
+      ],
+      [
+        "Integrated RTK-GPS Dock",
+        "Single-Unit RTK Bases",
+        "0–12 in. maximum",
+        "110°–140° open sky cone",
+        "Fails under deck; needs mast move"
+      ],
+      [
+        "Split RTK + Shaded Base",
+        "Base + Mammotion RTK L-Bracket Wall/Roof Mount",
+        "Base under full deck",
+        "24 in. bay; antenna 6+ ft high",
+        "$60–$90 bracket + $25 GFCI box"
+      ],
+      [
+        "VSLAM Vision Only",
+        "Budget Camera Mowers",
+        "2–3 ft edge overhang",
+        "60 in. entry; >150 lux daylight",
+        "Needs $15–$30 solar path LED"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How Navigation Tech Dictates Under-Deck Dock Placement",
+      "id": "navigation-tech-under-deck-overhangs",
+      "paragraphs": [
+        "When deciding if you can put a robot mower charging station under a deck, start with how your unit locates home. Boundary-wire mowers like the Husqvarna Automower 115H (4G) track an electromagnetic perimeter wire and short-range infrared dock beacon, so wood or composite decking causes zero interference. Likewise, 3D LiDAR models like the Dreame Roboticmower A1 Pro map deck posts geometrically without overhead satellites.",
+        "RTK-GPS platforms fail under deep porch roofs. Centimeter-level accuracy demands simultaneous lock on 15 to 20 L1/L2 satellites across an unobstructed 110-degree sky cone, and pressure-treated joists, aluminum flashing, and wet lumber scatter 1.2–1.5 GHz signals. To keep the charging bay shaded while preserving satellite lock, decouple the antenna using a Mammotion RTK L-Bracket Wall/Roof Mount along your outer roofline."
+      ]
+    },
+    {
+      "bullets": [
+        "Headroom: 18 in. minimum for low-profile units; 24 in. for LiDAR turrets.",
+        "Footing: Anchor onto 24×30 in. pavers to prevent mud ruts and 0.8mm blade impacts.",
+        "Runway: 60 in. straight entry path at ≤5% (2.9°) grade.",
+        "Drip offset: Set bay 12 in. inside ledger edge or add flashing."
+      ],
+      "heading": "Exact Clearance, Grade, and Approach Geometry Rules",
+      "id": "clearance-slope-and-approach-geometry",
+      "paragraphs": [
+        "Tight framing causes far more docking aborts than signal loss. Most US decks sit 18 to 36 inches above grade; provide at least 18 inches of vertical clearance—or 24 inches for taller LiDAR domes like the Dreame Roboticmower A1 Pro—so the chassis clears joist hangers without tripping its top stop button. Keep the pad within a 5% (2.9-degree) slope for reliable wet-tire traction.",
+        "Side and approach geometry matter equally. Maintain 36 inches of clear width flanking the base and a straight, obstacle-free 60-inch runway leading onto the lawn. On wired installations, route the guide wire straight out from the center of the dock for at least 5 feet before curving around deck footings so the mower squares up before engaging charging pins."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Manufacturers ship 25- to 33-foot low-voltage cords between the power brick and dock. Never extend this DC line with thin lamp wire; voltage drop stalls 2.5A–4.0A fast charging. Relocate the weatherproof 120V GFCI outlet closer instead.",
+        "title": "Avoid Low-Voltage Cable Splices Under Wide Decks"
+      },
+      "heading": "Outdoor Power Routing, NEC GFCI Rules, and Electricity Math",
+      "id": "nec-gfci-wiring-and-kwh-budget",
+      "paragraphs": [
+        "Installing under a deck simplifies AC power because most US homes already have a rear wall outlet beneath the ledger. Under NEC Article 210.8, that 120V outdoor receptacle requires Class A GFCI protection and an in-use weatherproof bubble cover. Mount the 24V–36V transformer at least 12 inches off damp soil on a deck post rather than burying the brick in mulch.",
+        "Shading the transformer and lithium-ion pack also trims energy waste because cells charge most efficiently between 50°F and 85°F. Across a 0.25-acre (10,890 sq ft) US yard, a 60–90 Wh mower draws 45 to 85 kWh over a 30-week season. At $0.11 to $0.34/kWh, annual electricity runs $5 to $29—versus $1,500–$3,300 yearly for $50–$110/visit lawn crews."
+      ]
+    },
+    {
+      "bullets": [
+        "Thermal ceiling: BMS halts charging above 113°F; deck shade preserves steady 75°F–90°F charge curves.",
+        "Contact care: Clean stainless paddles monthly with contact cleaner to avoid resistance drops.",
+        "Turf mat: Lay 24 in. of hex-grid paver mat where shade thins grass."
+      ],
+      "heading": "5-Year TCO: Heat, UV Shading, and Runoff Protection",
+      "id": "thermal-shading-and-five-year-tco",
+      "paragraphs": [
+        "Full-sun summer docks across Texas, Arizona, and the Southeast routinely push black ABS mower housings and 40–100 Wh lithium packs past 115°F–130°F. Once battery thermistors hit 113°F (45°C), BMS firmware pauses charging, cutting daily mowing coverage on 0.5-acre lots by 25% and accelerating cell degradation. Under-deck shade lowers peak housing temperatures by 18°F–28°F while keeping cooling vents open.",
+        "Over five years, cooler charging directly lowers hardware expenses. Sun-baked docks often force an early $140–$220 OEM battery swap in year three, whereas shaded units regularly reach seasons four or five on original packs. Because 1/4-inch deck board gaps drip rainwater and pine needles onto contacts, mount a $20 polycarbonate drip shield above the bay to block corrosion."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Before fastening base screws or burying guide wire, trigger five manual Return-to-Dock runs from 30 feet out in the yard. Verify first-attempt pin contact at your target 1.6–2.8 inch cutting height before finalizing fasteners.",
+        "title": "Run Five Dock Tests Before Driving Ground Stakes"
+      },
+      "heading": "Fixing Metal Framing Interference, Dew, and Mud Traps",
+      "id": "fixing-signal-bounce-and-mud-traps",
+      "paragraphs": [
+        "Three site mistakes cause most under-deck faults: electromagnetic distortion near steel hardware, shaded clay ruts, and low-light lens grime. Galvanized joist hangers, steel post bases, and buried 120V conduit warp magnetic loop signals, causing the Husqvarna Automower 115H (4G) to hunt past the charging funnel. Keep perimeter and guide wires at least 12 inches clear of structural metal brackets.",
+        "On optical and LiDAR machines like the Dreame Roboticmower A1 Pro, deep porch shade rarely blinds the laser dome, but spiderwebs, pollen, and mud splatter trigger false obstacle stops. Wipe sensor lenses every two weeks and inspect the 0.6mm–0.9mm pivoting razor blades for rust when trapped under-deck humidity keeps morning dew sitting on the cutting disc."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Because the Dreame Roboticmower A1 Pro uses 3D OmniSense LiDAR rather than overhead RTK-GPS satellites, its dock operates reliably under decks and porches. Keep 24 inches of vertical headroom above the sensor dome, 60 inches of straight entry runway, and solid pavers beneath the base plate.",
+      "question": "Can I put a Dreame Roboticmower A1 Pro charging station under a covered porch?"
+    },
+    {
+      "answer": "Composite decking drops Wi-Fi by 2–4 dB, whereas corrugated metal drainage pans can block 2.4 GHz signals. Cellular units like the Husqvarna Automower 115H (4G) stay connected better than Wi-Fi-only rigs, though you should confirm at least -75 dBm Wi-Fi strength at the dock.",
+      "question": "Will a deck block Wi-Fi or 4G connectivity at the charging base?"
+    },
+    {
+      "answer": "Place the charging base under the deck for UV shade and theft deterrence, then mount the separate RTK antenna on an unobstructed gable or roof fascia using a Mammotion RTK L-Bracket Wall/Roof Mount and extension cable for a clear 110-degree sky view.",
+      "question": "How do I keep an RTK robot mower dock shaded under a deck?"
+    },
+    {
+      "answer": "No. Manufacturers encourage shaded, ventilated dock placement to keep lithium-ion batteries below 113°F. To protect your warranty and meet NEC code, avoid low spots that flood during storms, clear dry leaves from the power brick, and use a GFCI outlet with a weatherproof bubble cover.",
+      "question": "Does tucking a charging dock under a deck void the mower warranty?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-install-guide-wire-husqvarna-gardena",
+    "how-to-create-perimeter-wire-islands-around-trees-beds",
+    "extending-outdoor-wifi-mesh-coverage-for-robot-mower",
+    "how-much-electricity-does-a-robot-lawn-mower-use"
+  ],
+  "amazonBrandsModels": [
+    "Dreame Roboticmower A1 Pro",
+    "Husqvarna Automower 115H (4G)",
+    "Mammotion RTK L-Bracket Wall/Roof Mount"
+  ],
+  "wordCount": 1315,
+  "readTimeMinutes": 6
+}

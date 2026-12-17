@@ -1,0 +1,266 @@
+{
+  "id": 81,
+  "type": "transactional",
+  "cluster": "lawn-size-and-slope-guides",
+  "slug": "best-robot-mowers-fenced-yards-narrow-gates",
+  "primaryKeyword": "best robot lawn mower for fenced backyard narrow gates",
+  "secondaryKeywords": [
+    "best robot lawn mower for fenced backyard narrow gates amazon",
+    "segway navimow i105n",
+    "mammotion luba mini awd 1500",
+    "narrow gate clearance comparison"
+  ],
+  "title": "Best Robot Mowers for Fenced Backyards & Narrow Passages",
+  "metaDescription": "Navigate 24-to-30 inch side gates without getting stuck. Compare slim-width models: Segway Navimow i105N, Mammotion LUBA mini, Gardena Sileno, and Worx WR147.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Narrow Gate Clearance",
+  "directAnswer": "For most US fenced backyards with narrow side gates, the Segway Navimow i105N delivers the lowest 5-year total cost of ownership at roughly $1,105 all-in. Its 15.1-inch chassis threads 28-to-39-inch passages without perimeter wire, cuts Tall Fescue up to 3.6 inches, uses about $11 per year in electricity, and breaks even against $60 biweekly mowing in nine months.",
+  "keyTakeaways": [
+    "Match deck height to turf: choose 2.0\"–3.6\" (Navimow i105N, Landroid WR147) for cool-season Tall Fescue, or 0.8\"–2.0\" (Gardena Sileno City) for Bermuda.",
+    "Gate width dictates navigation: boundary-wire units pass 24\" corridors, while RTK/LiDAR bots need 27\"–39\" clearances and reliable visual tracking.",
+    "Slope capacity varies widely: flat-to-moderate fenced lots need 30%–35% (17°–20°) grades, whereas terraced yards require MOVA 1000 (45%) or LUBA mini AWD (80%).",
+    "Five-year electricity runs just 55–95 kWh/yr ($7–$16 at $0.13–$0.17/kWh), yielding an 8-to-13-month break-even versus a $60–$75/visit US lawn crew."
+  ],
+  "comparisonTable": {
+    "caption": "Narrow-Gate Clearance, Slope, and US Price Comparison for Fenced-Yard Robot Mowers",
+    "headers": [
+      "Model",
+      "Capacity / Fit",
+      "Nav Tech & Gate Fit",
+      "Max Slope & Cut Height",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i105N",
+        "1/8 acre (5,445 sq ft)",
+        "EFLS 2.0 RTK + AI Vision (27.5\"–39\" gate)",
+        "30% (17°) / 2.0\"–3.6\"",
+        "$799–$999"
+      ],
+      [
+        "Mammotion LUBA mini AWD 1500",
+        "0.37 acre (16,145 sq ft)",
+        "AWD + AI Vision / RTK (27\"–28\" gate)",
+        "80% (38.6°) / 0.8\"–2.5\" (4.0\" on 1500H)",
+        "$1,300–$1,600"
+      ],
+      [
+        "MOVA 1000 LiDAR",
+        "0.25 acre (10,764 sq ft)",
+        "360° 3D LiDAR + AI Vision (24\"–28\" gate)",
+        "45% (24°) / 0.8\"–2.4\" base",
+        "~$999"
+      ],
+      [
+        "Worx Landroid M WR147",
+        "0.25 acre (10,890 sq ft)",
+        "Boundary wire + AIA routing (24\" gate)",
+        "35% (20°) / 1.5\"–3.5\"",
+        "$800–$900"
+      ],
+      [
+        "Gardena Sileno City",
+        "0.06–0.12 acre (2,700–5,400 sq ft)",
+        "Boundary + guide wire CorridorCut (24\" gate)",
+        "35% (19°) / 0.8\"–2.0\"",
+        "$500–$800"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Keep gate thresholds flush within 0.75 inches of turf grade; tall paver lips trip 2WD front casters.",
+        "title": "Side-Yard Threshold Rule"
+      },
+      "heading": "Gate Clearance, Fence Shadows, and Side-Yard Routing Physics",
+      "id": "gate-clearance-and-signal-physics",
+      "paragraphs": [
+        "Measuring a backyard gate opening only tells half the clearance story. Wire-free RTK mowers like the Segway Navimow i105N need lateral buffer space around metal hinges, vinyl posts, and solid 6-foot cedar privacy fences that block low-horizon satellites. While Segway's body measures 15.1 inches wide, its official channel guide recommends 39.4 inches for carefree turns, whereas optical LiDAR and guide-wire bots reliably track 24-to-28-inch corridors.",
+        "Hardware height beneath the fence bottom also governs whether a mower ever crosses from front to back yard. Most residential robot decks stand 9.4 to 12.1 inches tall, meaning standard 2-inch ground-clearance gates stay closed unless you build a swinging pet-flap portal or prop the gate open on mowing days. Automated magnetic gate triggers remain rare on sub-$1,500 Amazon units."
+      ]
+    },
+    {
+      "bullets": [
+        "5-year electricity cost: $38–$80 total at US average $0.16/kWh.",
+        "5-year net savings vs. $60/visit service: $4,176–$5,170."
+      ],
+      "heading": "Five-Year Ownership Math: Robot Mowers vs. US Lawn Care Services",
+      "id": "five-year-tco-vs-us-lawn-crews",
+      "paragraphs": [
+        "Across major US metro markets, biweekly mowing and edging from a regional crew averages $55 to $85 per visit over a 22-to-28-week growing season, totaling $6,050 to $11,900 across five years. By contrast, a $899-to-$1,499 robotic mower consumes only 55 to 95 kWh per year—adding $7 to $16 annually at typical $0.13 to $0.17/kWh utility rates, or roughly $30 even in $0.32/kWh coastal California.",
+        "Routine consumables stay predictable when budgeted upfront. Replacing three 0.7mm–0.9mm razor blades every six weeks runs $9 to $14 per season ($45 to $70 over five years), and a single lithium-ion pack swap in year four adds $85 to $180. Even including string trimming around fence posts twice monthly, most homeowners break even between months 8 and 14."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No standard Amazon robot mower under $1,600 opens closed latch gates automatically. Either prop your gate open during scheduled daytime runs, install a low-profile hinged pet flap matching the mower's 10-to-12-inch height, or carry the unit to a separate front-yard zone once or twice weekly.",
+      "question": "Will a robot lawn mower open a closed backyard gate by itself?"
+    },
+    {
+      "answer": "Physical chassis widths run 15.1 to 17.7 inches, yet wire-free RTK mowers like the Segway Navimow i105N recommend 39-inch clearances for reliable satellite-assisted turns. Models adding dual-camera vision or 3D LiDAR—such as the MOVA 1000 and LUBA mini AWD—navigate 24-to-28-inch gates much more consistently.",
+      "question": "How wide must a side gate be for a wire-free robot mower?"
+    },
+    {
+      "answer": "Yes, 6-foot wood, vinyl, or corrugated metal privacy fences cast satellite shadows within 3 to 5 feet of the perimeter. Pair RTK with optical vision (Navimow i105N), choose pure 3D LiDAR (MOVA 1000), or lay buried boundary wire (Worx WR147, Gardena Sileno City) for zero signal drops.",
+      "question": "Do wooden or metal privacy fences block RTK GPS navigation?"
+    },
+    {
+      "answer": "Expect roughly 55 to 95 kWh per year for an eighth-to-third-acre yard mowed five days weekly. At the US average residential rate of $0.16/kWh, annual charging costs $8.80 to $15.20—and even at $0.32/kWh in California or New England, yearly electricity stays below $31.",
+      "question": "How much does a robot mower add to a US electric bill?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-robot-lawn-mowers-half-acre",
+    "best-robot-lawn-mowers-1-acre-large-yards",
+    "best-awd-robot-lawn-mowers-steep-slopes",
+    "husqvarna-automower-115h-vs-worx-landroid-wr147"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Mammotion LUBA mini AWD 1500",
+    "Gardena Sileno City",
+    "Worx Landroid M WR147",
+    "MOVA 1000 LiDAR"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall 5-Year TCO",
+      "bestFor": "Flat-to-moderate fenced backyards up to 1/8 acre with cool-season grass",
+      "brand": "Segway Navimow",
+      "cons": [
+        "Official channel guidance prefers 39.4-inch width for two-way gate turns",
+        "Perimeter slopes drop from 30% interior rating to 10% near edges"
+      ],
+      "cuttingHeight": "2.0\"–3.6\"",
+      "maxSlope": "30% (17°)",
+      "name": "Segway Navimow i105N",
+      "navigationTech": "EFLS 2.0 RTK + VisionFence AI camera",
+      "priceTier": "$799–$999",
+      "pros": [
+        "No buried perimeter wire or trenching across gate thresholds",
+        "3.6-inch max height supports Northern Tall Fescue and Bluegrass",
+        "Compact 15.1-inch chassis with quiet 58 dB(A) operation"
+      ],
+      "queryES": "Segway Navimow i105N robot cortacesped sin cable",
+      "queryUS": "Segway Navimow i105N wire free robot lawn mower",
+      "rivalComparison": "Compared to the MOVA 1000 LiDAR ($999), the Navimow i105N saves $100 upfront and raises maximum cut height to 3.6 inches for Northern grass, though MOVA outperforms it under dense privacy fences and heavy oak canopy.",
+      "summary": "Priced around $899 on Amazon, the Segway Navimow i105N hits the sweet spot for quarter-to-eighth-acre fenced US backyards (up to 5,445 sq ft). Its 15.1-inch body pairs EFLS 2.0 RTK satellite positioning with a VisionFence AI camera to cross 27.5-inch transit paths and 39-inch gates without buried wire. The 2.0\"–3.6\" cutting deck suits cool-season Tall Fescue and Kentucky Bluegrass, while 30% (17°) slope traction handles typical drainage swales. Factoring $45 for 0.9mm replacement blades, $52 in electricity (~65 kWh/yr at $0.16/kWh), and one $110 battery swap, 5-year TCO stays near $1,106.",
+      "yardCapacity": "1/8 acre (5,445 sq ft)"
+    },
+    {
+      "badge": "Best for Steep Yards & 28\" Gates",
+      "bestFor": "Sloped, multi-zone fenced yards up to 0.37 acres with narrow 28\" gates",
+      "brand": "Mammotion",
+      "cons": [
+        "Highest upfront cost (~$1,499) extends break-even to 13–15 months",
+        "Standard 0.8\"–2.5\" deck is too short for Tall Fescue unless buying 1500H"
+      ],
+      "cuttingHeight": "0.8\"–2.5\" (2.2\"–4.0\" on 1500H)",
+      "maxSlope": "80% (38.6°)",
+      "name": "Mammotion LUBA mini AWD 1500",
+      "navigationTech": "AWD + UltraSense AI Vision & RTK / LiDAR",
+      "priceTier": "$1,300–$1,600",
+      "pros": [
+        "Industry-leading 80% slope traction avoids rutting wet clay hillsides",
+        "Visual tracking bridges up to 300 m of fence or tree shadow",
+        "High-cut 1500H option reaches 4.0 inches for thick Fescue"
+      ],
+      "queryES": "Mammotion LUBA mini AWD 1500 robot cortacesped",
+      "queryUS": "Mammotion LUBA mini AWD 1500 robot lawn mower",
+      "rivalComparison": "Against the Worx Landroid M WR147 ($850), the LUBA mini AWD 1500 eliminates buried perimeter wire and more than doubles climbing ability (80% vs 35%), justifying its $650 premium on terraced backyards or divided side-gate layouts.",
+      "summary": "Built for steep, multi-zone properties up to 0.37 acres (16,145 sq ft), the Mammotion LUBA mini AWD 1500 combines four-wheel-drive lug tires with dual-camera UltraSense AI vision to hold an 80% (38.6°) incline. Despite its 16.9-inch stance, virtual channel mapping threads 27-to-28-inch fence gates and sustains navigation up to 300 meters under tree cover. Standard decks cut 0.8\"–2.5\" for Bermuda or Zoysia, while the 1500H variant reaches 4.0 inches for Fescue. At ~$1,499 street price plus $70 in blades, $75 in power (~94 kWh/yr), and a $180 battery rebuild, 5-year TCO totals roughly $1,824.",
+      "yardCapacity": "0.37 acre (16,145 sq ft)"
+    },
+    {
+      "badge": "Best Under Tree Canopy & Tall Fences",
+      "bestFor": "Shaded or walled quarter-acre yards where RTK antennas lose lock",
+      "brand": "MOVA",
+      "cons": [
+        "Baseline 0.8\"–2.4\" cutting range limits height on cool-season Fescue",
+        "Newer US ecosystem means fewer third-party replacement blade packs locally"
+      ],
+      "cuttingHeight": "0.8\"–2.4\" base",
+      "maxSlope": "45% (24°)",
+      "name": "MOVA 1000 LiDAR",
+      "navigationTech": "360° 3D LiDAR + AI Vision (RTK-free)",
+      "priceTier": "~$999",
+      "pros": [
+        "Zero RTK base antenna required—immune to 6-foot privacy fence signal shadows",
+        "45% rear-wheel drive handles steeper yard grades than 2WD rivals",
+        "Systematic U-shape mapping finishes 0.25-acre yards efficiently"
+      ],
+      "queryES": "MOVA 1000 LiDAR robot cortacesped sin antena",
+      "queryUS": "MOVA 1000 LiDAR robot lawn mower wire free",
+      "rivalComparison": "Versus the Segway Navimow i105N ($899), the MOVA 1000 LiDAR covers twice the yard area (0.25 vs 0.125 acres) and completely ignores satellite shadows near 6-foot wooden privacy fences, though it gives up Segway's taller 3.6-inch Fescue cut height.",
+      "summary": "The MOVA 1000 LiDAR ($999) solves the biggest headache in walled suburban yards: tall wooden fences blocking RTK satellite lock. Using 360-degree 3D LiDAR and AI vision instead of a base antenna or buried wire, its 16.5-inch chassis maps narrow 24-to-28-inch side yards up to 0.25 acres (10,764 sq ft) in systematic U-shaped lanes. Rear-wheel drive climbs 45% (24°) grades, though its baseline 0.8\"–2.4\" deck favors Bermuda, Zoysia, or short Ryegrass over tall Fescue. Adding $60 for blades, $65 for electricity (~80 kWh/yr), and $140 for a year-four battery yields a $1,264 5-year TCO.",
+      "yardCapacity": "0.25 acre (10,764 sq ft)"
+    },
+    {
+      "badge": "Best Value for 24\" Side Gates",
+      "bestFor": "Quarter-acre fenced yards needing 24-inch passage clearance and tall cut height",
+      "brand": "Worx",
+      "cons": [
+        "Requires trenching or staking boundary wire across gate thresholds",
+        "Random bounce pattern leaves slower finish times than LiDAR or RTK bots"
+      ],
+      "cuttingHeight": "1.5\"–3.5\"",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid M WR147",
+      "navigationTech": "Boundary wire + AIA narrow-passage routing",
+      "priceTier": "$800–$900",
+      "pros": [
+        "20V 4.0Ah PowerShare battery swaps with existing Worx yard tools",
+        "Reliable 24-inch passage navigation unaffected by metal gates or oaks",
+        "1.5\"–3.5\" deck covers both Southern Zoysia and Northern Fescue"
+      ],
+      "queryES": "Worx Landroid M WR147 robot cortacesped",
+      "queryUS": "Worx Landroid M WR147 robotic lawn mower",
+      "rivalComparison": "Against the Gardena Sileno City ($500–$800), the Worx Landroid M WR147 covers double to quadruple the acreage (0.25 acres) and cuts 1.5 inches higher for cool-season turf, though random-bounce routing takes longer than wire-free systematic stripes.",
+      "summary": "Retailing between $800 and $900, the Worx Landroid M WR147 handles quarter-acre fenced yards (10,890 sq ft) using proven boundary wire and Worx's AIA routing algorithm. That setup lets its 17.7-inch body slip through 24-inch gates reliably, regardless of tree canopy or metal fence interference. Its 1.5\"–3.5\" cutting range and 35% (20°) slope rating match mixed US lawns well, and its 20V 4.0Ah PowerShare battery swaps directly with Worx trimmers. Including $55 for blades, $40 in wire splices, $65 in power (~82 kWh/yr), and an $85 battery replacement, 5-year TCO lands near $1,095.",
+      "yardCapacity": "0.25 acre (10,890 sq ft)"
+    },
+    {
+      "badge": "Lowest 5-Year Budget Pick",
+      "bestFor": "Compact, flat Sun Belt townhome yards with tight 24-inch side gates",
+      "brand": "Gardena",
+      "cons": [
+        "Max 2.0-inch cut height is too short for Tall Fescue lawns",
+        "Needs both perimeter loop and guide wire installation"
+      ],
+      "cuttingHeight": "0.8\"–2.0\"",
+      "maxSlope": "35% (19°)",
+      "name": "Gardena Sileno City",
+      "navigationTech": "Boundary + dedicated guide wire (CorridorCut)",
+      "priceTier": "$500–$800",
+      "pros": [
+        "Dedicated guide wire centers 24-inch side-gate transits without wheel ruts",
+        "IPX5 rating allows easy garden-hose underside cleaning",
+        "Lowest 5-year TCO (~$830) and ultra-quiet 57 dB(A) motor"
+      ],
+      "queryES": "Gardena Sileno City robot cortacesped",
+      "queryUS": "Gardena Sileno City robotic lawn mower",
+      "rivalComparison": "Compared to the Segway Navimow i105N ($899), the Gardena Sileno City trims roughly $275 off 5-year TCO and squeezes into 24-inch side gates reliably, but requires trenching boundary wire and maxes out at 2.0 inches.",
+      "summary": "Priced from $500 to $800 depending on the 250 or 500 kit (2,700–5,400 sq ft), the Gardena Sileno City excels on small, tightly gated Sun Belt yards. Its dedicated secondary guide wire activates CorridorCut to guide the 6.3-inch deck through 24-inch passages cleanly without leaving wheel ruts, while IPX5 waterproofing allows direct garden-hose washdowns. Running whisper-quiet at 57 dB(A) on slopes up to 35% (19°), its main limit is a low 0.8\"–2.0\" cut height best suited to Bermuda or Zoysia. With $45 in blades, $45 in electricity (~55 kWh/yr), and a $90 battery, 5-year TCO runs $830.",
+      "yardCapacity": "0.06–0.12 acre (2,700–5,400 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Match a Robot Mower to Your Fenced US Yard",
+    "paragraphs": [
+      "Start by measuring net turf square footage—not total lot size—and multiplying by 1.15 if your mower must cross a paved patio or 24-inch gate between zones. A 0.25-acre suburban lot often contains just 5,000 to 7,000 square feet of grass after house footprints, decks, and mulch beds. Oversizing capacity by 20% prevents 10-hour daily runtimes that wear down wheel gearboxes and crowd family dog time in fenced backyards.",
+      "Next, match navigation sensors and deck height to your regional turf and shade. Under mature oaks or along tall brick walls, 3D LiDAR (MOVA 1000) or boundary-plus-guide wire (Gardena Sileno City, Worx Landroid WR147) beats pure RTK GPS. In Northern transition zones growing Tall Fescue or Kentucky Bluegrass, insist on a 3.5-to-4.0-inch deck like the Navimow i105N or LUBA mini 1500H; Southern Bermuda lawns thrive at 1.0 to 2.0 inches.",
+      "Finally, price out five-year consumables before clicking buy. Budget $10 to $15 annually for 0.8mm stainless or titanium-coated blades, $85 to $180 for one battery replacement around year four, and $15 for waterproof wire gel couplers if choosing a wired rig. Compare that $1,000–$1,850 five-year total against local $60-per-cut crews to lock in a realistic payback timeline."
+    ]
+  },
+  "wordCount": 1966,
+  "readTimeMinutes": 9
+}

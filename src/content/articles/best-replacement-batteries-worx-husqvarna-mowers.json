@@ -1,0 +1,231 @@
+{
+  "id": 143,
+  "type": "transactional",
+  "cluster": "blades-garages-and-accessories",
+  "slug": "best-replacement-batteries-worx-husqvarna-mowers",
+  "primaryKeyword": "best replacement battery for worx landroid and husqvarna automower",
+  "secondaryKeywords": [
+    "best replacement battery for worx landroid and husqvarna automower amazon",
+    "worx wa3578 20v 4.0ah powershare battery",
+    "worx wa3012 20v 6.0ah powershare pro",
+    "year-4 battery packs comparison"
+  ],
+  "title": "Best Replacement Batteries for Worx Landroid & Husqvarna Mowers",
+  "metaDescription": "Revive a 4-year-old robotic mower for under $110 instead of buying new. Compare Worx PowerShare 20V 4.0Ah/6.0Ah PRO, Cameron Sino, and Husqvarna OEM packs.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Year-4 Battery Packs",
+  "directAnswer": "For Worx Landroid owners, the Worx WA3012 20V 6.0Ah PowerShare PRO delivers the lowest 5-year US TCO by halving charge cycles and surviving Year-4 heat. For Husqvarna Automowers, the Husqvarna 18.5V Genuine Automower Replacement Battery protects motherboard charging handshakes and outlasts cheap clones, while Cameron Sino only makes financial sense for out-of-warranty 315X or 430X mowers.",
+  "keyTakeaways": [
+    "6.0Ah packs add 50% runtime over 4.0Ah cells, holding torque across 35% (20°) slopes in 3.5\"–4.0\" Tall Fescue.",
+    "Robotic mowing consumes 85–135 kWh/yr ($14–$23/yr at $0.16/kWh), keeping Year-4 pack swaps under $0.05 per cut.",
+    "Replacing a Year-4 battery ($45–$155) instead of hiring a $65/visit lawn crew breaks even in 1.0–2.5 months.",
+    "OEM Husqvarna 18.5V packs use calibrated NTC thermistors to prevent 40% (22°) slope BMS cutouts in summer heat."
+  ],
+  "comparisonTable": {
+    "caption": "Year-4 Replacement Battery Comparison: Worx Landroid & Husqvarna Automower",
+    "headers": [
+      "Model",
+      "Capacity / Fit",
+      "Nav Tech or Build",
+      "Max Slope or Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Worx WA3578 20V 4.0Ah PowerShare Battery",
+        "80 Wh (4.0Ah) / Landroid WR140–WR155",
+        "Slide-in 20V pack, LED gauge & BMS",
+        "35% (20°) grade; ~500 cycles",
+        "$75–$95"
+      ],
+      [
+        "Worx WA3012 20V 6.0Ah PowerShare PRO",
+        "120 Wh (6.0Ah) / Landroid M, L & Vision",
+        "Cell-cooling wrap, 360° impact shell",
+        "35% (20°) grade; ~750+ cycles",
+        "$110–$135"
+      ],
+      [
+        "Husqvarna 18.5V Genuine Automower Replacement Battery",
+        "36–74 Wh (2.0–4.0Ah) / 115H, 310, 315X",
+        "OEM sealed Li-Ion + NTC thermistor",
+        "40% (22°) grade; OEM BMS sync",
+        "$130–$160"
+      ],
+      [
+        "Cameron Sino High-Capacity Automower Battery Pack",
+        "62.9 Wh (3.4Ah) / 310, 315, 315X, 430X",
+        "Aftermarket Li-Ion + protection PCB",
+        "40% (22°) grade; ISO9001 cells",
+        "$38–$62"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "If your mower docks under 35 minutes into a 75-minute run or throws mid-slope battery errors, internal cell resistance has peaked.",
+        "title": "Year-4 Impedance Warning"
+      },
+      "heading": "Why Year-4 Battery Packs Fail on 35%–40% Slopes and Tall Fescue",
+      "id": "year-4-voltage-sag-and-turf-load",
+      "paragraphs": [
+        "Lithium-ion packs in robotic mowers accumulate 180 to 250 full cycles per mowing season across most US zones. By Year 4, internal cell resistance climbs sharply, triggering voltage sag whenever your mower climbs a 35% (20°) to 40% (22°) slope or hits dense 3.5\" to 4.0\" Tall Fescue. Even when an aged pack reads 100%, usable watt-hours drop below 65% of original spec.",
+        "High blade drag accelerates that drop. Dull 0.6mm–0.75mm razor blades force the cutting motor to pull 25% more amperage, tripping low-voltage BMS cutoffs mid-yard. Upgrading to higher-capacity cells like the Worx WA3012 6.0Ah restores steady torque when paired with fresh 0.75mm–0.9mm titanium-carbide blades."
+      ]
+    },
+    {
+      "bullets": [
+        "5-Year US Lawn Service (28 cuts/yr @ $65): $9,100",
+        "5-Year Electricity (110 kWh/yr @ $0.16/kWh): $88",
+        "Year-4 Battery + 5-Year Blades: $220–$320"
+      ],
+      "heading": "5-Year Battery TCO Math vs. US Residential Lawn Care Services",
+      "id": "five-year-battery-tco-vs-lawn-care",
+      "paragraphs": [
+        "Factoring a Year-4 battery swap into your 5-year budget barely alters the savings over weekly US lawn crews. At $65 per visit across a 28-week season, traditional mowing costs $1,820 annually—or $9,100 over five years. By contrast, robotic mowing uses $14 to $23 annually in electricity (85–135 kWh/yr at $0.16/kWh), plus roughly $35/year for blades.",
+        "Adding one $125 Worx WA3012 6.0Ah or $145 Husqvarna OEM pack at Year 4 shifts 5-year maintenance from $260 to $395 total. Even buying a premium pack outright breaks even in just 1.0 to 2.5 months of avoided lawn-service bills, keeping multi-year mowing under $0.08 per cut."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, the Worx WA3012 20V 6.0Ah PowerShare PRO uses the standard 20V slide rail and powers WR140, WR147, WR150, WR155, and Vision models. However, on compact pre-2019 Landroid M shells, measure the recessed battery door depth first, because double-row 6.0Ah housings sit slightly taller than slim 2.0Ah packs.",
+      "question": "Can a 6.0Ah Worx WA3012 battery fit inside older Worx Landroid mowers?"
+    },
+    {
+      "answer": "If you match your exact Husqvarna OEM part number (such as 589586201 or 584852801) and production year, Cameron Sino packs usually boot without error codes. Occasionally, newer Automower firmware flags third-party thermistors during extreme 100°F+ charging. Keep active warranties intact by using genuine Husqvarna packs until Year 3 or 4.",
+      "question": "Does a Cameron Sino battery trigger error codes on Husqvarna Automowers?"
+    },
+    {
+      "answer": "Expect 3 to 5 mowing seasons, or roughly 500 to 800 full cycles, before usable runtime drops below 70% of factory spec. Storing your battery indoors at 40%–60% charge over freezing winters and keeping 0.75mm–0.9mm blades sharp prevents deep discharge and high-amperage heat spikes, easily adding an extra season.",
+      "question": "How many years should a robotic lawn mower lithium battery last?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-waterproof-boundary-wire-splice-connectors",
+    "best-boundary-wire-stakes-pegs-hard-soil",
+    "protecting-robot-mower-power-supply-from-lightning-surges",
+    "best-3d-lidar-robot-lawn-mowers"
+  ],
+  "amazonBrandsModels": [
+    "Worx WA3578 20V 4.0Ah PowerShare Battery",
+    "Worx WA3012 20V 6.0Ah PowerShare PRO",
+    "Husqvarna 18.5V Genuine Automower Replacement Battery",
+    "Cameron Sino High-Capacity Automower Battery Pack"
+  ],
+  "products": [
+    {
+      "badge": "Best Standard Landroid OEM",
+      "bestFor": "Quarter-acre US yards needing a lightweight OEM drop-in pack",
+      "brand": "Worx",
+      "cons": [
+        "Lacks the cell-cooling wrap found on PowerShare PRO packs",
+        "Shorter runtime forces extra daily charges on 0.50-acre lots"
+      ],
+      "cuttingHeight": "1.5\"–3.5\" (Bermuda, Zoysia, & standard Fescue)",
+      "maxSlope": "35% (20°) slopes; 20V Max / 80 Wh output",
+      "name": "Worx WA3578 20V 4.0Ah PowerShare Battery",
+      "navigationTech": "Slide-in 20V PowerShare rail with onboard charge LEDs and BMS",
+      "priceTier": "$75–$95",
+      "pros": [
+        "Universal compatibility across 140+ Worx 20V and 40V tools",
+        "Reliable OEM firmware handshake with zero Landroid dock errors",
+        "Onboard four-bar LED indicator simplifies winter storage checks"
+      ],
+      "queryES": "Bateria Worx WA3578 20V 4.0Ah PowerShare",
+      "queryUS": "Worx WA3578 20V 4.0Ah PowerShare battery",
+      "rivalComparison": "Compared to the Worx WA3012 20V 6.0Ah PowerShare PRO, the WA3578 trims roughly $35 off upfront spend and shaves 0.6 lb off deck weight, though it forces 33% more dock trips on 0.50-acre Tall Fescue yards.",
+      "summary": "Delivering 80 Wh at 20V Max, the Worx WA3578 4.0Ah PowerShare battery is the standard OEM replacement for Landroid M and L models shipped with smaller cells. On 0.25-acre Bermuda lawns trimmed at 1.5\" to 2.0\", it provides 90 to 110 minutes of cutting before docking along the boundary wire. Its internal BMS regulates cell balancing across 2-hour recharges, averaging 95 kWh/yr ($15.20 at $0.16/kWh). Expect 500 to 600 full cycles over five years, keeping replacement overhead near $85 across four US mowing seasons.",
+      "yardCapacity": "0.25–0.50 acres (WR140, WR147, WR155)"
+    },
+    {
+      "badge": "Best 5-Year Landroid TCO",
+      "bestFor": "Half-acre US yards with thick turf and summer heat",
+      "brand": "Worx",
+      "cons": [
+        "Verify battery bay clearance on older pre-2019 Landroid M housings",
+        "Requires a 2A or 4A charger to avoid 3-hour top-off waits"
+      ],
+      "cuttingHeight": "2.0\"–4.0\" (Thick Tall Fescue, St. Augustine, & Zoysia)",
+      "maxSlope": "35% (20°) climbs; 20V Max / 120 Wh sustained draw",
+      "name": "Worx WA3012 20V 6.0Ah PowerShare PRO",
+      "navigationTech": "PowerShare PRO thermoplastic cooling wrap + 360° impact BMS",
+      "priceTier": "$110–$135",
+      "pros": [
+        "Thermoplastic cooling tech protects cells in 95°F+ summer docks",
+        "120 Wh capacity handles 3.5\"–4.0\" Tall Fescue without early docking",
+        "Fewer daily cycles extend pack lifespan into Year 4 and 5"
+      ],
+      "queryES": "Bateria Worx WA3012 20V 6.0Ah PowerShare PRO",
+      "queryUS": "Worx WA3012 20V 6.0Ah PowerShare PRO battery",
+      "rivalComparison": "Against the Worx WA3578 20V 4.0Ah PowerShare Battery, the WA3012 6.0Ah adds 50% more watt-hours and thermal cell shielding, cutting daily dock cycles and justifying its $35–$40 premium on 0.40-acre or larger US lots.",
+      "summary": "Built for high-draw outdoor gear, the Worx WA3012 20V 6.0Ah PowerShare PRO packs 120 Wh inside a thermally wrapped shell that sheds heat during July afternoons. Thick 3.5\" to 4.0\" Tall Fescue and St. Augustine grass spike blade-motor amperage; extra capacity prevents voltage sag on 35% (20°) slopes. Cutting daily recharge frequency by one-third slows lithium plating, stretching pack longevity toward 750 cycles across four to five years. Even at $125, its cost per operating hour beats smaller OEM packs while drawing ~110 kWh/yr.",
+      "yardCapacity": "0.35–0.55 acres (WR150, WR155, WR165)"
+    },
+    {
+      "badge": "Best Automower OEM Reliability",
+      "bestFor": "In-warranty Automowers and steep 40% slopes needing zero error codes",
+      "brand": "Husqvarna",
+      "cons": [
+        "Steep $130–$160 price tag yields low watt-hours per dollar",
+        "Multiple OEM revision numbers require matching serial-year diagrams"
+      ],
+      "cuttingHeight": "0.8\"–3.6\" (Fine Ryegrass, Bermuda, & Tall Fescue)",
+      "maxSlope": "40% (22°) inclines; 18.5V / 36–74 Wh OEM spec",
+      "name": "Husqvarna 18.5V Genuine Automower Replacement Battery",
+      "navigationTech": "OEM multi-pin harness with calibrated NTC temperature sensor",
+      "priceTier": "$130–$160",
+      "pros": [
+        "Exact OEM thermistor calibration stops false overheating shutdowns",
+        "Preserves Husqvarna mainboard and charging-station warranty coverage",
+        "Zero-modification plug-and-play fit with factory foam gasket alignment"
+      ],
+      "queryES": "Bateria original Husqvarna Automower 18.5V 589586201",
+      "queryUS": "Husqvarna 18.5V genuine Automower replacement battery 589586201",
+      "rivalComparison": "Versus the Cameron Sino High-Capacity Automower Battery Pack, Husqvarna’s OEM module costs nearly triple upfront ($145 vs. $50) and holds fewer watt-hours, yet guarantees flawless mainboard compatibility and dealer warranty compliance on newer 315X and 430X units.",
+      "summary": "Husqvarna’s 18.5V Genuine Automower Replacement Battery (commonly SKU 589586201 or 590214202 at 2.0Ah / 36 Wh for 310/315/315X units) pairs factory-matched lithium cells with a proprietary NTC thermistor and BMS firmware handshake. Automower stations monitor battery temperature and draw continuously; genuine packs eliminate overheating halts during 100°F afternoons or 40% (22°) slope climbs. Consuming ~115 kWh/yr ($18.40/yr at $0.16/kWh), this OEM module sustains 600–800 cycles and shields expensive mainboards from charging voltage spikes across a full 5-year service horizon.",
+      "yardCapacity": "0.20–0.40 acres (Automower 115H, 310, 315, 315X)"
+    },
+    {
+      "badge": "Best Out-of-Warranty Value",
+      "bestFor": "Out-of-warranty Year-4 Automowers maximizing watt-hours per dollar",
+      "brand": "Cameron Sino",
+      "cons": [
+        "Voids active Husqvarna factory warranties if installed early",
+        "Requires careful serial-year matching to confirm connector pin alignment"
+      ],
+      "cuttingHeight": "1.2\"–3.6\" (Cool-season Fescue & warm-season Bermuda)",
+      "maxSlope": "40% (22°) inclines; 18.5V / 3400mAh (62.9 Wh)",
+      "name": "Cameron Sino High-Capacity Automower Battery Pack",
+      "navigationTech": "Aftermarket 18.5V harness with over-current and short-circuit PCB",
+      "priceTier": "$38–$62",
+      "pros": [
+        "62.9 Wh capacity extends mowing windows by 50%–70% over 2.0Ah OEM",
+        "Costs $80–$100 less than genuine Husqvarna replacement packs",
+        "Includes RoHS/CE circuit protection against short circuits and over-discharge"
+      ],
+      "queryES": "Bateria Cameron Sino Husqvarna Automower 18.5V",
+      "queryUS": "Cameron Sino 18.5V Husqvarna Automower replacement battery",
+      "rivalComparison": "Compared to the Husqvarna 18.5V Genuine Automower Replacement Battery, Cameron Sino delivers 75% more capacity for one-third the price, making it the pragmatic choice once factory warranties expire—provided you verify exact pinout polarity before ordering.",
+      "summary": "Priced around $45 to $55 on Amazon, the Cameron Sino High-Capacity Automower Battery Pack delivers 18.5V at 3400mAh (62.9 Wh)—nearly 75% more energy than Husqvarna’s 2.0Ah OEM pack. Built to ISO9001 and RoHS standards with over-charge and thermal protection, it lets out-of-warranty 315 and 315X mowers run longer passes across 0.40-acre lawns before following the guide wire home. While aftermarket cells typically fade around Year 3 (400–500 cycles), buying two packs over five years undercuts one OEM purchase at ~120 kWh/yr.",
+      "yardCapacity": "0.25–0.55 acres (Automower 310, 315, 315X, 430X)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Spec the Right Replacement Battery for Your US Yard",
+    "paragraphs": [
+      "Start by matching capacity to yard acreage and tree cover rather than buying the cheapest pack listed on Amazon. Open 0.25-acre Bermuda lawns kept at 1.2\" to 2.0\" run cleanly on a 4.0Ah Worx WA3578 or 2.0Ah Husqvarna OEM pack. Once properties reach 0.40 to 0.55 acres—or wind around oak trees and mulch beds that force constant turns—step up to 6.0Ah (120 Wh) or 3.4Ah (62.9 Wh) cells.",
+      "Next, align battery chemistry with regional grass height and summer heat. Cool-season Tall Fescue in the Midwest and Mid-Atlantic demands 3.0\" to 4.0\" cutting heights, pulling higher sustained wattage than short Southern Bermuda. In Sunbelt states where dock temperatures exceed 95°F, prioritize packs with active thermal wraps (Worx PowerShare PRO) or calibrated NTC thermistors (Husqvarna OEM) to stop thermal charging lockouts.",
+      "Finally, calculate 5-year blade and battery TCO together. Swapping 0.75mm blades every 5 to 6 weeks keeps cutting friction low, stretching lithium pack longevity by 100+ cycles. Always verify your Husqvarna serial-year parts diagram before ordering—three-pin and five-pin Automower harnesses vary by production year—and check Worx battery-bay depth on older pre-2019 Landroid chassis."
+    ]
+  },
+  "wordCount": 1603,
+  "readTimeMinutes": 7
+}

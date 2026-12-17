@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg-canvas: #f5f2eb;
+  --bg-surface: #fdfbf7;
+  --bg-stone: #eae4d7;
+  --ink-primary: #131e24;
+  --ink-secondary: #394b54;
+  --ink-muted: #5d6f78;
+  --line-blueprint: rgba(19, 30, 36, 0.12);
+  --turf-emerald: #1e5b3a;
+  --turf-tint: #e3efe8;
+  --amber-cta: #c47a2c;
+  --amber-cta-hover: #a8641d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+  }
+
+  body {
+    font-family: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif-display {
+    font-family: var(--font-instrument-serif), Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  code,
+  .font-mono-tech {
+    font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  }
+}
+
+/* Saltline architectural blueprint surface */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(19, 30, 36, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(19, 30, 36, 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 242, 235, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 242, 235, 0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* prunex1.com 60fps GPU-only reveal & spotlight system */
+[data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+[data-reveal].is-in {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.split .split-line {
+  display: inline-block;
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.split.is-in .split-line {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.spot {
+  position: relative;
+  overflow: hidden;
+}
+
+.spot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(30, 91, 58, 0.08),
+    transparent 65%
+  );
+}
+
+.spot:hover::before {
+  opacity: 1;
+}
+
+[data-magnetic] {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.2s ease, box-shadow 0.2s ease;
+  will-change: transform;
+}
+
+/* Subtle architectural path dash draw for Hero SVG */
+@keyframes rtkPulse {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.16);
+  }
+}
+
+.rtk-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: rtkPulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal],
+  .split .split-line {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .rtk-pulse {
+    animation: none !important;
+  }
+}

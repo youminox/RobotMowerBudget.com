@@ -1,0 +1,262 @@
+{
+  "id": 193,
+  "type": "transactional",
+  "cluster": "brand-and-model-reviews",
+  "slug": "best-worx-landroid-models-compared",
+  "primaryKeyword": "best worx landroid robot mower models compared",
+  "secondaryKeywords": [
+    "best worx landroid robot mower models compared amazon",
+    "worx landroid s wr165",
+    "worx landroid m wr147",
+    "worx lineup comparison"
+  ],
+  "title": "Worx Landroid Models Compared (WR165 vs WR147 vs WR155 vs Vision)",
+  "metaDescription": "Boundary-wire savings vs camera-only simplicity: compare every US Worx Landroid model, deck width, PowerShare battery capacity, and upgrade modules.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Worx Lineup",
+  "directAnswer": "For most US homeowners, the Worx Landroid M WR147 wins the best 5-year Total Cost of Ownership in Worx's lineup. Priced around $750–$950, it covers 1/4 acre (10,890 sq ft), cuts Tall Fescue up to 3.5 inches, climbs 35% slopes, and runs on a 4.0 Ah PowerShare battery—breaking even against $65/visit lawn crews in 5 to 6 months.",
+  "keyTakeaways": [
+    "Cut height drives US turf fit: WR165 (2.0\"–3.5\"), WR147 (1.5\"–3.5\"), and WR155 (1.5\"–3.5\") suit Tall Fescue, whereas Vision WR206/WR208 top out at 1.2\"–2.4\" (30–60 mm).",
+    "Wired models climb steeper 35% (19°–20°) grades; Vision WR206 and WR208 cap at 30% (17°).",
+    "Annual US grid draw stays at 35–68 kWh/yr—just $5.60–$10.88/year at $0.16/kWh ($11–$23 in $0.34/kWh states).",
+    "Against a $65/visit US crew (28 cuts = $1,820/yr), the WR147 breaks even in 5.5 mowing months."
+  ],
+  "comparisonTable": {
+    "caption": "Worx Landroid US Lineup Specs, Slope Ratings, and Street Pricing Comparison",
+    "headers": [
+      "Model",
+      "Capacity/Fit",
+      "Nav Tech / Build",
+      "Max Slope / Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Worx Landroid S WR165",
+        "1/8 Acre (5,445 sq ft)",
+        "Boundary Wire + AIA, 7\" Cut, 2.0 Ah",
+        "35% (19°), 2.0\"–3.5\" Cut",
+        "$580–$750"
+      ],
+      [
+        "Worx Landroid M WR147",
+        "1/4 Acre (10,890 sq ft)",
+        "Boundary Wire + AIA, 7\" Offset, 4.0 Ah",
+        "35% (19°), 1.5\"–3.5\" Cut",
+        "$750–$950"
+      ],
+      [
+        "Worx Landroid L WR155",
+        "1/2 Acre (21,780 sq ft)",
+        "Boundary Wire + AIA, 8\" Dual-Brushless, 6.0 Ah",
+        "35% (20°), 1.5\"–3.5\" Cut",
+        "$1,150–$1,400"
+      ],
+      [
+        "Worx Landroid Vision WR206",
+        "1/6 Acre (~6,450 sq ft)",
+        "140° HDR AI Camera (Wire-Free), 7.1\" Cut, 2.0 Ah",
+        "30% (17°), 1.2\"–2.4\" Cut",
+        "$900–$1,250"
+      ],
+      [
+        "Worx Landroid Vision WR208",
+        "1/5 Acre (~8,600 sq ft)",
+        "140° HDR AI Camera (Wire-Free), 7.5\" Cut, 4.0 Ah",
+        "30% (17°), 1.2\"–2.4\" Cut",
+        "$1,100–$1,450"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "If your grass meets a neighbor's identical turf without a physical border, you must lay Worx magnetic boundary strip ($45/50 ft) for Vision—partially offsetting its wire-free advantage.",
+        "title": "Engineering Check: US Shade & Edge Contrast"
+      },
+      "heading": "Boundary Wire AIA vs. Vision Camera Navigation on US Lawns",
+      "id": "boundary-wire-aia-vs-vision-camera-navigation",
+      "paragraphs": [
+        "Worx splits its US lineup between wired AIA mowers (WR165, WR147, WR155) and wire-free Vision units (WR206, WR208). Boundary-wire models follow a buried 16-gauge copper loop with 99.9% perimeter reliability regardless of heavy oak canopy, fallen leaves, or dusk runs. Their Artificial Intelligence Algorithm pivots cleanly inside tight 36-inch side gates, though homeowners must budget 3–4 hours upfront to peg wire and repair rare aerator cuts.",
+        "The Vision WR206 and WR208 skip perimeter wire using a 140-degree HDR camera trained on turf-versus-hardscape contrast. They excel around brick patios and raised stone beds, yet hesitate where creeping Bermuda blends into dark pine-straw mulch or unedged neighbor lawns. Vision also needs Worx's optional LED headlight for night mowing and magnetic strips across concrete sidewalks."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Expect $175–$260 total in 5-year wear items (blades, power, and one battery) across any Worx Landroid—less than four traditional lawn crew visits.",
+        "title": "5-Year Operating Cost Baseline"
+      },
+      "heading": "5-Year US Ownership Math: Electricity, Blades, and PowerShare Batteries",
+      "id": "five-year-us-tco-electricity-blades-batteries",
+      "paragraphs": [
+        "Across a 28-week US mowing season, Worx Landroid electricity costs stay nearly invisible. Even the half-acre WR155 draws roughly 65 kWh annually—just $10.40/year at the $0.16/kWh US average, or $22.10/year in $0.34/kWh markets. Consumables stay predictable: three 0.75mm double-edged razor blades swapped every 6 weeks run $16–$22/year, plus one replacement 20V PowerShare battery ($65–$125) around Year 4 after 600–800 charge cycles.",
+        "Compare that against a US mowing crew charging $65 per visit ($1,820/year across 28 visits, or $9,100 over five years). A WR147 purchased for $850 reaches full break-even in 5.5 mowing months and nets roughly $7,950 in five-year savings. Even the $1,300 WR155 or Vision WR208 pays back before Season 1 ends."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes—on the wired WR165, WR147, and WR155, which adjust up to 3.5 inches and handle dense Tall Fescue when scheduled 4 to 5 days weekly to shave 1/4-inch tips. European-spec Vision WR206 and WR208 decks typically max out at 2.4 inches (60 mm), which stresses Tall Fescue in midsummer.",
+      "question": "Can Worx Landroid mowers cut thick US Tall Fescue at 3.5 inches?"
+    },
+    {
+      "answer": "Charging a Worx Landroid costs roughly $5.60 to $10.88 per year at the $0.16/kWh US average rate. Depending on model capacity, annual grid draw ranges from 35 to 68 kWh—similar to leaving one 100-watt bulb on overnight. Even in $0.34/kWh states, annual electricity remains under $23.",
+      "question": "How much does it cost to charge a Worx Landroid per year in the US?"
+    },
+    {
+      "answer": "For most US yards, yes. While Vision saves a 3-hour perimeter wire install, the WR147 and WR155 cost less per square foot, climb 35% slopes, cut up to 3.5 inches, and ignore dark mulch or unedged neighbor lawns. Vision suits smaller, cleanly bordered warm-season lawns best.",
+      "question": "Are the WR147 and WR155 worth buying over the wire-free Vision WR206 or WR208?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mammotion-luba-rtk-relocation-and-map-shift-rules",
+    "segway-navimow-x3-series-review",
+    "segway-navimow-h1500n-h3000n-vf-review",
+    "segway-navimow-i105n-vs-navimow-i110n"
+  ],
+  "amazonBrandsModels": [
+    "Worx Landroid S WR165",
+    "Worx Landroid M WR147",
+    "Worx Landroid L WR155",
+    "Worx Landroid Vision WR206",
+    "Worx Landroid Vision WR208"
+  ],
+  "products": [
+    {
+      "badge": "Best Budget Entry",
+      "bestFor": "Compact flat yards under 4,500 sq ft",
+      "brand": "Worx",
+      "cons": [
+        "Small 2.0 Ah pack forces frequent recharges",
+        "Requires staking perimeter boundary wire"
+      ],
+      "cuttingHeight": "2.0\" – 3.5\"",
+      "maxSlope": "35% (19°)",
+      "name": "Worx Landroid S WR165",
+      "navigationTech": "Boundary Wire + AIA Smart Routing",
+      "priceTier": "$580 – $750",
+      "pros": [
+        "Lowest entry price in Worx US lineup",
+        "2.0\"–3.5\" cut range fits Tall Fescue",
+        "Shares 20V PowerShare tool batteries"
+      ],
+      "queryES": "Worx Landroid S WR165 robot cortacesped",
+      "queryUS": "Worx Landroid S WR165 robot lawn mower",
+      "rivalComparison": "Compared with the Worx Landroid M WR147, the WR165 saves roughly $175 upfront but carries half the battery capacity (2.0 Ah vs. 4.0 Ah) and starts at a 2.0-inch minimum cut, making it unsuitable for low-cut Southern Bermuda lawns.",
+      "summary": "Built for compact US yards up to 1/8 acre (5,445 sq ft), the WR165 pairs a 7-inch 3-blade floating deck with a 20V 2.0 Ah PowerShare battery (40 Wh) and 35% (19°) slope traction. Its 2.0-to-3.5-inch height dial fits Cool-Season Kentucky Bluegrass and Tall Fescue, while Worx's Artificial Intelligence Algorithm threads narrow 36-inch side gates reliably and pauses during rain. With 0.75mm razor blades swapped every 6 weeks ($16/year) and 35 kWh/year grid draw ($5.60 at $0.16/kWh), 5-year ownership costs around $840—including one $65 replacement battery in Year 4.",
+      "yardCapacity": "1/8 Acre (5,445 sq ft)"
+    },
+    {
+      "badge": "Best Overall TCO",
+      "bestFor": "Suburban 6,000–10,000 sq ft US lawns",
+      "brand": "Worx",
+      "cons": [
+        "Random-bounce AIA leaves faint tracks initially",
+        "Wire breaks need manual splice repair"
+      ],
+      "cuttingHeight": "1.5\" – 3.5\"",
+      "maxSlope": "35% (19°)",
+      "name": "Worx Landroid M WR147",
+      "navigationTech": "Boundary Wire + AIA + Cut-to-Edge",
+      "priceTier": "$750 – $950",
+      "pros": [
+        "1.5\"–3.5\" range covers Bermuda and Fescue",
+        "4.0 Ah battery doubles WR165 runtime",
+        "Offset blade cuts close to pavers"
+      ],
+      "queryES": "Worx Landroid M WR147 robot cortacesped",
+      "queryUS": "Worx Landroid M WR147 20V robot lawn mower",
+      "rivalComparison": "Against the wire-free Worx Landroid Vision WR208, the WR147 costs $300–$500 less upfront, covers 25% more turf (10,890 vs. 8,600 sq ft), and reaches 3.5 inches for US Tall Fescue, though you must install perimeter wire once.",
+      "summary": "The WR147 hits the sweet spot for quarter-acre US suburbs, combining a 7-inch offset Cut-to-Edge blade disc with a 20V 4.0 Ah (80 Wh) PowerShare battery. Its 1.5-to-3.5-inch height range covers both low-cut Southern Bermuda and tall Northern Fescue, while its offset rotor trims within 1 inch of hard pavers. Rated for 35% (19°) inclines with brushless drive motors, it draws about 48 kWh/year ($7.68 at $0.16/kWh). Over five years—adding $90 in 0.75mm blades and one $95 4.0 Ah battery—total hardware spend stays near $1,060 versus $8,500+ for lawn crews.",
+      "yardCapacity": "1/4 Acre (10,890 sq ft)"
+    },
+    {
+      "badge": "Best for Half-Acre",
+      "bestFor": "Large 12,000–20,000 sq ft suburban lots",
+      "brand": "Worx",
+      "cons": [
+        "Higher $1,150+ price and 28-lb weight",
+        "Requires 800+ ft of boundary wire"
+      ],
+      "cuttingHeight": "1.5\" – 3.5\"",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid L WR155",
+      "navigationTech": "Boundary Wire + AIA + Dual Brushless",
+      "priceTier": "$1,150 – $1,400",
+      "pros": [
+        "6.0 Ah battery powers long 1/2-acre runs",
+        "8-inch deck cuts 14% wider per pass",
+        "Heavy chassis grips 35% slopes cleanly"
+      ],
+      "queryES": "Worx Landroid L WR155 robot cortacesped",
+      "queryUS": "Worx Landroid L WR155 1/2 acre robot mower",
+      "rivalComparison": "Compared with the Worx Landroid M WR147, the WR155 doubles yard capacity from 1/4 to 1/2 acre using an 8-inch deck and 6.0 Ah battery, making it essential above 11,000 sq ft where the WR147 runs nonstop.",
+      "summary": "Designed for half-acre US properties up to 21,780 sq ft, the WR155 steps up to a wider 8-inch cutting disc, heavier chassis, and a 20V 6.0 Ah (120 Wh) PowerShare pack. Dual high-efficiency brushless wheel motors maintain 35% (20°) hill traction without bogging down in thick St. Augustine or Tall Fescue set at 3.5 inches. Electricity consumption averages 65 kWh/year ($10.40 at $0.16/kWh). Factoring $105 in 0.75mm replacement blades and one $125 6.0 Ah battery over five seasons, 5-year TCO lands near $1,550—under a single year of $95/visit half-acre lawn service.",
+      "yardCapacity": "1/2 Acre (21,780 sq ft)"
+    },
+    {
+      "badge": "Wire-Free Entry",
+      "bestFor": "Small wire-free lawns under 5,500 sq ft",
+      "brand": "Worx",
+      "cons": [
+        "2.4\" max cut stresses Tall Fescue",
+        "Needs clear turf-to-bed visual contrast"
+      ],
+      "cuttingHeight": "1.2\" – 2.4\" (30–60 mm)",
+      "maxSlope": "30% (17°)",
+      "name": "Worx Landroid Vision WR206",
+      "navigationTech": "140° HDR AI Camera (Wire-Free)",
+      "priceTier": "$900 – $1,250",
+      "pros": [
+        "Zero perimeter wire installation required",
+        "Neural camera avoids yard obstacles",
+        "IPX5 chassis rinses with garden hose"
+      ],
+      "queryES": "Worx Landroid Vision WR206 sin cable perimetral",
+      "queryUS": "Worx Landroid Vision WR206 wire free robot mower",
+      "rivalComparison": "Against the Worx Landroid S WR165, the Vision WR206 spares you a weekend of staking boundary wire and adds visual obstacle avoidance, but costs $350–$500 more and sacrifices the 3.5-inch upper cut height.",
+      "summary": "The Vision WR206 eliminates boundary wire entirely by using a 140-degree HDR wide-angle camera and onboard neural network to distinguish grass from concrete, mulch, and obstacles. Rated for 600 m² (~1/6 acre or 6,450 sq ft), it pairs a 7.1-inch Cut-to-Edge disc with a 20V 2.0 Ah PowerShare battery and IPX5 hose-washable body. Its 1.2-to-2.4-inch deck excels on Bermuda and Zoysia but sits too low for tall Fescue. Drawing roughly 40 kWh/year ($6.40 at $0.16/kWh), 5-year TCO approaches $1,300 including $85 in blades and one $65 battery.",
+      "yardCapacity": "1/6 Acre (~6,450 sq ft)"
+    },
+    {
+      "badge": "Best Wire-Free Midsize",
+      "bestFor": "Wire-free 5,500–8,000 sq ft warm-season lawns",
+      "brand": "Worx",
+      "cons": [
+        "Limited 30% slope vs. 35% wired units",
+        "Older Gen-1 Vision stock is thinning"
+      ],
+      "cuttingHeight": "1.2\" – 2.4\" (30–60 mm)",
+      "maxSlope": "30% (17°)",
+      "name": "Worx Landroid Vision WR208",
+      "navigationTech": "140° HDR AI Camera + RFID Zones",
+      "priceTier": "$1,100 – $1,450",
+      "pros": [
+        "4.0 Ah pack fits 1/5-acre lawns",
+        "RFID tags manage driveway crossings",
+        "Camera dodges hoses and yard toys"
+      ],
+      "queryES": "Worx Landroid Vision WR208 robot cortacesped",
+      "queryUS": "Worx Landroid Vision WR208 robot lawn mower",
+      "rivalComparison": "Compared with the Worx Landroid Vision WR206, the WR208 doubles battery capacity (4.0 Ah vs. 2.0 Ah) and stretches single-charge cutting sessions across 1/5 acre, making it far more practical for busy yards with patio furniture.",
+      "summary": "Stepping up from the WR206, the Vision WR208 upgrades the PowerShare pack to 4.0 Ah (80 Wh) and widens coverage to 800 m² (~1/5 acre or 8,600 sq ft) with a 7.5-inch Cut-to-Edge blade disc. Its 140-degree HDR camera handles midday sun and shaded oak borders better than bump sensors, while optional magnetic strips bridge driveways between zones. Expect 52 kWh/year grid consumption ($8.32 at $0.16/kWh). Including $95 in 0.75mm blades and one $95 battery swap, 5-year ownership runs near $1,520—still beating lawn crews by over $7,000.",
+      "yardCapacity": "1/5 Acre (~8,600 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose the Right Worx Landroid for Your US Yard",
+    "paragraphs": [
+      "Start by measuring net turf square footage—subtracting your house footprint, driveway, and mulch beds—then apply a 20% capacity buffer. Because US summer humidity accelerates growth, sizing the WR165 (5,445 sq ft) for a 4,200 sq ft yard or the WR147 (10,890 sq ft) for an 8,500 sq ft lot keeps daily runtimes under 5 hours instead of forcing nonstop 12-hour shifts that wear wheel gearboxes early.",
+      "Next, match your grass species to the cutting deck. Northern Tall Fescue and Kentucky Bluegrass need 3.0 to 3.5 inches during July heat to shade roots and block crabgrass—ruling out Vision WR206 and WR208 decks that cap at 2.4 inches (60 mm). Southern Bermuda and Zoysia thrive at 1.5 to 2.0 inches, making the WR147, WR155, or Vision series strong fits.",
+      "Finally, weigh slope steepness and yard borders before choosing wire versus camera. Grades between 31% and 35% (18°–20°), dense tree shade, or unedged property lines favor the WR147 or WR155 with Worx Off-Limits strips. Choose the Vision WR206 or WR208 only on lawns under 1/5 acre with slopes below 30% and crisp hardscape edging around every bed."
+    ]
+  },
+  "wordCount": 1782,
+  "readTimeMinutes": 8
+}

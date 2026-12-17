@@ -1,0 +1,174 @@
+{
+  "id": 42,
+  "type": "informational",
+  "cluster": "brand-and-model-reviews",
+  "slug": "husqvarna-automower-blinking-blue-yellow-green-light-codes",
+  "primaryKeyword": "husqvarna automower charging station blinking blue yellow light",
+  "secondaryKeywords": [
+    "husqvarna automower charging station blinking blue yellow light guide",
+    "husqvarna diagnostics robot mower",
+    "us residential lawn automation",
+    "kolsol f02 underground wire locator"
+  ],
+  "title": "Husqvarna Automower Charging Base LED Codes Explained",
+  "metaDescription": "Decode solid green, flashing blue (loop break), flashing yellow (guide wire), and solid red base station LEDs to isolate faults in 5 minutes.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Husqvarna Diagnostics",
+  "directAnswer": "A Husqvarna Automower charging station blinking blue yellow light signals two distinct perimeter breaks: blinking blue indicates an open main boundary loop (AL to AR terminals), while blinking yellow identifies a severed guide wire (GUIDE terminal). On a 0.4-acre Husqvarna Automower 115H (4G) installation, locate both faults in 20 minutes using a $35 Kolsol F02 tracer and $15 3M Scotchlok 314 connectors.",
+  "keyTakeaways": [
+    "Blinking blue halts mowing via an open AL-to-AR boundary loop; blinking yellow flags a broken GUIDE wire on models like the Husqvarna Automower 115H (4G).",
+    "Healthy 18-AWG loops read under 20 ohms on a multimeter; readings above 30 ohms or OL confirm corrosion or a clean cut.",
+    "A $35 Kolsol F02 locator and $15 3M Scotchlok 314 gel connectors eliminate $125–$195 dealer repair dispatches.",
+    "A 115H draws 50–70 kWh yearly ($5.50–$23.80 at $0.11–$0.34/kWh), keeping 5-year TCO roughly $9,000 below weekly mow crews."
+  ],
+  "comparisonTable": {
+    "caption": "Husqvarna Automower Charging Station LED Codes, Root Causes, and US Repair Costs",
+    "headers": [
+      "LED Status",
+      "Circuit Fault",
+      "Mower Behavior",
+      "Diagnostic Fix",
+      "DIY vs. Dealer Cost"
+    ],
+    "rows": [
+      [
+        "Solid Green",
+        "Continuous AL/AR & GUIDE loops",
+        "Mows and docks on schedule",
+        "Normal operation; verify timer settings",
+        "$0"
+      ],
+      [
+        "Blinking Green",
+        "ECO Mode active (loop powered off)",
+        "No signal while docked",
+        "Disable ECO mode for secondary-zone drops",
+        "$0"
+      ],
+      [
+        "Blinking Blue",
+        "Open boundary wire (AL to AR)",
+        "Stops immediately; No Loop Signal error",
+        "Trace via Kolsol F02; splice with Scotchlok 314",
+        "$15–$50 DIY / $145+ Dealer"
+      ],
+      [
+        "Blinking Yellow",
+        "Open guide wire (GUIDE to splice)",
+        "Mows, but fails to follow guide home",
+        "Swap GUIDE to AL pin; repair junction splice",
+        "$15–$50 DIY / $145+ Dealer"
+      ],
+      [
+        "Flashing Red",
+        "Internal base-plate antenna fault",
+        "Cannot align onto charging contacts",
+        "Inspect base harness; replace antenna plate",
+        "$85–$140 Part / $220+ Dealer"
+      ],
+      [
+        "Solid Red",
+        "Charging station PCB hardware failure",
+        "Zero loop signal and zero charging",
+        "Verify 28V power supply; swap station PCB",
+        "$180–$260 PCB / $320+ Dealer"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Unplug the power transformer, pull the AL connector, and push the GUIDE wire onto the AL pin. If blinking blue turns solid green, your guide circuit and PCB are healthy, proving the break lies strictly along the AL-to-AR boundary wire.",
+        "title": "The 60-Second AL/GUIDE Terminal Swap Test"
+      },
+      "heading": "Decoding Blinking Blue vs. Blinking Yellow Loop Telemetry",
+      "id": "blue-vs-yellow-loop-telemetry",
+      "paragraphs": [
+        "When homeowners spot a husqvarna automower charging station blinking blue yellow light pattern, the base tower is isolating two separate low-voltage circuits. Blinking blue means the primary boundary loop between the AL and AR terminals is broken, triggering an immediate 'No Loop Signal' shutdown. Conversely, blinking yellow signals an open guide wire between the GUIDE terminal and its boundary-loop splice.",
+        "On a Husqvarna Automower 115H (4G)—sized for up to 0.4 acres (17,400 sq ft), 2.0- to 3.6-inch cutting heights, and 30% (17°) interior slopes—the guide wire is critical because the mower relies exclusively on it for docking. Since blinking blue overrides yellow in priority reporting, fixing the perimeter loop first often uncovers a secondary blinking yellow fault or causes alternating flashes when moisture bridges two corroded splices."
+      ]
+    },
+    {
+      "bullets": [
+        "Unplug AL, AR, and GUIDE connectors before energizing the Kolsol F02 transmitter so test voltage never back-feeds the charging PCB.",
+        "Install a fresh 9V battery in the transmitter; weak voltage drops audible tracing tone past 300 feet of buried wire.",
+        "Divide large 0.35- to 0.4-acre perimeters into 100-foot test segments if lawn aeration punctured multiple spots along 15% boundary slopes."
+      ],
+      "heading": "Pinpointing Buried Breaks With a Multimeter and Kolsol F02",
+      "id": "resistance-testing-and-kolsol-f02-tracing",
+      "paragraphs": [
+        "Before walking 800 linear feet of yard edging, verify loop resistance at the station using a multimeter set to ohms. Disconnect AL and AR plugs; a sound 1,000-foot loop of 18-AWG boundary wire reads roughly 6 to 15 ohms. Readings above 30 ohms indicate oxidized copper inside an aging splice, while an OL readout confirms a full break.",
+        "Next, attach a Kolsol F02 Underground Wire Locator ($25–$40 on Amazon) rated to trace buried cable 3 feet deep across 1,000 feet. Clip the red lead onto one disconnected loop leg, sink a screwdriver into damp soil for the black ground clamp, and sweep the handheld probe 2 inches above turf until the steady carrier tone drops sharply."
+      ]
+    },
+    {
+      "callout": {
+        "body": "A nicked wire can hold a solid green LED on dry afternoons, then trigger blinking blue whenever morning sprinklers run. Cut out blackened copper completely and bridge a fresh 6-inch jumper using two 3M Scotchlok 314 connectors.",
+        "title": "Eliminate 'False Green' Moisture Breaks"
+      },
+      "heading": "Waterproof Gel Splicing and Hardware Failure Prevention",
+      "id": "ipx8-gel-splicing-and-blade-upkeep",
+      "paragraphs": [
+        "Standard twist-on wire nuts and vinyl tape corrode within three to six months in irrigated US turf, wicking groundwater until copper fails and re-triggers a blinking blue or yellow LED. Bridge every located break with 3M Scotchlok 314 Waterproof Gel Connectors ($12–$18 per 20-pack on Amazon), built with IPX8 mineral-oil grease and self-stripping U-contacts for 14–22 AWG cable.",
+        "Leave wire insulation intact, insert clean wire ends flush against the clear housing stop, and press flat with parallel-jaw pliers until sealant beads slightly. While servicing the yard, replace dull 0.6mm–0.75mm razor blades on the 115H's 8.7-inch cutting disc every four to six weeks so thick turf never forces drive wheels to spin and snag shallow corner wire."
+      ]
+    },
+    {
+      "heading": "Charging Base Electricity Costs, ECO Mode, and Red LED Faults",
+      "id": "base-station-kwh-and-eco-mode-math",
+      "paragraphs": [
+        "Distinguish buried-wire alerts from green and red station codes. A flashing green light means ECO mode is active, powering down loop and guide signals while docked to save standby electricity. However, lifting a Husqvarna Automower 115H (4G) off an ECO-mode base for an isolated side lawn triggers a 'No Loop Signal' error unless ECO mode is disabled first.",
+        "Red LEDs isolate station hardware failures: flashing red signals a damaged base-plate loop antenna, whereas solid red indicates a failed charging PCB ($180–$260 part). Operating electricity remains tiny either way. Recharging an 18V 2.0Ah (36Wh) battery across a 7-month US mowing season draws 50 to 70 kWh annually—costing just $5.50 to $23.80 per year across $0.11/kWh to $0.34/kWh US electric rates, making ECO mode purely optional."
+      ]
+    },
+    {
+      "bullets": [
+        "5-year DIY Automower 115H TCO: ~$1,439 total, covering mower, battery refresh, blades, splices, and kWh.",
+        "5-year US lawn crew cost at $75/visit: ~$10,500, preserving ~$9,061 in homeowner equity."
+      ],
+      "heading": "5-Year TCO: DIY Wire Diagnostics vs. Dealer Calls and Mow Crews",
+      "id": "five-year-tco-diy-repair-vs-dealer",
+      "paragraphs": [
+        "Tracing a blinking blue or yellow LED yourself protects the financial payback of US residential lawn automation. Husqvarna dealer truck rolls typically bill $125 to $195 per visit for basic boundary-wire diagnostics; three trimmer or aeration cuts over five years cost $375 to $585 in labor. Owning a Kolsol F02 tracer and 3M Scotchlok 314 connectors keeps five-year wire upkeep under $55.",
+        "Across five seasons on a 0.35-acre yard, a Husqvarna Automower 115H (4G) (~$1,099), one Year-4 replacement battery (~$110), 0.6mm–0.75mm blades (~$115), splice supplies (~$50), and power (~$65 at the $0.17/kWh US average) total ~$1,439. Traditional US mow crews charging $50 to $110 per weekly visit ($75 average across 28 weeks) cost $2,100 yearly, or $10,500 over five years."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Alternating or consecutive blue and yellow flashes indicate two concurrent faults: an open boundary loop (blinking blue) plus a severed guide wire (blinking yellow), or water intrusion inside a shared splice. Because blue loop errors take priority on most boards, restore AL-to-AR continuity first using 3M Scotchlok 314 connectors, then recheck whether yellow clears.",
+      "question": "Why is my Husqvarna Automower charging station blinking blue and yellow at the same time?"
+    },
+    {
+      "answer": "Yes, the Husqvarna Automower 115H (4G) continues mowing inside an intact boundary wire when the LED blinks yellow, because yellow only faults the guide wire. However, the 115H relies exclusively on its guide wire to locate the charging base, so it will wander until its 18V 2.0Ah battery drains completely in the turf.",
+      "question": "Can a Husqvarna Automower 115H still mow if the charging station light is blinking yellow?"
+    },
+    {
+      "answer": "The Kolsol F02 Underground Wire Locator detects buried 14- to 22-AWG boundary wire up to 3 feet deep and 1,000 feet long, easily covering standard 1- to 3-inch Automower burial depths. Always disconnect all spade plugs from the charging base first and push the black ground probe into damp soil for sharp signal tone drop-off.",
+      "question": "How deep can the Kolsol F02 wire locator detect a broken Automower boundary wire?"
+    },
+    {
+      "answer": "Only disable ECO mode if you manually carry your mower to isolated secondary grass zones. Flashing green saves standby loop energy while docked—roughly 5 to 12 kWh per season ($0.85 to $4.00 at US residential rates). Turning ECO mode off costs pennies annually while providing instant solid-green loop verification.",
+      "question": "Should I disable ECO mode on my Husqvarna charging base to stop flashing green lights?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "husqvarna-automower-430xh-450xh-nera-review",
+    "dreame-roboticmower-a1-pro-a2-review",
+    "how-to-choose-right-robot-mower-brand-us-support",
+    "best-robot-lawn-mowers-1-acre-large-yards"
+  ],
+  "amazonBrandsModels": [
+    "Kolsol F02 Underground Wire Locator",
+    "3M Scotchlok 314 Waterproof Gel Connectors",
+    "Husqvarna Automower 115H (4G)"
+  ],
+  "wordCount": 1396,
+  "readTimeMinutes": 6
+}

@@ -1,0 +1,234 @@
+{
+  "id": 23,
+  "type": "transactional",
+  "cluster": "head-to-head-comparisons",
+  "slug": "segway-navimow-i105n-vs-navimow-i110n",
+  "primaryKeyword": "segway navimow i105n vs i110n",
+  "secondaryKeywords": [
+    "segway navimow i105n vs i110n amazon",
+    "segway navimow i105n",
+    "segway navimow i110n",
+    "i105n vs. i110n comparison"
+  ],
+  "title": "Segway Navimow i105N vs. i110N: Which Capacity Pays Off?",
+  "metaDescription": "Battery size, max mapping cap (0.125 vs 0.25 acre), recharge speed, and $300 price gap—see which Navimow i-Series model fits your lot.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "i105N vs. i110N",
+  "directAnswer": "For most US homeowners, the Segway Navimow i110N wins the segway navimow i105n vs i110n matchup. At roughly $1,299 on Amazon, its 5.1 Ah battery doubles the i105N's runtime to 120 minutes and cuts charging cycles in half on 0.20–0.25 acre lawns. Compared with $65/visit lawn crews, the i110N breaks even in 8 months and saves $5,400+ over five years.",
+  "keyTakeaways": [
+    "Both Navimow models cut 2.0\"–3.6\" and climb 30% (16.5°) slopes; ANTHBOT Genie 1000 and MOVA 1000 LiDAR tackle 45% (24°) grades and dip to 1.2\" for Bermuda turf.",
+    "Annual power draw stays at 38–52 kWh/year—roughly $6.08 to $8.32 at $0.16/kWh US average, or up to $17.68 in $0.34/kWh coastal markets.",
+    "Against a $65/biweekly mowing service, the $799-street i105N breaks even in 5 months, while the $1,299 i110N breaks even in 8 months.",
+    "Doubling capacity (5.1 Ah vs. 2.55 Ah) lets the i110N finish 10,800 sq ft with 50% fewer charge cycles, delaying a $160–$190 battery swap by 18–24 months."
+  ],
+  "comparisonTable": {
+    "caption": "Segway Navimow i105N vs. i110N and Wire-Free Rivals: Specs & Pricing",
+    "headers": [
+      "Model",
+      "Capacity / Fit",
+      "Nav Tech / Build",
+      "Max Slope / Cut",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i105N",
+        "0.125 acre (5,445 sq ft); 2.55 Ah",
+        "EFLS 2.0 RTK + 140° Vision; IP66",
+        "30% (16.5°) / 2.0\"–3.6\"",
+        "$799–$999"
+      ],
+      [
+        "Segway Navimow i110N",
+        "0.25 acre (10,800 sq ft); 5.1 Ah",
+        "EFLS 2.0 RTK + 140° Vision; IP66",
+        "30% (16.5°) / 2.0\"–3.6\"",
+        "$1,199–$1,299"
+      ],
+      [
+        "ANTHBOT Genie 1000",
+        "0.25–0.50 acre; 5.0 Ah",
+        "Full-Band RTK + 300° Vision; IPX6",
+        "45% (24°) / 1.2\"–2.8\"",
+        "$799–$1,199"
+      ],
+      [
+        "MOVA 1000 LiDAR",
+        "0.25 acre (10,764 sq ft); Fast-Charge",
+        "360° 3D LiDAR + AI Vision; IPX6",
+        "45% (24°) / 1.2\"–3.9\"",
+        "$999–$1,299"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Hiring a US crew at $65/visit (26 cuts/year) totals $8,450 over five years. At $1,587 five-year TCO, the Navimow i110N saves $6,863—breaking even in 8 months.",
+        "title": "5-Year TCO Break-Even Reality Check"
+      },
+      "heading": "2.55 Ah vs. 5.1 Ah Battery Math: When the i110N Saves Real Money",
+      "id": "battery-duty-cycle-5-year-tco",
+      "paragraphs": [
+        "Segway built the i105N and i110N on the same 21.6V chassis, 7.1-inch cutting width, and 0.6mm–0.7mm pivoting razor blades. The sole mechanical separator is battery capacity: 2.55 Ah (55 Wh) on the i105N versus 5.1 Ah (110 Wh) on the i110N. On a 4,000 sq ft lawn, the i105N finishes in one or two cycles. Stretch that lot to 9,500 sq ft, and the i105N must dock repeatedly for 90-minute recharges.",
+        "Every lithium-ion pack degrades around 500–700 full-depth cycles. Running the i105N near its 0.125-acre ceiling doubles annual cycles, pushing a $160–$190 battery swap into year three instead of year five. Factoring $0.11–$0.34/kWh electricity and $45/year in blades, the i110N lowers 5-year cost per square foot above 5,500 sq ft."
+      ]
+    },
+    {
+      "bullets": [
+        "Clear suburban sky + grades under 30%: Segway Navimow i105N or i110N tracks laser-straight stripes.",
+        "Heavy tree canopy or 31%–45% banks: Step up to MOVA 1000 LiDAR or ANTHBOT Genie 1000."
+      ],
+      "heading": "EFLS 2.0 RTK vs. 3D LiDAR: Tree Canopy and Slope Reality",
+      "id": "rtk-vision-vs-lidar-canopy-loss",
+      "paragraphs": [
+        "Choosing between the Navimow i105N/i110N and rivals like the ANTHBOT Genie 1000 or MOVA 1000 LiDAR comes down to sky visibility and yard grade. Segway's EFLS 2.0 relies on an RTK base antenna needing clear sky above 110°, backed by a 140° camera when passing briefly beside two-story brick walls. Under dense oak groves, however, multi-path satellite bounce slows RTK recovery.",
+        "That is where the MOVA 1000 LiDAR separates itself: its spinning 3D laser maps tree trunks and fence lines locally with zero sky dependency, while rear-wheel drive climbs 45% (24°) slopes versus Segway's 30% (16.5°) limit. Meanwhile, the ANTHBOT Genie 1000 bridges the gap with 300° quad-camera vision and 45% hill traction at a lower street price."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, if your mowable lawn exceeds 5,000 sq ft or includes narrow side yards that increase travel time. The i110N doubles battery capacity from 2.55 Ah to 5.1 Ah, cutting charge-dock trips in half and reducing lithium cycle wear. Under 4,500 sq ft, however, the i105N delivers identical cut quality for far less cash.",
+      "question": "Is the Segway Navimow i110N worth $300–$500 more than the i105N?"
+    },
+    {
+      "answer": "Segway locks software mapping limits around 0.125 acres (5,445 sq ft) plus a modest buffer on the i105N, meaning a full 0.25-acre (10,890 sq ft) yard cannot be mapped as one property. Buyers with 6,000–10,800 sq ft of turf must choose the Navimow i110N, ANTHBOT Genie 1000, or MOVA 1000 LiDAR.",
+      "question": "Can the Segway Navimow i105N mow a 0.25-acre US yard if I run it longer?"
+    },
+    {
+      "answer": "Operating power is almost negligible. Mowing a 0.25-acre lawn three to four times weekly draws 40–52 kWh per year. At the $0.16/kWh US average, that equals $6.40 to $8.32 annually; even at $0.34/kWh in coastal states, yearly charging stays under $18—less than one-third of a single lawn crew visit.",
+      "question": "How much does it cost to run a Navimow i105N or i110N on US electricity?"
+    },
+    {
+      "answer": "Choose the ANTHBOT Genie 1000 if your yard has 31%–45% slopes or low-cut 1.2\"–2.0\" Bermuda turf on a tight budget. Pick the MOVA 1000 LiDAR if mature trees shade your roof and block RTK satellite reception, since its 3D LiDAR navigation needs zero GPS base-station sky clearance.",
+      "question": "Should I buy the ANTHBOT Genie 1000 or MOVA 1000 LiDAR instead of Navimow?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "one-large-robot-mower-vs-two-budget-mowers-multi-zone",
+    "mammotion-luba-2-awd-vs-segway-navimow-i110n",
+    "dreame-a1-pro-vs-mammotion-luba-2-awd",
+    "how-to-choose-right-robot-mower-brand-us-support"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Segway Navimow i110N",
+    "ANTHBOT Genie 1000",
+    "MOVA 1000 LiDAR"
+  ],
+  "products": [
+    {
+      "badge": "Best Under 5,000 Sq Ft",
+      "bestFor": "Flat suburban lots under 4,500 sq ft with Tall Fescue or Bluegrass",
+      "brand": "Segway Navimow",
+      "cons": [
+        "60-minute runtime causes frequent dock trips near 5,000 sq ft",
+        "2.0\" minimum cut height sits too tall for low-cut Bermuda turf"
+      ],
+      "cuttingHeight": "2.0\"–3.6\" (manual dial)",
+      "maxSlope": "30% (16.5°)",
+      "name": "Segway Navimow i105N",
+      "navigationTech": "EFLS 2.0 RTK + 140° Vision AI",
+      "priceTier": "$799–$999",
+      "pros": [
+        "Frequently drops to $699–$799 on Amazon seasonal sales",
+        "EFLS 2.0 RTK + Vision holds crisp stripes past porch eaves",
+        "IP66 hose-washable chassis and quiet 58 dB(A) operation"
+      ],
+      "queryES": "Segway Navimow i105N robot cortacesped",
+      "queryUS": "Segway Navimow i105N robotic lawn mower",
+      "rivalComparison": "Compared directly to the Segway Navimow i110N, the i105N costs $300–$500 less upfront and weighs slightly less, yet halves per-charge runtime to 60 minutes. Pushed past 5,000 sq ft, the i105N accumulates twice as many battery charge cycles and wears out cells sooner.",
+      "summary": "Underneath the identical 7.1-inch cutting deck and IP66 weatherproof shell, the Segway Navimow i105N differs from its sibling in one decisive component: a 2.55 Ah (55 Wh) battery delivering 60 minutes of mowing before a 90-minute recharge. On compact 3,500–4,500 sq ft yards, it finishes weekly Tall Fescue upkeep in one or two passes, drawing roughly 38 kWh/year ($6.08 at $0.16/kWh). Five-year total cost of ownership—including $799 street purchase, $240 in 0.6mm–0.7mm replacement razor blades, electricity, and one year-four battery swap—lands near $1,220, saving over $6,000 versus $65 mowing visits.",
+      "yardCapacity": "0.125 acre (5,445 sq ft)"
+    },
+    {
+      "badge": "Best 5-Year Value",
+      "bestFor": "Quarter-acre US suburban yards needing shorter mowing windows",
+      "brand": "Segway Navimow",
+      "cons": [
+        "30% (16.5°) slope ceiling struggles on steep ditch banks or berms",
+        "Manual height dial requires walking out to the mower between seasons"
+      ],
+      "cuttingHeight": "2.0\"–3.6\" (manual dial)",
+      "maxSlope": "30% (16.5°)",
+      "name": "Segway Navimow i110N",
+      "navigationTech": "EFLS 2.0 RTK + 140° Vision AI",
+      "priceTier": "$1,199–$1,299",
+      "pros": [
+        "120-minute runtime finishes 0.25-acre lots with half the dock trips",
+        "3.6-inch top cut height protects cool-season Tall Fescue in July",
+        "Mature US Amazon support and readily stocked 0.7mm blades"
+      ],
+      "queryES": "Segway Navimow i110N robot cortacesped",
+      "queryUS": "Segway Navimow i110N robotic lawn mower",
+      "rivalComparison": "Against the ANTHBOT Genie 1000, the i110N offers a taller 3.6-inch maximum cut for heat-stressed Tall Fescue and a more mature US parts network, though the Genie 1000 climbs steeper 45% slopes and includes app-motorized height adjustment for $100–$400 less on sale.",
+      "summary": "The Segway Navimow i110N pairs the exact 7.1-inch three-blade disc and 2.0–3.6-inch manual height dial with a doubled 5.1 Ah lithium pack, stretching active cutting to 120 minutes per charge. That extra capacity matters on 0.18–0.25 acre US lawns where irrigation windows or evening dog playtime shrink your mowing schedule. Drawing about 48 kWh/year ($7.68 at $0.16/kWh; $16.32 at $0.34/kWh), the i110N lowers battery depth-of-discharge stress across five seasons. Factoring $1,299 purchase price, $250 in blades, and $38 power, 5-year TCO hits $1,587—beating $75/visit lawn contracts by $6,500+ across 108 visits.",
+      "yardCapacity": "0.25 acre (10,800 sq ft)"
+    },
+    {
+      "badge": "Best for Hills & Bermuda",
+      "bestFor": "Sloped warm-season Southern lawns needing 1.2–2.0 inch cuts",
+      "brand": "ANTHBOT",
+      "cons": [
+        "2.8-inch ceiling stresses cool-season Fescue in summer drought",
+        "Newer US brand presence than Segway for long-term spare parts"
+      ],
+      "cuttingHeight": "1.2\"–2.8\" (app electric)",
+      "maxSlope": "45% (24°)",
+      "name": "ANTHBOT Genie 1000",
+      "navigationTech": "Full-Band RTK + 300° Quad-Camera Vision",
+      "priceTier": "$799–$1,199",
+      "pros": [
+        "45% (24°) hill climb outmuscles both Segway i-Series models",
+        "1.2\"–2.8\" motorized app height suits Bermuda and Zoysia turf",
+        "Frequent $799–$899 Amazon deals undercut i110N upfront cost"
+      ],
+      "queryES": "ANTHBOT Genie 1000 robot cortacesped",
+      "queryUS": "ANTHBOT Genie 1000 robot lawn mower",
+      "rivalComparison": "Versus the Segway Navimow i110N, the Genie 1000 delivers steeper 45% climbing, electronic height control, and a wider 0.50-acre max ceiling for $100–$400 less, though its 2.8-inch cap leaves cool-season Tall Fescue slightly short during July heat waves.",
+      "summary": "The ANTHBOT Genie 1000 undercuts the Navimow i110N on Amazon sale pricing ($799–$999 street) while packing a 5.0 Ah battery, 7.9-inch deck, and app-controlled 1.2–2.8-inch electric height adjustment. Its 45% (24°) grade rating handles sloped walkout basements where Segway's 30% limit stalls. Quad-camera 300° vision pairs with full-band RTK to dodge garden hoses and pet toys cleanly. Over five years, expect ~46 kWh/year ($7.36 at $0.16/kWh) and roughly $1,360 total TCO including blades—making it the value leader for Southern Bermuda, Zoysia, and sloped quarter-acre yards under $1,000.",
+      "yardCapacity": "0.25–0.50 acre (up to 21,500 sq ft)"
+    },
+    {
+      "badge": "Best Under Heavy Trees",
+      "bestFor": "Wooded 0.25-acre yards where tall oaks block RTK signals",
+      "brand": "MOVA",
+      "cons": [
+        "Exposed roof LiDAR dome needs periodic clearing of wet leaves",
+        "Higher $1,099–$1,299 average price than discounted i105N or Genie"
+      ],
+      "cuttingHeight": "1.2\"–3.9\" (app electric)",
+      "maxSlope": "45% (24°)",
+      "name": "MOVA 1000 LiDAR",
+      "navigationTech": "360° 3D LiDAR + AI Vision (RTK-Free)",
+      "priceTier": "$999–$1,299",
+      "pros": [
+        "Zero RTK pole setup; 3D LiDAR works under full tree canopy",
+        "1.2\"–3.9\" electric cut span handles Bermuda, Fescue, and St. Augustine",
+        "40-minute fast charge plus offset edge-trimming blade disc"
+      ],
+      "queryES": "MOVA 1000 LiDAR robot cortacesped",
+      "queryUS": "MOVA 1000 LiDAR robot lawn mower",
+      "rivalComparison": "Against the Segway Navimow i110N, the MOVA 1000 LiDAR never loses GPS lock near brick walls or mature trees, charges twice as fast, and cuts up to 3.9 inches, though its spinning LiDAR turret adds an exposed top sensor to wipe clean.",
+      "summary": "The MOVA 1000 LiDAR eliminates the RTK antenna mast altogether, relying on 360° 3D LiDAR point clouds and AI vision to map 0.25-acre yards trapped beneath dense oak or pine canopy. Fast charging replenishes the pack from 15% to 90% in roughly 40 minutes, while rear-wheel drive handles 45% (24°) slopes and an offset UltraTrim disc tightens fence-line edging. Its 1.2–3.9-inch app-adjusted cut covers every US grass species from Bermuda to St. Augustine. Expect ~50 kWh/year ($8.00 at $0.16/kWh) and ~$1,590 five-year TCO at a $1,199 Amazon street price, including blades.",
+      "yardCapacity": "0.25 acre (10,764 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Size and Budget Your Wire-Free Mower for US Turf",
+    "paragraphs": [
+      "Start by measuring actual mowable turf with a satellite map tool—subtracting driveways, patios, and mulch beds—then buy for 20% capacity headroom. If your grass totals 4,500 sq ft or less, the Segway Navimow i105N saves $300–$500 upfront without overworking its 2.55 Ah pack. Once mowable turf crosses 5,500 sq ft, the Navimow i110N's 5.1 Ah battery prevents afternoon recharge bottlenecks and extends lithium pack longevity.",
+      "Next, match blade height range to your grass species. Cool-season Tall Fescue and Kentucky Bluegrass need 3.0\"–3.5\" summer heights to shade roots, making the Segway i105N/i110N (up to 3.6\") and MOVA 1000 LiDAR (up to 3.9\") ideal. Warm-season Bermuda and Zoysia thrive at 1.2\"–2.0\"—below Segway's 2.0-inch floor—favoring the ANTHBOT Genie 1000 or MOVA 1000 LiDAR.",
+      "Finally, budget realistic 5-year US consumables rather than purchase price alone. A 0.25-acre mower draws roughly 45–52 kWh annually ($7.20–$8.32 at the $0.16/kWh national average, or $15–$18 in coastal $0.34/kWh markets). Swap 0.6mm–0.9mm razor blades every 6–8 weeks ($45–$55/year) to avoid shredded grass tips, and set aside $170 for one year-four battery pack. Even then, 5-year ownership undercuts weekly lawn crews by 75%–80%."
+    ]
+  },
+  "wordCount": 1800,
+  "readTimeMinutes": 8
+}

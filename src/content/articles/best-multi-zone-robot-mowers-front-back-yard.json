@@ -1,0 +1,267 @@
+{
+  "id": 79,
+  "type": "transactional",
+  "cluster": "wire-free-rtk-and-lidar-mowers",
+  "slug": "best-multi-zone-robot-mowers-front-back-yard",
+  "primaryKeyword": "best multi zone robot lawn mower front and back yard",
+  "secondaryKeywords": [
+    "best multi zone robot lawn mower front and back yard amazon",
+    "mammotion luba 2 awd 3000",
+    "segway navimow i110n",
+    "multi-zone mapping comparison"
+  ],
+  "title": "Best Multi-Zone Robot Mowers for Split Front & Back Yards",
+  "metaDescription": "Automate separate front, side, and back lawns across concrete driveways. Compare Mammotion LUBA 2 AWD, Segway Navimow i110N, Dreame A1 Pro, and Worx Vision.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Multi-Zone Mapping",
+  "directAnswer": "For most quarter-acre US split front and back yards, the Segway Navimow i110N ($1,299) is our top multi-zone pick, delivering reliable RTK-plus-Vision driveway crossings and a 10-month payback against a $70/visit lawn crew. Need to tackle 0.75 acres or 80% slopes? Step up to the Mammotion LUBA 2 AWD 3000 ($2,599) for unmatched all-wheel-drive multi-zone torque.",
+  "keyTakeaways": [
+    "10-month payback: Replacing a $70/visit US lawn crew (26 cuts/yr) breaks even in ~9.5 months on the $1,299 Segway Navimow i110N and ~18 months on $2,599 AWD flagships.",
+    "Turf height splits winners: Dreame A1 Pro (1.2\"–2.8\") targets Bermuda/Zoysia, while Navimow i110N (2.0\"–3.6\"), GOAT A2500 (1.2\"–3.6\"), and LUBA 2 H (2.2\"–4.0\") protect Tall Fescue.",
+    "Grade limits matter: Mammotion LUBA 2 AWD (80% / 38°) and ECOVACS GOAT A2500 (50% / 27°) climb wet swales that stall 30%-rated two-wheel-drive bots.",
+    "Electricity stays trivial: Expect 38–82 kWh/year ($6.46–$13.94/yr at $0.17/kWh US average), leaving 0.6mm–0.9mm blades and one Year-4 battery as main upkeep."
+  ],
+  "comparisonTable": {
+    "caption": "2026 Multi-Zone Robot Mower Specs & 5-Year US Fit Comparison",
+    "headers": [
+      "Model",
+      "Capacity / Fit",
+      "Nav Tech & Transit",
+      "Max Slope & Cut Height",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i110N",
+        "0.25 ac (10,890 sq ft)",
+        "RTK + 140° Vision (Auto Channels)",
+        "30% (16.7°) / 2.0\"–3.6\"",
+        "$1,299"
+      ],
+      [
+        "Mammotion LUBA 2 AWD 3000",
+        "0.75 ac (32,670 sq ft)",
+        "RTK + 3D Vision + 4G (Auto Channels)",
+        "80% (38°) / 1.0\"–4.0\"*",
+        "$2,599"
+      ],
+      [
+        "ECOVACS GOAT A2500 RTK",
+        "0.62 ac (27,000 sq ft)",
+        "RTK + 3D-ToF + AI Cam (Crossovers)",
+        "50% (27°) / 1.2\"–3.6\"",
+        "$1,699"
+      ],
+      [
+        "Dreame Roboticmower A1 Pro",
+        "0.50 ac (21,780 sq ft)",
+        "3D LiDAR Only (Dual-Map Manual)",
+        "45% (24°) / 1.2\"–2.8\"",
+        "$1,299"
+      ],
+      [
+        "Worx Landroid Vision WR208",
+        "0.20 ac (6,500 sq ft)",
+        "AI Camera + Ground RFID Tags",
+        "30% (17°) / 1.5\"–3.5\"",
+        "$1,499"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Gate clearance: Allow 28\"–32\" for quarter-acre bots and 36\"–42\" for 15.8\"-wide AWD decks.",
+        "RFID crossing limit: Worx Vision requires flat walkways under 20 feet with 5 feet of clear turf.",
+        "Antenna sightline: Mount RTK reference poles on sunny eaves at least 6 feet clear of metal siding."
+      ],
+      "callout": {
+        "body": "If a wood privacy fence separates front and rear zones, cut a 9-inch-tall by 26-inch-wide hinged pet flap rather than propping gates open on mowing days.",
+        "title": "Privacy Fence Pass-Through Trick"
+      },
+      "heading": "How Wire-Free Mowers Cross Driveways, Sidewalks, and Narrow Side Gates",
+      "id": "multi-zone-transit-rtk-vs-lidar-vs-rfid",
+      "paragraphs": [
+        "Bridging disconnected front and back turf requires solving blind-corridor positioning and hardscape blade safety. RTK-plus-Vision bots—the Segway Navimow i110N, Mammotion LUBA 2 AWD 3000, and ECOVACS GOAT A2500 RTK—record virtual transit channels across asphalt driveways or concrete walkways. Crossing that virtual threshold immediately kills cutting motor power so spinning 0.6mm–0.9mm razor blades never clip paver joints or gravel.",
+        "Layouts fail most often in narrow 36-inch side alleys squeezed between two-story stucco walls, where GPS signals bounce (multipath error). Camera-assisted RTK units hold their line for 25 to 40 feet via visual odometry, whereas pure 3D LiDAR rigs like the Dreame A1 Pro ignore satellites completely—at the trade-off of manual carrying if no drivable strip links your maps."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Robotic mowers leave a 2-to-4-inch uncut border against fences and brick edging. Budget 15 minutes bi-weekly with a battery string trimmer—zero gas, zero crew invoices.",
+        "title": "Account for Edge Trimming"
+      },
+      "heading": "5-Year US Ownership Math: Lawn Crew Fees vs. kWh, Blades, and Batteries",
+      "id": "five-year-us-tco-lawn-crew-vs-robot",
+      "paragraphs": [
+        "Across major US metro areas, weekly or bi-weekly lawn crews charge $55 to $95 per visit—averaging $1,820 annually across a 26-cut April-through-October season, or $9,100 over five years. Even a $2,599 Mammotion LUBA 2 AWD 3000 recovers its purchase cost inside 18 months, while a $1,299 Segway Navimow i110N breaks even before Year One ends.",
+        "Operating overhead stays minimal. Mowing three to five times weekly pulls 38 to 82 kWh per year—just $6.46 to $13.94 annually at the $0.17/kWh US residential average (or $12–$26 in high-rate California or Northeast grids). Add $22–$30/year for stainless or titanium blade kits swapped every 6–8 weeks, plus one Year-4 lithium pack ($79–$280)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. RTK and LiDAR multi-zone models like the Segway Navimow i110N, Mammotion LUBA 2 AWD 3000, and ECOVACS GOAT A2500 RTK automatically shut off their blade motors when entering mapped transit channels. The chassis rolls across concrete, asphalt, or brick pavers silently and resumes spinning blades once inside the target grass zone.",
+      "question": "Can a multi-zone robot mower cross a concrete driveway without damaging its blades?"
+    },
+    {
+      "answer": "Quarter-acre bots like the Segway Navimow i110N (14-inch body) and Worx WR208 navigate 28-to-32-inch gates comfortably, though 36 inches prevents sidewall scuffs. Wider dual-disc flagships such as the Mammotion LUBA 2 AWD 3000 (20.2 inches wide) and ECOVACS GOAT A2500 RTK require 36 to 42 inches of clear passage width.",
+      "question": "How wide does a side gate need to be for split front and back yards?"
+    },
+    {
+      "answer": "Pure RTK units pause until satellite lock returns, whereas hybrid models like the Segway Navimow i110N and ECOVACS GOAT A2500 RTK use AI cameras and 3D-ToF sensors to dead-reckon 25 to 40 feet under dense oaks. If heavy canopy blankets your entire lot, pick the LiDAR-only Dreame A1 Pro.",
+      "question": "What happens if trees block the RTK signal between my front and back lawns?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "what-is-ntrip-netrtk-correction-robot-mowers",
+    "best-wire-free-robot-lawn-mowers",
+    "best-3d-lidar-robot-lawn-mowers",
+    "dreame-roboticmower-a1-pro-a2-review"
+  ],
+  "amazonBrandsModels": [
+    "Mammotion LUBA 2 AWD 3000",
+    "Segway Navimow i110N",
+    "Dreame Roboticmower A1 Pro",
+    "ECOVACS GOAT A2500 RTK",
+    "Worx Landroid Vision WR208"
+  ],
+  "products": [
+    {
+      "badge": "Best 5-Year TCO (1/4 Acre)",
+      "bestFor": "Suburban 0.25-acre split front/back lots with concrete walkways and moderate shade",
+      "brand": "Segway",
+      "cons": [
+        "30% (16.7°) slope cap struggles on steep berms",
+        "Manual height dial requires stepping outside to adjust"
+      ],
+      "cuttingHeight": "2.0\" – 3.6\" (10-step manual dial)",
+      "maxSlope": "30% (16.7°)",
+      "name": "Segway Navimow i110N",
+      "navigationTech": "EFLS 2.0 RTK + 140° VisionFence AI",
+      "priceTier": "$1,299 est. street",
+      "pros": [
+        "Auto driveway channels shut off blades cleanly",
+        "2.0\"–3.6\" deck height fits Northern Tall Fescue",
+        "Lowest 5-year TCO (~$1,624) in RTK class"
+      ],
+      "queryES": "Segway Navimow i110N robot cortacesped",
+      "queryUS": "Segway Navimow i110N robotic lawn mower",
+      "rivalComparison": "Compared to the Worx Landroid Vision WR208 ($1,499), the Segway Navimow i110N costs $200 less, handles 25% more turf, mows in crisp parallel stripes instead of random bounces, and links zones digitally without drilling physical RFID tags.",
+      "summary": "Built for quarter-acre US suburban lots, the Navimow i110N pairs dual-frequency RTK with a 140-degree VisionFence camera so it crosses 36-inch concrete walkways without dropping its map under eaves. Its 7.1-inch disc spans 2.0 to 3.6 inches—ideal for Tall Fescue and Bluegrass—while its 5.1 Ah pack runs 120 minutes at 58 dB. Over five years, budget ~$7/year for electricity (41 kWh at $0.17/kWh), $110 in blades, and one ~$180 battery swap, totaling ~$1,624 and saving $7,400+ over a $70/visit crew.",
+      "yardCapacity": "Up to 0.25 acres (10,890 sq ft)"
+    },
+    {
+      "badge": "Best for Large & Steep Split Yards",
+      "bestFor": "Hilly 0.5–0.75-acre multi-zone properties with steep swales and wide driveways",
+      "brand": "Mammotion",
+      "cons": [
+        "39-lb wide chassis needs 36\"+ gate clearance",
+        "Higher upfront price pushes break-even to ~18 months"
+      ],
+      "cuttingHeight": "1.0\"–2.7\" (Std) or 2.2\"–4.0\" (3000H)",
+      "maxSlope": "80% (38°) climb / 45% edge",
+      "name": "Mammotion LUBA 2 AWD 3000",
+      "navigationTech": "3D Vision + RTK-GNSS + 4G/Wi-Fi",
+      "priceTier": "$2,599 est. street",
+      "pros": [
+        "Unmatched 80% (38°) all-wheel-drive hill grip",
+        "15.8-inch dual-disc deck speeds 0.75-acre cuts",
+        "App-motorized height up to 4.0\" on 3000H"
+      ],
+      "queryES": "Mammotion LUBA 2 AWD 3000 robot cortacesped",
+      "queryUS": "Mammotion LUBA 2 AWD 3000 robot lawn mower",
+      "rivalComparison": "Against the ECOVACS GOAT A2500 RTK ($1,699), the LUBA 2 AWD 3000 adds four-wheel-drive traction, climbs 80% vs 50% slopes, and covers 0.75 acres, though it costs $900 more upfront and needs wider gate clearances.",
+      "summary": "When front and back lawns sit on split-level grades, the all-wheel-drive LUBA 2 AWD 3000 outclimbs every rival at an 80% (38°) incline. Twin staggered discs cut a 15.8-inch swath, covering 0.75 acres fast while crossing mapped driveway channels with blades off. Order the 3000H variant (2.2\"–4.0\") for Tall Fescue or the standard 3000 (1.0\"–2.7\") for Bermuda. Factoring 78 kWh/yr ($13.26/yr), dual-disc 0.75mm blade packs ($28/yr), and one Year-4 battery (~$280), five-year ownership hits ~$3,085—beating $85/visit crews by $7,900+.",
+      "yardCapacity": "Up to 0.75 acres (32,670 sq ft)"
+    },
+    {
+      "badge": "Fastest Recharge & Half-Acre Value",
+      "bestFor": "0.5–0.6-acre split yards needing rapid turnaround between front, side, and back zones",
+      "brand": "ECOVACS",
+      "cons": [
+        "Rear-wheel drive slips sooner than LUBA AWD on wet clay",
+        "RTK base antenna requires clear southern sky view"
+      ],
+      "cuttingHeight": "1.2\" – 3.6\" (app-controlled)",
+      "maxSlope": "50% (27°)",
+      "name": "ECOVACS GOAT A2500 RTK",
+      "navigationTech": "LELS (LiDAR-Enhanced RTK) + AIVI 3D Camera",
+      "priceTier": "$1,699 est. street ($1,999 MSRP)",
+      "pros": [
+        "45-minute fast charge minimizes zone downtime",
+        "1.2\"–3.6\" app height fits Bermuda and Fescue",
+        "RTK + 3D-ToF + AI triple-sensor avoidance"
+      ],
+      "queryES": "ECOVACS GOAT A2500 RTK robot cortacesped",
+      "queryUS": "ECOVACS GOAT A2500 RTK robotic lawn mower",
+      "rivalComparison": "Compared with the Dreame Roboticmower A1 Pro ($1,299), the ECOVACS GOAT A2500 RTK widens the cut from 8.7 to 13 inches, reaches 3.6 inches for Fescue, and crosses paved paths autonomously via virtual crossovers.",
+      "summary": "The ECOVACS GOAT A2500 RTK bridges entry quarter-acre bots and $2,600 AWD rigs. Combining RTK satellites, 3D-ToF LiDAR, and an AI camera, it holds straight lines through shady side passages and jumps virtual crossovers between front and back grass. Its 13-inch dual-disc deck adjusts from 1.2 to 3.6 inches via app, while a 45-minute recharge keeps multi-zone work moving across 0.62 acres. Expect ~$11.50/yr for 68 kWh electricity, $125 in five-year blades, and a ~$210 cell replacement—yielding a ~$2,090 five-year TCO.",
+      "yardCapacity": "Up to 0.62 acres (27,000 sq ft)"
+    },
+    {
+      "badge": "Best No-Beacon 3D LiDAR Setup",
+      "bestFor": "Wooded half-acre Bermuda/Zoysia yards where RTK satellite lock fails",
+      "brand": "Dreame",
+      "cons": [
+        "2.8\" max height too short for summer Tall Fescue",
+        "Isolated front/back yards require manual carry or extra dock"
+      ],
+      "cuttingHeight": "1.2\" – 2.8\" (app-controlled)",
+      "maxSlope": "45% (24°)",
+      "name": "Dreame Roboticmower A1 Pro",
+      "navigationTech": "OmniSense 3D LiDAR (no RTK pole)",
+      "priceTier": "$1,299 est. street",
+      "pros": [
+        "Zero RTK antenna; immune to dense oak canopy",
+        "65-minute fast charge and 45% (24°) climbing",
+        "Dual-Map software stores two independent yard layouts"
+      ],
+      "queryES": "Dreame Roboticmower A1 Pro robot cortacesped LiDAR",
+      "queryUS": "Dreame Roboticmower A1 Pro LiDAR lawn mower",
+      "rivalComparison": "Versus the Segway Navimow i110N ($1,299), the Dreame A1 Pro doubles capacity to 0.50 acres, climbs 45% vs 30% grades, and skips RTK poles—but caps height at 2.8 inches and lacks auto driveway crossing without linked turf.",
+      "summary": "If dense oak or pine canopy kills RTK lock on your property, the Dreame A1 Pro ditches external beacon poles for 360-degree OmniSense 3D LiDAR. It maps 0.50 acres in crisp U-shaped rows and handles 45% (24°) grades cleanly. The catch for split-yard owners is Dual-Map management: without a drivable strip or second dock, you must carry the unit between isolated front and rear lawns. Its 1.2\"–2.8\" deck favors Bermuda and Zoysia, consuming 56 kWh/yr (~$9.50/yr) for a ~$1,645 five-year TCO.",
+      "yardCapacity": "Up to 0.50 acres (21,780 sq ft)"
+    },
+    {
+      "badge": "Simplest Camera-Only Install",
+      "bestFor": "Small fenced 0.15-acre townhome lawns with sharp turf-to-mulch borders",
+      "brand": "Worx",
+      "cons": [
+        "Random-bounce pattern lags RTK stripe efficiency",
+        "Requires screwing RFID tags into ground/pavers"
+      ],
+      "cuttingHeight": "1.5\" – 3.5\" (app-controlled)",
+      "maxSlope": "30% (17°)",
+      "name": "Worx Landroid Vision WR208",
+      "navigationTech": "140° HDR AI Camera + Ground RFID Tags",
+      "priceTier": "$1,499 est. street",
+      "pros": [
+        "Swappable 20V Power Share cell lowers battery cost",
+        "Zero RTK pole setup; 1.5\"–3.5\" app height",
+        "RFID anchors bridge short walkways autonomously"
+      ],
+      "queryES": "Worx Landroid Vision WR208 robot cortacesped",
+      "queryUS": "Worx Landroid Vision WR208 robot lawn mower",
+      "rivalComparison": "Against the Segway Navimow i110N ($1,299), the Worx Landroid Vision WR208 costs $200 more while covering less turf (0.20 vs 0.25 acres) and bouncing randomly, though its removable 20V battery keeps Year-4 cell replacement under $80.",
+      "summary": "The Worx Landroid Vision WR208 skips satellite poles and LiDAR domes, using an HDR neural-network camera to separate green grass from concrete or mulch. For split yards, it crosses walkways under 20 feet by reading physical RFID tags screwed flush into the ground. Because it runs Worx's removable 20V Power Share pack, replacement cells cost just ~$79, keeping five-year TCO near ~$1,690 (including 38 kWh/yr power). However, random-bounce navigation limits output to 0.15–0.20 acres, and dormant winter turf can confuse boundary edges.",
+      "yardCapacity": "Up to 0.20 acres (6,500 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose a Multi-Zone Robot Mower for Split US Yards",
+    "paragraphs": [
+      "Start by measuring actual mowable turf—not total lot acreage—using Google Earth or county parcel maps. A typical 0.35-acre US subdivision lot often holds just 7,500 to 9,500 square feet (0.17–0.22 acres) of grass once house footprints, concrete driveways, and mulch beds are subtracted. Always buy 25% to 35% more capacity than your net turf so the mower finishes both front and back zones during daylight without straining batteries.",
+      "Match deck height directly to your regional turf cultivar. Southern Bermuda, Zoysia, and Centipede thrive between 1.2 and 2.5 inches—making the Dreame A1 Pro (1.2\"–2.8\") and standard LUBA 2 (1.0\"–2.7\") strong fits. Northern and transition-zone Tall Fescue or Kentucky Bluegrass need 3.0 to 4.0 inches to survive July heat stress; prioritize the Navimow i110N (2.0\"–3.6\"), GOAT A2500 RTK (1.2\"–3.6\"), or LUBA 2 3000H (2.2\"–4.0\").",
+      "Finally, inspect driveway crossings and tree canopy before ordering. Heavy oak shade favors Dreame's 3D LiDAR or Segway's VisionFence fusion over pure satellite rigs. If front and back lawns are separated by a paved walkway, choose automated channel crossing (Segway, Mammotion, ECOVACS) over dual-map manual carrying, and budget $100 for five-year 0.75mm razor blade packs plus $180–$280 for one Year-4 battery swap."
+    ]
+  },
+  "wordCount": 1863,
+  "readTimeMinutes": 9
+}

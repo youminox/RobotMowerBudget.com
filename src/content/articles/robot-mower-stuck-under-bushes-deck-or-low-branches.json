@@ -1,0 +1,163 @@
+{
+  "id": 184,
+  "type": "informational",
+  "cluster": "maintenance-and-troubleshooting",
+  "slug": "robot-mower-stuck-under-bushes-deck-or-low-branches",
+  "primaryKeyword": "robot lawn mower keeps getting stuck under bushes and furniture",
+  "secondaryKeywords": [
+    "robot lawn mower keeps getting stuck under bushes and furniture guide",
+    "trap prevention robot mower",
+    "us residential lawn automation",
+    "anthbot genie 1000"
+  ],
+  "title": "Stopping Your Robot Mower From Trapping Under Bushes & Chairs",
+  "metaDescription": "Set 6-inch vertical clearance rules for deck overhangs, trim low weeping shrubs, and draw buffer no-go polygons around patio dining sets.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Trap Prevention",
+  "directAnswer": "When a robot lawn mower keeps getting stuck under bushes and furniture, a 7.5-to-11.0-inch clearance gap is usually wedging the chassis or soft branches are bypassing the bumper sensor. Stop chronic trapping by mapping app no-go zones, pruning shrub skirts to 14 inches, or staking $18–$45 physical barriers around low patio chairs and trampoline rails.",
+  "keyTakeaways": [
+    "Chassis wedge zones sit between 7.5 and 11.0 inches off turf, catching tapered cowlings before upper bumper sensors trigger.",
+    "Prune boxwoods and azaleas to 14 inches of clear trunk height, or route boundary wire 12–14 inches outside drip lines.",
+    "Rigid $18–$45 landscape edging or PVC crossbars block chair rails and trampoline pipes that optical cameras misread as shadow.",
+    "Preventing stall-and-reverse cycles avoids 20–30 extra deep-discharge cycles annually, preserving $140–$220 lithium battery packs for 1.2–1.5 extra seasons."
+  ],
+  "comparisonTable": {
+    "caption": "Common Yard Trap Hazards, Sensor Blind Spots, and Hardware Fixes",
+    "headers": [
+      "Yard Trap Hazard",
+      "Critical Clearance",
+      "Sensor Blind Spot",
+      "Permanent Fix & Cost",
+      "5-Year TCO Impact"
+    ],
+    "rows": [
+      [
+        "Low-canopy shrubs (boxwood, azalea)",
+        "6.5\"–10.5\" branch sag",
+        "Flexible twigs bypass bumper switches",
+        "Prune to 14\" height or 12\" wire loop ($0–$22)",
+        "Prevents 2–3 weekly rescues; saves ~45 mins/mo"
+      ],
+      [
+        "Adirondack & sling patio chairs",
+        "7.8\"–11.2\" front rail",
+        "Sloped nose wedges under angled slats",
+        "16\" app no-go zone or $18–$35 steel stops",
+        "Stops top-shell gouges and drive motor stalls"
+      ],
+      [
+        "Trampoline & swing set legs",
+        "1.5\"–3.0\" ground pipe",
+        "Drive wheels climb curved steel tubes",
+        "$25–$45 snap-on PVC or edging ramps",
+        "Eliminates tilt lockouts and 0.6mm–0.9mm blade chips"
+      ],
+      [
+        "Grill carts & raised deck skirts",
+        "8.0\"–10.0\" overhang",
+        "RTK multipath drift under deep eaves",
+        "14\" mulch border or vision off-limit box ($0–$40)",
+        "Cuts 15–20 extra charge cycles per mowing season"
+      ],
+      [
+        "Slack perimeter boundary wire",
+        "0\"–4.0\" wire bow",
+        "Mower overruns softened wet-turf edge",
+        "Re-tension wire + stake every 24\" ($14/50 stakes)",
+        "Protects gearbox seals from curb and stone strikes"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Chassis wedge gap: 7.5\"–11.0\" vertical clearance jams rear shells after the sloped front clears.",
+        "Soft-branch bypass: Flexible stems under 0.4\" thick bend without tripping 3–5 lb bumper switches.",
+        "Wheel-climb trap: Horizontal 1.5\"–2.5\" trampoline pipes lift drive tires, triggering tilt faults."
+      ],
+      "heading": "Why 7.5-to-11-Inch Clearances Wedge Chassis and Fool Sensors",
+      "id": "wedge-geometry-and-sensor-blind-spots",
+      "paragraphs": [
+        "Most residential robotic mowers stand 8.5 to 10.8 inches tall with a sloped nose designed to shed wet clippings. That wedge geometry explains why a robot lawn mower keeps getting stuck under bushes and furniture. Whenever a chair rail or hydrangea limb hangs 7.5 to 11.0 inches above the turf, the low bumper slides beneath before the taller rear shell jams tight.",
+        "Mechanical collision shells typically require 3 to 5 pounds of horizontal resistance before internal Hall-effect sensors reverse the wheels. Flexible shrub twigs, fabric hammock slings, and slim aluminum chair legs bend past that threshold, while optical cameras often misread leafy shadows as passable turf until current draw spikes and triggers an immobilized-mower fault."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Under thick porch eaves or cedar canopies, satellite reflections shift positioning by 6 to 10 inches. Always add a 14-inch safety buffer when drawing virtual no-go boundaries around steel patio sets or metal grill carts.",
+        "title": "RTK Multipath Buffer Rule"
+      },
+      "heading": "Dialing In No-Go Zones on Vision and RTK Mowers",
+      "id": "virtual-no-go-zones-rtk-vision",
+      "paragraphs": [
+        "Wire-free navigation dramatically simplifies trap prevention, yet default obstacle sensitivity still struggles beneath open-frame furniture and drooping foliage. On the Segway Navimow i110N—which pairs EFLS 2.0 RTK-plus-Visual SLAM positioning with a 140° VisionFence camera—and the ANTHBOT Genie 1000 with its 300° quad-camera 3D AI vision and 360° collision sensing, thin horizontal chair crossbars can still sit below the primary optical horizon.",
+        "Rather than relying solely on dynamic avoidance, walk your yard perimeter during app mapping to draw static keep-out islands 12 to 16 inches outside low shrubs and permanent seating. Raising deck height near max range—2.76 inches on the ANTHBOT Genie 1000 or 3.6 inches on the Segway Navimow i110N—also improves under-deck clearance over exposed roots and patio pavers, even on 30% (16°) yard slopes."
+      ]
+    },
+    {
+      "heading": "Building $18–$45 Physical Stops for Patio Chairs and Trampolines",
+      "id": "low-cost-physical-stops-for-furniture",
+      "paragraphs": [
+        "Movable lawn furniture defeats static app boundaries whenever family members slide Adirondack chairs or cornhole boards onto fresh grass. The most reliable engineering fix in US residential lawn automation is lowering the collision plane directly into the mower's front bumper zone—between 2.5 and 5.5 inches off the ground—using rigid, weather-resistant physical stops.",
+        "For sling chairs and fire-pit seating, zip-tie UV-stabilized 1.5-inch black Schedule 40 PVC crossbars across the lower legs so the bumper registers an immediate, square impact. Around trampoline bases and swing sets, stake 4-inch commercial no-dig edging inside the footprint; that $22–$45 barrier stops drive tires from climbing curved steel pipes while keeping weekly string-trimmer touch-ups under five minutes."
+      ]
+    },
+    {
+      "bullets": [
+        "Minimum shrub skirt height: 14.0 inches above turf to clear 10.5-inch shells plus rain sag.",
+        "Boundary wire setback: 12–14 inches outside mature drip lines using gel-filled 3M Scotchlok splices.",
+        "Stake spacing: 24 inches max on straight runs; 12 inches on tight furniture-island curves."
+      ],
+      "heading": "Shrub Skirt Pruning Heights and Boundary Wire Offsets",
+      "id": "pruning-and-wire-rerouting-specs",
+      "paragraphs": [
+        "Owners running perimeter-wire mowers cannot rely on casual string trimming to eliminate shrub traps. Use bypass loppers each spring to lift boxwood, spirea, and azalea canopies to a strict 14-inch clear trunk height. That 3-inch cushion above a 10.5-inch chassis handles summer foliage droop after heavy rainstorms without snapping branches or stalling 0.6mm–0.9mm pivoting blades.",
+        "Where weeping evergreens or ornamental grasses must touch the lawn, splice in a 12-to-14-inch boundary wire exclusion loop using waterproof 3M Scotchlok 314 gel connectors ($12 per 20-pack). Pin the copper loop every 24 inches with nylon stakes so mower weight cannot bow slack wire inward over soft soil after spring thaw."
+      ]
+    },
+    {
+      "callout": {
+        "body": "A single cracked top shell ($95) plus one premature lithium battery swap ($175) wipes out nearly five visits worth of lawn-service savings. One Saturday morning installing physical stops and lifting shrub skirts protects your full 5-year TCO.",
+        "title": "5-Year Hardware Budget Check"
+      },
+      "heading": "How Chronic Trapping Erodes Battery Life and 5-Year TCO",
+      "id": "battery-wear-and-tco-math",
+      "paragraphs": [
+        "Every stalled rescue carries a steep hardware penalty beyond lost weekend time. When a mower wedges beneath a deck skirt, drive motors draw peak stall current while onboard telemetry stays active broadcasting alerts. Two or three multi-hour lockouts weekly push a 5.1 Ah pack through 20 to 30 extra deep-discharge cycles per season, trimming 1.2 to 1.5 years off battery life and hastening a $140–$220 replacement.",
+        "At US electricity rates of $0.11 to $0.34 per kWh, normal autonomous mowing costs just $6 to $18 annually—far below $50–$110 per visit for a commercial crew. Investing $35 once in PVC stops, nylon stakes, and mulch borders safeguards over $2,200 in five-year savings and prevents $65 gearbox repairs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A 7.5-to-11.0-inch vertical gap matches the exact wedge profile of most residential mower hoods. The low front bumper slides underneath first, while thin shrub twigs or angled chair rails flex without reaching the 3–5 lb trip threshold needed to activate mechanical collision microswitches.",
+      "question": "Why does my robot lawn mower keep wedging under bushes without reversing?"
+    },
+    {
+      "answer": "Cameras like the 140° VisionFence on the Segway Navimow i110N or the 300° quad-camera system on the ANTHBOT Genie 1000 avoid thick tree trunks reliably, yet thin metal chair legs and sagging branches still require 14-inch static no-go zones or physical PVC stops for 100% trap prevention.",
+      "question": "Do AI vision mowers still get trapped under patio furniture?"
+    },
+    {
+      "answer": "Yes. Repeated stall-and-reverse attempts force drive motors to pull peak current while keeping navigation boards awake, adding 20–30 deep discharge cycles per season. Preventing traps saves 1.2–1.5 years of lithium pack life and avoids premature $140–$220 replacement batteries.",
+      "question": "Can chronic trapping shorten my robot mower's battery lifespan?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "fixing-wheel-slippage-mud-ruts-and-mower-trapped-errors",
+    "why-robot-mower-fails-to-dock-or-misses-charging-contacts",
+    "pet-safety-dog-waste-avoidance-and-kids-yard-rules",
+    "mammotion-luba-2-awd-review"
+  ],
+  "amazonBrandsModels": [
+    "ANTHBOT Genie 1000",
+    "Segway Navimow i110N"
+  ],
+  "wordCount": 1231,
+  "readTimeMinutes": 6
+}

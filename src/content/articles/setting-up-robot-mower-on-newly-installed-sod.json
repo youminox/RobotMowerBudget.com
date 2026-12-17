@@ -1,0 +1,168 @@
+{
+  "id": 196,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "setting-up-robot-mower-on-newly-installed-sod",
+  "primaryKeyword": "how soon can a robot lawn mower cut new sod",
+  "secondaryKeywords": [
+    "how soon can a robot lawn mower cut new sod guide",
+    "new sod protocol robot mower",
+    "us residential lawn automation",
+    "segway navimow i105n"
+  ],
+  "title": "How Soon Can You Run a Robot Mower on Freshly Laid Sod?",
+  "metaDescription": "Wait 14–21 days for tug-test root anchoring, avoid heavy AWD tank turns during month 1, and start at max deck height to protect new sod seams.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "New Sod Protocol",
+  "directAnswer": "Wait 14 to 21 days before running a robot lawn mower on newly laid sod, until roots resist a gentle upward tug and irrigated topsoil firms up. Set initial deck height to 3.2–3.6 inches, skip wet morning cycles, and complete your first trim with a lightweight push mower to prevent wheel tear-out and $400–$1,200 spot-resodding repairs.",
+  "keyTakeaways": [
+    "Rely on the root-anchorage tug test, not calendar dates: wait 14–21 days in peak growing season or 25–30 days for cool fall sod.",
+    "Zero-turn drive wheels on 20.7–24 lb units like the Husqvarna Automower 115H (4G) and Segway Navimow i105N shear shallow roots on wet seams.",
+    "Start autonomous cuts at 3.2–3.6 inches with fresh 0.6mm–0.75mm blades, removing under one-third of leaf height outside irrigation windows.",
+    "Two $65–$90 push-mowed trims protect $4,500–$8,500 sod investments before switching to $7–$22/year robotic electricity at $0.11–$0.34/kWh US rates."
+  ],
+  "comparisonTable": {
+    "caption": "New Sod Establishment Phases, Robotic Cut Heights, and Financial Risk",
+    "headers": [
+      "Post-Sod Stage",
+      "Root & Soil State",
+      "Target Cut Height",
+      "Recommended Hardware",
+      "Risk & Cost Impact"
+    ],
+    "rows": [
+      [
+        "Days 1–10",
+        "Unanchored seams; wet top 2 in.",
+        "No mowing (max 4.0 in.)",
+        "None (daily irrigation)",
+        "Wheel ruts & lifted turf ($450–$950)"
+      ],
+      [
+        "Days 11–17",
+        "Light tug hold; damp topsoil",
+        "3.3–3.6 in. (max 1/3 off)",
+        "20 in. push mower",
+        "$65–$90 trim saves $0.90–$1.70/sq ft sod"
+      ],
+      [
+        "Days 18–24",
+        "Firm root mat; dry 1 in. crust",
+        "3.2–3.6 in. robotic deck",
+        "Segway Navimow i105N or 115H",
+        "Safe if 15%–30% slopes stay blocked"
+      ],
+      [
+        "Days 25–35",
+        "2–3 in. roots; knitted seams",
+        "2.8–3.2 in. cool / 2.0–2.5 in. warm",
+        "0.125–0.4 acre GPS or wire unit",
+        "$0.03–$0.05/cycle vs. $55–$100 crew"
+      ],
+      [
+        "Day 36+",
+        "Mature sod holds 30% (17°) slopes",
+        "1.5–3.6 in. per cultivar",
+        "Full boundary & slope map",
+        "Saves $5,500–$9,500 over 5-year TCO"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Summer Bermuda in Texas often knits in 14 days, whereas fall Kentucky bluegrass in Ohio or shaded St. Augustine in Florida can require 25 to 30 days. Let tug resistance and dry surface firmness dictate launch.",
+        "title": "Field Benchmark: Why Calendar Estimates Fail"
+      },
+      "heading": "Root Anchorage Physics and the 14-to-21-Day Tug Test",
+      "id": "root-anchorage-physics-and-tug-test",
+      "paragraphs": [
+        "Freshly harvested sod arrives with severed roots resting on loose, heavily irrigated topsoil. Over the first 10 to 14 days, warm-season Bermuda or cool-season tall fescue drives white feeder roots across the interface into native earth. Until roots penetrate 1.5 to 2.0 inches deep, the turf pad behaves like an unglued carpet with minimal shear strength.",
+        "Premature traffic is the top cause of failed US residential lawn automation launches on fresh turf. Even 20.7 lb to 24 lb machines like the Husqvarna Automower 115H (4G) and Segway Navimow i105N apply focused rear-tire scrub during zero-radius pivots. Before deploying your mower, tug corners across six sunny and shaded spots: sod must resist lifting completely."
+      ]
+    },
+    {
+      "heading": "Timing Boundary Wires vs. Wire-Free RTK Mapping",
+      "id": "boundary-wire-vs-rtk-setup-timeline",
+      "paragraphs": [
+        "Your new sod protocol for a robot mower depends on its navigation architecture. Wire-guided units like the Husqvarna Automower 115H (4G)—rated for 0.4 acres with an 8.7-inch cutting disc—work best when landscapers staple boundary wire under the soil before laying pallets. Otherwise, wait until Day 25 to bury cable slits so trenching does not lift unknitted seams.",
+        "Wire-free RTK and vision models like the Segway Navimow i105N (covering 1/8 acre or 5,445 sq ft with a 55 Wh battery) simplify early setup because no perimeter stakes pierce fresh turf. You can walk the dry perimeter on Day 18 to save a digital map, then pause scheduled runs until soil firms and transitional trimming finishes."
+      ]
+    },
+    {
+      "bullets": [
+        "Enforce the one-third rule: never cut over 1.0 inch off 3.5-inch sod in one pass.",
+        "Install fresh 0.6mm–0.75mm stainless razor blades before your Day 18–21 autonomous start.",
+        "Lock deck height at 3.2–3.6 inches for the first three full weeks.",
+        "Hold mowing until upper 1-inch topsoil dries past muddy footprinting."
+      ],
+      "heading": "Deck Height, Razor Blade Geometry, and Irrigation Timing",
+      "id": "deck-height-blade-thickness-and-irrigation",
+      "paragraphs": [
+        "Never send a robotic unit onto overgrown 4.5-inch sod for its first cut. Both the Segway Navimow i105N and Husqvarna Automower 115H (4G) top out at a 3.6-inch US deck setting (adjustable down to 2.0 inches), engineered for frequent micro-mulching rather than heavy clearing. Use a sharp push mower at 3.5 inches first so autonomous passes trim minimal leaf mass.",
+        "Blade sharpness and moisture timing protect fragile crowns during weeks three and four. Fresh 0.6mm to 0.75mm pivoting razor blades shear soft grass cleanly, whereas dull blades rip tender shoots and leave frayed tips vulnerable to fungus. Schedule afternoon cuts at least four hours after morning irrigation ends so topsoil regains bearing strength."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Mowers track along the same 24-inch approach corridor multiple times daily to recharge. Mount your charging station on patio pavers, mulch, or established border grass rather than fresh sod to prevent permanent rutting.",
+        "title": "Dock Placement Warning"
+      },
+      "heading": "Managing 15%–30% Slopes and Perimeter Pivot Zones",
+      "id": "slope-traction-and-sod-seam-protection",
+      "paragraphs": [
+        "Flat lawns handle early robotic passes far better than graded yards. While the Navimow i105N and Automower 115H (4G) climb 30% (17°) slopes on established grass, their perimeter limits drop to 10% (6°) and 15% (8.5°) respectively. On unrooted sod, an 18% grade multiplies rear-wheel tractive force and can slide entire turf strips downhill during wet turns.",
+        "Protect graded zones by deploying temporary exclusion maps from Days 18 through 28. Using the Segway app, homeowners can draw a no-go boundary over sloped sod beds in two minutes and delete it once roots lock into subsoil. Skip aftermarket metal wheel spikes during month one, because cleats punch straight through delicate sod netting."
+      ]
+    },
+    {
+      "bullets": [
+        "Budget $130–$180 for two walk-behind trims before activating daily robotic schedules.",
+        "Patient launch timing avoids $400–$1,200 seam repairs and preserves sod-farm warranties.",
+        "Post-establishment power costs run $0.03–$0.05 per charge cycle over a 5-year TCO."
+      ],
+      "heading": "Protecting Sod Capital: Transitional Cuts vs. 5-Year Lawn TCO",
+      "id": "sod-protection-tco-and-budget-math",
+      "paragraphs": [
+        "Following a disciplined how soon can a robot lawn mower cut new sod guide directly protects capital outlay. Sodding a 5,000 sq ft US yard costs $4,500 to $8,500 installed ($0.90 to $1.70 per sq ft). Launching a robot one week too early routinely ruins 300 to 500 sq ft of perimeter seams, triggering $400 to $1,200 in resodding repairs.",
+        "Paying a crew $65 to $90 per visit for two careful push-mowed trims ($130–$180 total) preserves turf warranties and bridges safely to automation. By Day 25, a 55 Wh mower like the Navimow i105N draws just 45 to 95 kWh per season—$7 to $22 annually at $0.11–$0.34/kWh US electricity rates versus $55–$100 weekly lawn service fees."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Avoid placing the charging dock on fresh sod during the first 30 days. Repeated return trips concentrate tire weight along a narrow 24-inch entry strip, carving ruts before feeder roots knit. Set the dock on patio pavers, gravel, or mature border turf beside the new sod.",
+      "question": "Can I mount a robot mower charging station directly on newly laid sod?"
+    },
+    {
+      "answer": "If warm rain pushes grass past 4.5 inches while seams remain loose, use a sharp, lightweight push mower at its highest 3.5–4.0 inch deck notch. Wait until upper soil dries, walk straight passes without twisting wheels, and delay robotic mowing until roots hold firm.",
+      "question": "What if new sod passes 4.5 inches tall before resisting the tug test?"
+    },
+    {
+      "answer": "Wire-free RTK mowers like the Segway Navimow i105N offer easier early control because parallel striping avoids repeated perimeter bumps and app no-go zones shield soft slopes. Boundary-wire units like the Husqvarna Automower 115H (4G) still excel once sod reaches Day 21–25 at a 3.2–3.6 inch height.",
+      "question": "Is a wire-free RTK mower or boundary-wire unit safer for fresh sod?"
+    },
+    {
+      "answer": "Electricity demand is minimal. On a 5,000 sq ft sodded lawn, a 55 Wh Segway Navimow i105N or 45 Wh Husqvarna Automower 115H (4G) uses roughly 45 to 95 kWh per mowing season—costing just $7 to $22 annually across typical US utility rates of $0.11–$0.34/kWh.",
+      "question": "How much electricity does a robot mower use after new sod establishes?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "hiding-low-voltage-charging-cable-safely-across-mulch",
+    "optimizing-mowing-angle-rotation-prevent-wheel-tracks",
+    "where-to-mount-rtk-reference-antenna-best-signal",
+    "best-high-cut-robot-mowers-tall-fescue-st-augustine"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Husqvarna Automower 115H (4G)"
+  ],
+  "wordCount": 1273,
+  "readTimeMinutes": 6
+}

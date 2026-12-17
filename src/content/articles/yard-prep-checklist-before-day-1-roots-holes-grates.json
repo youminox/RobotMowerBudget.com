@@ -1,0 +1,169 @@
+{
+  "id": 80,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "yard-prep-checklist-before-day-1-roots-holes-grates",
+  "primaryKeyword": "how to prepare your yard for a robot lawn mower",
+  "secondaryKeywords": [
+    "how to prepare your yard for a robot lawn mower guide",
+    "pre-launch prep robot mower",
+    "us residential lawn automation",
+    "segway navimow i110n"
+  ],
+  "title": "Day-1 Yard Prep Checklist: Filling Holes, Tree Roots & Drain Grates",
+  "metaDescription": "Spend 2 hours top-dressing ruts, raising recessed storm grates, and clearing hidden wire stakes so your mower never triggers 'Trapped' alerts.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Pre-Launch Prep",
+  "directAnswer": "To learn how to prepare your yard for a robot lawn mower, scalp turf to 2.5–3.0 inches, fill divots deeper than 1.5 inches with topsoil-sand mix, cover exposed tree roots above 0.75 inches, and raise recessed drain grates flush to grade. Spending $45–$160 on DIY prep prevents roughly 80% of first-week traction faults and blade-chipping downtime.",
+  "keyTakeaways": [
+    "Grade Rule: Fill divots deeper than 1.5 inches so caster wheels never trip lift or tilt sensors.",
+    "Blade Cost Control: Shielding tree roots above 0.75 inches keeps annual razor-blade spending near $18–$25.",
+    "Drain Grate Safety: Raising recessed catch-basin grates within 0.5 inches of grade prevents wet-turf wheel jams.",
+    "Payback Math: A $45–$160 prep budget protects 5-year TCO against $65–$110/visit lawn crews."
+  ],
+  "comparisonTable": {
+    "caption": "Day-1 Yard Prep Checklist: Thresholds, Fixes, and US DIY Budgets",
+    "headers": [
+      "Yard Hazard",
+      "Failure Threshold",
+      "Remediation Spec",
+      "Est. US DIY Cost",
+      "Prevented Fault"
+    ],
+    "rows": [
+      [
+        "Turf holes & vole runs",
+        ">1.5 in deep",
+        "50/50 topsoil + sand fill",
+        "$25–$55",
+        "Wheel traps & tilt stops"
+      ],
+      [
+        "Exposed tree roots",
+        ">0.75 in proud",
+        "1.5 in loam cap or mulch ring",
+        "$30–$75",
+        "Snapped 0.6mm–0.9mm blades"
+      ],
+      [
+        "Recessed drain grates",
+        ">1.0 in drop",
+        "Riser collar or 2 in no-go zone",
+        "$18–$45",
+        "Caster jam & chassis scrapes"
+      ],
+      [
+        "Overgrown tall grass",
+        ">4.5 in height",
+        "Pre-cut deck to 2.5–3.0 in",
+        "$0–$90",
+        "High amp draw & stalls"
+      ],
+      [
+        "Proud sprinkler heads",
+        ">0.5 in high",
+        "Swing-joint drop flush to soil",
+        "$15–$40",
+        "Cracked heads & blade chips"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Setting Your Turf Height Before Launch Day",
+      "id": "turf-baseline-and-pre-launch-scalp",
+      "paragraphs": [
+        "Unlike gas mowers swinging heavy steel bars at 3,200 RPM, robotic mowers clip leaf tips daily with thin 0.6mm–0.9mm pivoting razor blades. Launching into 5-inch tall fescue or St. Augustine overloads motor amp draw, drains batteries mid-zone, and triggers stall faults. Before mapping, cut grass down to 2.5–3.0 inches via a push mower or one $55–$90 crew visit.",
+        "Match chassis clearance to your turf species during this pre-launch prep robot mower check. The Segway Navimow i110N handles 0.25 acres (10,890 sq ft) with a 2.0–3.6 inch cutting dial and 30% (17°) slope rating, while the Mammotion LUBA 2 AWD 3000 covers 0.75 acres at 1.0–2.7 inches (2.2–4.0 inches on the H-model) with 80% (38°) AWD climbing."
+      ]
+    },
+    {
+      "bullets": [
+        "Audit perimeter turn lanes for 1.5-inch vole burrows.",
+        "Compact 50/50 topsoil-sand mix in 1-inch lifts.",
+        "Water lightly so sand locks before final tamping.",
+        "Exclude reseeded patches for 10–14 days."
+      ],
+      "heading": "Filling Holes, Vole Runs, and Settled Utility Trenches",
+      "id": "filling-holes-and-settled-trenches",
+      "paragraphs": [
+        "Small depressions that a 21-inch push mower bridges effortlessly can immobilize a 7-inch robotic front caster wheel. Any vole burrow, dog dig, or settled irrigation trench deeper than 1.5 inches or wider than 6 inches creates a sudden pitch change that trips ultrasonic sensors and wheel-slip alarms, particularly on 15%–30% residential slopes where rear drive wheels lose downward bite.",
+        "Skip pure bagged compost for hole repairs; organic matter decomposes and sinks 30%–40% after three heavy summer thunderstorms. Instead, blend 50% screened topsoil with 50% coarse masonry sand ($25–$55 for four 50 lb bags), tamp firmly in 1-inch lifts, and overseed. Flag patched zones for 10 days using temporary virtual no-go boundaries until roots knit the soil."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Never bury established tree feeder roots under more than 2.0 inches of soil or mulch, and keep trunk flares fully exposed to prevent moisture rot and girdling.",
+        "title": "Arborist Limit: Protect the Root Flare"
+      },
+      "heading": "Shielding Exposed Tree Roots and Canopy Obstacles",
+      "id": "tree-roots-and-canopy-signal-zones",
+      "paragraphs": [
+        "Surface roots from mature maples, oaks, and sweetgums sitting 0.75–2.0 inches proud of the soil act like concrete speed bumps for low-slung cutting discs. Repeated root strikes snap 0.6mm–0.9mm blades within days, pushing annual blade costs from $18 toward $65 while risking bent blade-disc hubs and bruised bark.",
+        "Choose between feathering soil or carving an exclusion zone. For minor roots under 1.25 inches, topdress with 1.5 inches of sandy loam over a 3-foot radius and reseed; for thicker surface roots, install a 12-inch hardwood mulch bed and draw a virtual boundary. Under dense tree cover, wire-free units like the Segway Navimow i110N (EFLS 2.0 VisionFence) and Mammotion LUBA 2 AWD 3000 (3D Vision + RTK) bridge temporary satellite gaps using onboard cameras."
+      ]
+    },
+    {
+      "bullets": [
+        "Raise sunken drain grates within 0.5 inches of turf grade.",
+        "Use diagonal or diamond-mesh lids instead of wide slots.",
+        "Lower proud pop-up sprinkler heads to <=0.5 inches.",
+        "Hold virtual borders 6–8 inches from vertical curbs."
+      ],
+      "heading": "Leveling Drain Grates, Pop-Up Sprinklers, and Hardscape Edges",
+      "id": "drain-grates-and-irrigation-hardware",
+      "paragraphs": [
+        "Plastic 9x9 and 12x12 yard catch basins frequently settle 1.0–2.0 inches below surrounding turf crowns after freeze-thaw cycles. When a narrow front caster wheel drops onto a recessed grate—or wedges between wide parallel slots—the mower logs an obstruction fault and requires a manual rescue.",
+        "Fix recessed basins permanently with $18–$45 PVC riser collars and diagonal-slot grates seated within 0.5 inches of turf height, or program a tight 2-inch no-go polygon around deep swale drains. Simultaneously check every pop-up irrigation head and green valve box lid: if a rotor sits more than 0.5 inches proud at rest, excavate and lower its swing joint before first launch. Set virtual borders 6–8 inches back from drop-off curbs, or flush against level paver walkways."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Run one supervised daytime pass at 2.8–3.0 inches and listen for blade ticking over roots or grates before enabling unattended overnight schedules.",
+        "title": "Day-1 Dry-Run Verification"
+      },
+      "heading": "Charging Dock Placement, Mapping Walkthrough, and 5-Year Budget",
+      "id": "dock-placement-and-tco-payback",
+      "paragraphs": [
+        "Mount your charging base on a level 24x36 inch concrete paver or patio edge with 5 feet of straight approach clearance and reliable sky visibility for RTK antennas. Plugging into a sheltered GFCI outlet consumes roughly 25–45 kWh annually—just $4–$11 per year at typical $0.14–$0.24/kWh US electricity rates—making US residential lawn automation dramatically cheaper than gas.",
+        "Before saving your Day-1 map, walk the perimeter manually to verify wire-free zones clear drain grates, mulched root rings, and fresh topsoil patches. Following this how to prepare your yard for a robot lawn mower guide costs $45–$160 upfront, eliminates 80% of early service interruptions, and protects your 5-year TCO against $65–$110/visit mowing crews ($1,950–$3,300 per 30-visit season)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Wait 10–14 days after compacting a 50/50 topsoil-and-sand patch and seeding before allowing daily mowing passes. Heavy 25–30 lb units like the Mammotion LUBA 2 AWD 3000 can rut soft wet soil during sharp turns. Use a temporary app no-go zone until grass roots bind the surface.",
+      "question": "How long after filling yard holes can a robot lawn mower drive over them?"
+    },
+    {
+      "answer": "Yes, if roots sit under 0.75 inches high or are bridged with 1.5 inches of sandy loam. Both mowers use vision cameras to help avoid tall trunk flares, yet low 1.0-inch surface roots escape optical detection and rapidly dull or snap 0.6mm–0.9mm cutting blades.",
+      "question": "Can the Segway Navimow i110N or Mammotion LUBA 2 AWD 3000 handle exposed tree roots?"
+    },
+    {
+      "answer": "Usually no. For grates sunk 1.0–2.0 inches below turf grade, a $18–$45 plastic catch-basin riser collar raises the lid flush in 20 minutes without full excavation. If a deep concrete culvert cannot be raised, simply map a 2-inch virtual no-go island around the grate.",
+      "question": "Do I need to dig up recessed yard drain grates before installing a robot mower?"
+    },
+    {
+      "answer": "Plan on $45–$160 for DIY bags of topsoil, masonry sand, drain riser collars, and mulch rings, plus $55–$90 if you hire a one-time pre-cut crew. Even with $150 in Day-1 yard prep, homeowners typically break even against $1,950–$3,300/year lawn services within 12–18 months.",
+      "question": "How much does pre-launch yard prep add to a homeowner's first-year robot mower budget?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-map-virtual-boundaries-and-no-go-zones",
+    "how-to-build-flush-mowing-strip-eliminate-trimming",
+    "how-to-install-robot-mower-gate-in-privacy-fence",
+    "segway-navimow-i110n-review"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i110N",
+    "Mammotion LUBA 2 AWD 3000"
+  ],
+  "wordCount": 1211,
+  "readTimeMinutes": 6
+}

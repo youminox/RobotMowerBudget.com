@@ -1,0 +1,164 @@
+{
+  "id": 138,
+  "type": "informational",
+  "cluster": "wire-free-rtk-and-lidar-mowers",
+  "slug": "how-robot-mower-rain-sensors-and-weather-schedules-work",
+  "primaryKeyword": "should robot lawn mowers mow in the rain",
+  "secondaryKeywords": [
+    "should robot lawn mowers mow in the rain guide",
+    "rain & dew logic robot mower",
+    "us residential lawn automation",
+    "segway navimow i110n"
+  ],
+  "title": "Should Robot Mowers Run in Rain? (Sensors & Deck Clumping)",
+  "metaDescription": "Comparing physical contact rain sensors, cloud weather API pauses, IPX4 vs IP66 washability, and wet-grass deck hygiene.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Rain & Dew Logic",
+  "directAnswer": "Most IPX4 to IP66 robot mowers can safely run in light rain without shorting electronics, yet US homeowners should pause mowing during active rainfall and heavy dew. Wet clippings paste onto 2.0\"–4.0\" cutting decks, spike motor draw by 15%–25%, rut saturated slopes over 15% (8.5°), and spread turf fungus while eroding blade life.",
+  "keyTakeaways": [
+    "Waterproofing isn't turf protection: IPX4–IP66 sealing keeps PCBs dry, but wet blades tear grass and pack decks.",
+    "Sensors vary widely: Mammotion LUBA 2 uses conductive pins; Navimow i110N uses weather APIs; Automower 115H lacks rain detection.",
+    "Wet mowing inflates TCO: expect 2x faster 0.6mm–0.9mm blade wear ($20–$40/yr) and 18%–25% higher kWh drag at $0.16/kWh.",
+    "Respect wet slope limits: pause autonomous cuts on clay grades above 15% (8.5°) to prevent wheel ruts and fungus."
+  ],
+  "comparisonTable": {
+    "caption": "Wet-Weather Hardware, Rain Logic, and TCO Impact Across US Robot Mowers",
+    "headers": [
+      "Model / Condition",
+      "IP Rating & Max Slope",
+      "Rain & Dew Logic",
+      "Deck & Cut Height",
+      "Annual Wet-Cut Cost Impact"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i110N (0.25 ac)",
+        "IP66; 30% (16.7°) slope; 102 Wh",
+        "Adaptive Weather API + VisionFence",
+        "2.0\"–3.6\"; low shroud packs wet grass",
+        "+$12–$20/yr extra blade & brush upkeep"
+      ],
+      [
+        "Husqvarna Automower 115H (0.4 ac)",
+        "IPX4; 30% (17°) slope; 38 Wh",
+        "None (Weather Timer growth throttling)",
+        "2.0\"–3.6\"; open 8.7\" disc sheds mist",
+        "+$18–$28/yr in 0.6mm blades & seals"
+      ],
+      [
+        "Mammotion LUBA 2 AWD 3000 (0.75 ac)",
+        "IPX6 body / IPX7 RTK; 80% (38°) slope",
+        "Conductive rain pins + app delay",
+        "2.2\"–4.0\" (H); dual discs trap thatch",
+        "+$25–$40/yr (12-blade sets) & amp draw"
+      ],
+      [
+        "Dry Turf Baseline (0.25–0.5 ac)",
+        "0.15–0.22 kWh/cycle ($0.16/kWh)",
+        "Mid-day scheduled dry runs",
+        "2.5\"–3.5\"; clean shear, minimal buildup",
+        "$18–$28/yr power vs. $1,400–$2,600 service"
+      ],
+      [
+        "Wet-Mow Override (Rain / Dew)",
+        "+18%–25% Wh draw; clay slip >15%",
+        "Rain delay disabled or pre-dawn dew",
+        "Paste locks blades; overcurrent faults",
+        "+$45–$90/yr in blades, bearings & sod"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Packed wet thatch raises cutting-motor current by 15% to 25%. If your app logs a blade-blocked or overcurrent fault mid-cycle, flip the mower onto grass, remove the safety key or power off, and clear the shroud.",
+        "title": "Diagnosing Wet-Deck Overcurrent Faults"
+      },
+      "heading": "IPX4 vs. IP66 Sealing Doesn't Stop Under-Deck Clumping",
+      "id": "ipx-sealing-vs-deck-clumping",
+      "paragraphs": [
+        "Homeowners often confuse waterproof ingress ratings with mowing capability. An IPX4 chassis like the Husqvarna Automower 115H shrugs off rain splashes, while IP66 units such as the Segway Navimow i110N and Mammotion LUBA 2 AWD 3000 survive heavy water jets. Even so, sealed motherboards cannot defeat turf physics: wet grass adheres to plastic shrouds, turning 0.1-inch micro-clippings into dense green paste.",
+        "As paste packs around the cutting disc, pivoting 0.6mm to 0.9mm razor blades seize flat against their screws instead of swinging outward cleanly. Locked blades shred tall fescue and St. Augustine tips, leaving ragged brown edges within 24 hours. Meanwhile, uneven paste buildup unbalances the disc, causing vibration and premature spindle-bearing wear."
+      ]
+    },
+    {
+      "bullets": [
+        "Shift start times to 9:30 AM–10:30 AM so morning sun evaporates surface dew.",
+        "Set app rain-delay timers to 120–240 minutes after rainfall stops so turf dries.",
+        "Wipe conductive rain pins monthly to clear pollen film that causes false dry readings."
+      ],
+      "heading": "Conductive Rain Pins vs. Cloud APIs and Morning Dew",
+      "id": "rain-sensors-vs-weather-apis",
+      "paragraphs": [
+        "Robot mowers rely on three strategies for wet weather, each with blind spots. The Mammotion LUBA 2 AWD 3000 uses conductive rain pins on its upper shell that trigger an immediate dock return when wet. By contrast, the Segway Navimow i110N omits metal pins, pairing cloud Adaptive Weather forecasts with VisionFence optical rain detection.",
+        "Boundary-wire units like the Husqvarna Automower 115H omit rain sensors entirely, using a Weather Timer that scales runtime purely by blade resistance. Crucially, neither cloud weather APIs nor top-mounted conductive pins catch heavy 5:30 AM US summer dew. Because dew condenses directly onto grass without falling as rain, pre-dawn schedules regularly send mowers into soaking turf."
+      ]
+    },
+    {
+      "heading": "Wet-Mowing Economics: Blade Wear, kWh Drag, and Service Benchmarks",
+      "id": "wet-mowing-tco-and-kwh-math",
+      "paragraphs": [
+        "On dry turf, robotic mowing easily beats US lawn service pricing. Maintaining a 0.25-acre (10,890 sq ft) to 0.50-acre (21,780 sq ft) yard uses 110 to 175 kWh yearly—just $18 to $28 at the $0.16/kWh US average ($0.11–$0.34/kWh regionally)—versus $50–$110 per visit ($1,400–$2,600 per 26-week season) for a commercial mowing crew.",
+        "Running through rain erodes those savings quietly. Wet rolling resistance and heavy grass drag raise battery draw 18% to 25% per cycle, forcing extra recharges on 38 Wh packs and adding $4 to $9 per season in power. Worse, wet grit dulls 0.6mm–0.75mm blades twice as fast, adding $20–$40 yearly in blade replacements and wheel-seal wear."
+      ]
+    },
+    {
+      "bullets": [
+        "Raise cut height to 3.0\"–3.6\" before storm fronts to boost turf airflow.",
+        "Disable wet-weather cuts on clay slopes above 15% (8.5°) until soil firms up.",
+        "Sanitize under-deck shrouds with diluted isopropyl wipes if brown patch appears."
+      ],
+      "heading": "Slope Traction Loss, Clay Rutting, and Fungal Disease",
+      "id": "slope-traction-and-turf-disease",
+      "paragraphs": [
+        "Dry slope ratings rarely hold in a downpour. Even though a Mammotion LUBA 2 AWD 3000 climbs 80% (38°) dry slopes and RWD models like the Navimow i110N or Automower 115H handle 30% (16.7°–17°) grades, rain turns Southern clay and Mid-Atlantic loam slick. Above 15% to 20% (8.5°–11.3°) grades, slipping drive wheels carve muddy ruts at boundary turns.",
+        "Agronomy suffers alongside turf geometry. Wet wheels and soaked decks rapidly spread fungal spores—especially dollar spot, brown patch, and Pythium blight across tall fescue and Kentucky bluegrass. Because robotic mowers cross the entire lawn four to six times weekly, one wet-mowing cycle can carry active mycelium from a shaded low spot across every sunny zone."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Even IP66 sealing fails under 1,500+ PSI pressure washers. High-pressure jets force dirty water past axle seals, ultrasonic sensors, and RTK antenna gaskets, voiding manufacturer warranties.",
+        "title": "Never Pressure-Wash Any Robot Mower"
+      },
+      "heading": "Post-Rain Recovery Schedules and Safe Deck Cleanup",
+      "id": "post-rain-recovery-and-cleanup",
+      "paragraphs": [
+        "When multi-day storms stall mowing for 72 to 96 hours, avoid dropping the mower straight onto soggy 4.5-inch grass at a 2.0-inch setting. Temporarily raise the cutting deck to 3.5–4.0 inches (or max height on your Navimow i110N or LUBA 2 H-version) for the first dry pass, then step down 0.5 inches every two days.",
+        "Wait until under-deck paste dries partially so clumps flake off cleanly with a stiff nylon brush and wooden scraper. Match any water rinsing to your mower's IP badge: IP66 decks like the Navimow i110N and LUBA 2 tolerate gentle garden-hose sprays, whereas IPX4 units like the Automower 115H should only be brushed dry or wiped down."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Leave the rain sensor enabled during active storms, and instead raise your cutting height by 0.5 to 1.0 inch once grass dries. Overriding rain protection daily packs wet clippings into the blade disc, doubles 0.6mm–0.9mm blade wear, and risks rutting saturated clay along perimeter turns.",
+      "question": "Should I disable the rain sensor on my robot mower during a rainy week?"
+    },
+    {
+      "answer": "Schedule your first cycle between 9:30 AM and 10:30 AM, then run until dusk. Pre-dawn 5:00 AM–8:00 AM runs bypass most conductive rain pins and cloud weather APIs because dew forms without rainfall, soaking decks and spreading dollar spot across fescue and bluegrass lawns.",
+      "question": "What mowing schedule best avoids heavy morning dew in US yards?"
+    },
+    {
+      "answer": "Use a stiff nylon brush and damp cloth on an IPX4 chassis instead of spraying upward into the belly pan. While IPX4 resists natural rain splashes, direct hose streams aimed at upside-down drive axles can push moisture into motor bearings and non-submersible chassis seals.",
+      "question": "Can I rinse wet grass off an IPX4 Husqvarna Automower 115H with a garden hose?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-robot-mowers-4g-cellular-gps-anti-theft",
+    "random-bounce-vs-systematic-parallel-striping-mowing",
+    "best-boundary-wire-robot-mowers-still-worth-buying",
+    "fixing-rtk-signal-weak-and-positioning-float-errors"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i110N",
+    "Husqvarna Automower 115H (4G)",
+    "Mammotion LUBA 2 AWD 3000"
+  ],
+  "wordCount": 1201,
+  "readTimeMinutes": 6
+}

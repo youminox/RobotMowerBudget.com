@@ -1,0 +1,263 @@
+{
+  "id": 45,
+  "type": "transactional",
+  "cluster": "lawn-size-and-slope-guides",
+  "slug": "best-robot-lawn-mowers-small-yards-townhomes",
+  "primaryKeyword": "best robot lawn mower for small yards under 5000 sq ft",
+  "secondaryKeywords": [
+    "best robot lawn mower for small yards under 5000 sq ft amazon",
+    "segway navimow i105n",
+    "mammotion yuka mini 600",
+    "under 1/8 acre comparison"
+  ],
+  "title": "Best Compact Robot Mowers for Small Yards & Townhomes",
+  "metaDescription": "Quiet, compact mowers sized for 2,000–5,400 sq ft courtyards: Segway Navimow i105N, Mammotion YUKA mini 600, Gardena Sileno Minimo, and Worx WR165.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Under 1/8 Acre",
+  "directAnswer": "For most US yards under 5,000 square feet, the Segway Navimow i105N is the best robot lawn mower to buy. Priced around $799 on Amazon, it combines wire-free EFLS 2.0 vision-assisted RTK navigation with a US-tuned 2.0\"–3.6\" deck for Tall Fescue, breaking even against a $55/visit lawn crew in 7.3 months with an estimated $1,115 five-year TCO.",
+  "keyTakeaways": [
+    "Cool-season Tall Fescue requires 3.0\"+ height: only the Segway Navimow i105N (2.0\"–3.6\") and Mammotion YUKA mini 600H (2.0\"–3.5\") clear that bar; MOVA 600 (0.8\"–2.4\") and Gardena Minimo (0.8\"–1.8\") fit warm-season Bermuda.",
+    "Steep townhome berms favor Mammotion YUKA mini 600 (50% / 27° max slope) and MOVA 600 LiDAR (45% / 24°), outclimbing Worx WR165 (35%), Navimow i105N (30%), and Gardena Minimo (25%).",
+    "Annual electricity draw stays minimal at 45–60 kWh/year—just $7.65–$10.20/year at the $0.17/kWh US average, or under $21/year in $0.34/kWh coastal markets.",
+    "Replacing a $50/week lawn crew ($1,300 across 26 US cuts) yields break-even in 4.9 months on a $530 Gardena Minimo and 7.3 months on a $799 Navimow i105N."
+  ],
+  "comparisonTable": {
+    "caption": "Top Compact Robot Lawn Mowers for Small US Yards Under 5,000 Sq Ft",
+    "headers": [
+      "Model",
+      "Capacity/Fit",
+      "Nav Tech or Build",
+      "Max Slope or Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i105N",
+        "5,445 sq ft (1/8 ac)",
+        "EFLS 2.0 RTK + 140° AI Vision (Wire-Free)",
+        "30% (16.7°) / 2.0\"–3.6\" cut",
+        "$699–$799"
+      ],
+      [
+        "Mammotion YUKA mini 600",
+        "6,500 sq ft (0.15 ac)",
+        "UltraSense AI Vision + RTK (Wire-Free)",
+        "50% (27°) / 2.0\"–3.5\" (H) cut",
+        "$778–$999"
+      ],
+      [
+        "MOVA 600 LiDAR",
+        "6,458 sq ft (0.15 ac)",
+        "UltraView 3D LiDAR SLAM (No RTK Base)",
+        "45% (24°) / 0.8\"–2.4\" cut",
+        "$850–$1,099"
+      ],
+      [
+        "Gardena Sileno Minimo",
+        "2,700 sq ft (0.06 ac)",
+        "Boundary + Guide Wire (57 dB(A) IPX5)",
+        "25% (14°) / 0.8\"–1.8\" cut",
+        "$500–$530"
+      ],
+      [
+        "Worx Landroid S WR165",
+        "5,445 sq ft (1/8 ac)",
+        "Boundary Wire + AIA Random Path",
+        "35% (20°) / 1.5\"–2.4\" cut",
+        "$579–$749"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Against a $55/visit weekly lawn crew ($1,430/year across 26 cuts), a $529 Gardena Minimo breaks even in 4.4 months; a $799 Navimow i105N in 6.7 months.",
+        "title": "Break-Even Benchmark"
+      },
+      "heading": "5-Year Ownership Math: Compact Robot Mowers vs. US Lawn Crews",
+      "id": "five-year-tco-sub-5000-sq-ft",
+      "paragraphs": [
+        "US lawn crews rarely discount townhome postage-stamp lots below their $50–$65 minimum truck-roll fee. Across a 26-cut April-through-October season, weekly service runs $1,300–$1,690 annually, or $6,500–$8,450 over five years. By contrast, a 5,000 sq ft robot draws roughly 50 kWh/year—just $8.50 annually at the $0.17/kWh national average, or $17/year in $0.34/kWh markets like California and Massachusetts.",
+        "Maintenance hinges on razor blades and one mid-life battery swap. Swapping three 0.7mm titanium-coated blades every five weeks costs ~$18/year ($90 over five years), while replacing a sealed 2.0–2.5 Ah battery around Year 3.5 adds $150–$180 (versus $45 for Worx Power Share). Even the $899 MOVA 600 finishes five years around $1,250—saving over $5,200."
+      ]
+    },
+    {
+      "bullets": [
+        "Check gate width: allow 28+ inches for wire-free side-yard transit.",
+        "Verify cool-season height: demand a 3.5\"+ deck for Tall Fescue.",
+        "Test RTK sky view: place base stations 6+ feet from siding."
+      ],
+      "heading": "RTK vs. 3D LiDAR vs. Boundary Wire in Tight Townhome Alleys",
+      "id": "navigation-and-turf-fit-for-townhomes",
+      "paragraphs": [
+        "Compact urban lots create the hardest GPS environment in residential turf care. Two-story brick townhomes, privacy fences, and mature street trees cast multipath signal reflections that stall basic RTK mowers inside 4-foot side yards. Segway's EFLS 2.0 and Mammotion's UltraSense bridge brief 15-to-30-second satellite dropouts with wide-angle cameras, whereas MOVA's 3D LiDAR ignores sky visibility altogether by locking onto walls and fences.",
+        "Before picking wire-free convenience, measure gate clearances and grass species. Most sub-5,000 sq ft mowers need 24-to-32-inch corridors to transit from back patios to front strips. More importantly, cool-season Tall Fescue browns out below 3.0 inches in July heat—eliminating the 1.8\" Gardena Minimo and 2.4\" MOVA/Worx unless you grow low-cut Bermuda, Zoysia, or Ryegrass."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Only if a continuous gate or turf path connects them, or if your mower supports multi-zone mapping. Both the Segway Navimow i105N and MOVA 600 LiDAR let you store separate front and back maps, though you must manually carry the 24-to-30-pound mower through closed vinyl gates without an automated pet-door flap.",
+      "question": "Can a robot mower under 5,000 sq ft handle both a fenced backyard and an unfenced front strip?"
+    },
+    {
+      "answer": "A sub-5,000 sq ft robot mower draws roughly 45 to 60 kWh over a seven-month US mowing season. At the national average of $0.17/kWh, that adds $7.65 to $10.20 per year to your electric bill—and still stays under $21 annually in high-rate states charging $0.34/kWh.",
+      "question": "How much electricity does a compact robot mower actually use per year in the US?"
+    },
+    {
+      "answer": "Standard RTK-only mowers often stall in narrow brick alleys because buildings block satellite lock. Models pairing RTK with onboard vision—like the Segway Navimow i105N and Mammotion YUKA mini 600—bridge short dropouts using camera odometry, while the MOVA 600 LiDAR eliminates satellite dependency entirely inside deeply shaded courtyards.",
+      "question": "Do wire-free RTK robot mowers work between two-story townhomes?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-robot-lawn-mowers-quarter-acre",
+    "best-robot-lawn-mowers-half-acre",
+    "best-robot-lawn-mowers-1-acre-large-yards",
+    "dreame-a1-pro-vs-mammotion-luba-2-awd"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Mammotion YUKA mini 600",
+    "MOVA 600 LiDAR",
+    "Gardena Sileno Minimo",
+    "Worx Landroid S WR165"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall Under 5,000 Sq Ft",
+      "bestFor": "Cool-season US lawns needing 3.5\"+ cut height without trenching wire",
+      "brand": "Segway Navimow",
+      "cons": [
+        "30% slope ceiling struggles on steep drainage swales",
+        "RTK antenna still requires a clear sky patch"
+      ],
+      "cuttingHeight": "2.0\"–3.6\"",
+      "maxSlope": "30% (16.7°)",
+      "name": "Segway Navimow i105N",
+      "navigationTech": "EFLS 2.0 (RTK-GNSS + 140° AI Vision)",
+      "priceTier": "$699–$799",
+      "pros": [
+        "US-spec 2.0\"–3.6\" deck protects Tall Fescue roots",
+        "Whisper-quiet 58 dB(A) motor suits strict HOA hours",
+        "Systematic Vision+RTK striping eliminates missed spots"
+      ],
+      "queryES": "Segway Navimow i105N cortacesped robot",
+      "queryUS": "Segway Navimow i105N robot lawn mower",
+      "rivalComparison": "Compared with the Mammotion YUKA mini 600, the i105N sacrifices steep-hill climbing (30% vs. 50%) and a slightly narrower 7.1-inch cutting width, yet typically costs $100–$200 less on Amazon and delivers gentler low-speed turns on newly seeded townhome sod.",
+      "summary": "Segway engineered the North American Navimow i105N around tall US turf, raising its cutting deck to 2.0\"–3.6\" while keeping the body compact for 36-inch townhome gates. Its EFLS 2.0 navigation fuses an external RTK antenna with a 140° wide-angle AI camera, holding straight stripes even when oak canopy briefly blocks satellites. Running a 7.1-inch three-blade disc at a quiet 58 dB(A), it finishes 4,000 sq ft easily. Over five years—$799 upfront, $45 in electricity, $90 in 0.7mm blades, and one $180 battery refresh—total ownership lands near $1,114.",
+      "yardCapacity": "5,445 sq ft (1/8 acre)"
+    },
+    {
+      "badge": "Best for Steep Slopes & Swales",
+      "bestFor": "Townhome corner lots with steep berms or drainage ditches",
+      "brand": "Mammotion",
+      "cons": [
+        "90-minute charge vs. 55-minute run slows multi-zone mowing",
+        "Must verify H-version SKU for 3.5\" US cut height"
+      ],
+      "cuttingHeight": "2.0\"–3.5\" (H) / 0.8\"–2.4\" (S)",
+      "maxSlope": "50% (27°)",
+      "name": "Mammotion YUKA mini 600",
+      "navigationTech": "UltraSense AI Vision + RTK-GNSS",
+      "priceTier": "$778–$999",
+      "pros": [
+        "Class-leading 50% (27°) traction on sloped sod",
+        "H-model reaches 3.5 inches for northern US turf",
+        "Fast 10-minute auto-mapping with 200+ obstacle tags"
+      ],
+      "queryES": "Mammotion YUKA mini 600 cortacesped robot",
+      "queryUS": "Mammotion YUKA mini 600H robot lawn mower",
+      "rivalComparison": "Against the MOVA 600 LiDAR, the YUKA mini 600 wins decisively for northern homeowners because its H-version deck cuts up to 3.5 inches, whereas the MOVA caps out at 2.4 inches, plus Mammotion edges it out on 50% grades.",
+      "summary": "Townhome corner lots often hide steep 35%–45% retention berms inside a 4,000 sq ft footprint, and the Mammotion YUKA mini 600 climbs up to 50% (27°) grades without spinning out. Using UltraSense AI Vision plus RTK-GNSS, it auto-maps open lawns in 10 minutes and rides a 7.5-inch floating disc. US buyers must select the high-cut 'H' variant (2.0\"–3.5\") for Fescue rather than the low-cut 'S' model (0.8\"–2.4\"). Factoring $849 street pricing, 55-minute runs, $100 in blades, and one $160 battery swap, five-year TCO averages $1,155.",
+      "yardCapacity": "6,500 sq ft (0.15 acre)"
+    },
+    {
+      "badge": "Best No-Antenna Shade Navigator",
+      "bestFor": "Tree-shaded warm-season yards where RTK antennas lose lock",
+      "brand": "MOVA",
+      "cons": [
+        "2.4-inch max height scalps stressed summer Fescue",
+        "Higher $850+ street price extends payback past 8 months"
+      ],
+      "cuttingHeight": "0.8\"–2.4\"",
+      "maxSlope": "45% (24°)",
+      "name": "MOVA 600 LiDAR",
+      "navigationTech": "UltraView 3D LiDAR SLAM",
+      "priceTier": "$850–$1,099",
+      "pros": [
+        "Zero-antenna 3D LiDAR ignores heavy tree canopy",
+        "Wide 7.9-inch deck with 45% grade climbing",
+        "Dual-map app separates front and rear courtyards"
+      ],
+      "queryES": "MOVA 600 LiDAR robot cortacesped",
+      "queryUS": "MOVA 600 LiDAR robotic lawn mower",
+      "rivalComparison": "Versus the Segway Navimow i105N, the MOVA 600 completely eliminates rooftop or stake-mounted RTK antennas in narrow, tree-shaded brick alleys, though it costs $150–$250 more upfront and cannot leave cool-season Fescue taller than 2.4 inches.",
+      "summary": "When two-story brick walls and mature maples turn RTK satellite reception into a guessing game, the MOVA 600 LiDAR navigates completely without an external antenna. Its 360° × 59° UltraView 3D LiDAR scans structures out to 30 meters, building point-cloud maps and mowing systematic U-shaped lanes across separated front and back zones. Rated IPX6 with a 7.9-inch deck and 45% (24°) grade climbing, build quality is solid. However, its 0.8\"–2.4\" height limits it to Bermuda or Zoysia, putting five-year TCO near $1,285.",
+      "yardCapacity": "6,458 sq ft (0.15 acre)"
+    },
+    {
+      "badge": "Lowest 5-Year Budget TCO",
+      "bestFor": "Tiny fenced townhome courtyards under 2,500 sq ft on a budget",
+      "brand": "Gardena",
+      "cons": [
+        "0.8\"–1.8\" cut range only fits short warm-season grass",
+        "Bluetooth-only app lacks remote Wi-Fi alerts"
+      ],
+      "cuttingHeight": "0.8\"–1.8\"",
+      "maxSlope": "25% (14°)",
+      "name": "Gardena Sileno Minimo",
+      "navigationTech": "Boundary & Guide Wire (SensorCut)",
+      "priceTier": "$500–$530",
+      "pros": [
+        "Sub-$530 price breaks even in under 5 months",
+        "57 dB(A) whisper drive and IPX5 hose-washable chassis",
+        "Guide wire steers narrow 24-inch side corridors"
+      ],
+      "queryES": "Gardena Sileno Minimo robot cortacesped",
+      "queryUS": "Gardena Sileno Minimo 2700 sq ft robot mower",
+      "rivalComparison": "Compared against the Worx Landroid S WR165, the Gardena Sileno Minimo runs noticeably quieter, costs $80–$150 less, and threads tighter courtyard gates using its center guide wire, though the Worx doubles acreage capacity and cuts 0.6 inches taller.",
+      "summary": "Built by Husqvarna's German subsidiary for postage-stamp lots, the Gardena Sileno Minimo skips cameras and GPS to hit a $500–$530 Amazon street price. You stake down a boundary cable plus one central guide wire, and its 6.3-inch deck glides at 57 dB(A) through narrow 24-inch corridors. Rated IPX5 for garden-hose washdowns, it handles wet grass cleanly. Trade-offs include a 2,700 sq ft cap, 25% slope limit, Bluetooth-only app (33-foot range), and an ultra-short 0.8\"–1.8\" deck. Five-year TCO is the lowest here at $775.",
+      "yardCapacity": "2,700 sq ft (0.06 acre)"
+    },
+    {
+      "badge": "Best DIY Repairable & Battery Ecosystem",
+      "bestFor": "Worx 20V tool owners wanting cheap battery swaps and wire reliability",
+      "brand": "Worx",
+      "cons": [
+        "Random-bounce mowing leaves tracks and takes longer daily",
+        "2.4-inch ceiling is too low for Tall Fescue"
+      ],
+      "cuttingHeight": "1.5\"–2.4\"",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid S WR165",
+      "navigationTech": "Boundary Wire + AIA Pathing",
+      "priceTier": "$579–$749",
+      "pros": [
+        "Swappable Worx 20V 2.0Ah battery keeps upkeep cheap",
+        "Offset floating disc trims closer to flowerbed borders",
+        "35% slope handling and Wi-Fi app beat basic wire bots"
+      ],
+      "queryES": "Worx Landroid S WR165 cortacesped robot",
+      "queryUS": "Worx Landroid S WR165 1/8 acre robot mower",
+      "rivalComparison": "Stacked against the Segway Navimow i105N, the Worx WR165 forces you to peg 400+ feet of boundary wire and settles for random pattern mowing, yet saves $150–$200 upfront and lets you swap off-the-shelf 20V tool batteries in ten seconds.",
+      "summary": "The Worx Landroid S WR165 trades satellite mapping for proven boundary-wire reliability and unmatched battery economics. Powered by a standard Worx 20V 2.0Ah Power Share pack that snaps out in seconds, a mid-life battery swap costs roughly $45—less than a third of sealed packs. Its offset 7-inch floating disc trims closer to edging than center-mounted rivals while climbing 35% (20°) grades. Random-bounce AIA pathing needs extra runtime hours, and its 2.4-inch max cut favors Bermuda or Ryegrass, yielding a lean five-year TCO near $815.",
+      "yardCapacity": "5,445 sq ft (1/8 acre)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Buy the Right Compact Robot Mower for Under 5,000 Sq Ft",
+    "paragraphs": [
+      "Start by matching cutting height to your USDA turf zone rather than chasing the lowest Amazon sticker price. Homeowners across the Transition Zone and Northern states growing Tall Fescue or Kentucky Bluegrass need at least 3.0 to 3.5 inches of summer canopy to shade soil and suppress crabgrass—making the US-spec Segway Navimow i105N (2.0\"-3.6\") and Mammotion YUKA mini 600H (2.0\"-3.5\") the only wire-free choices that will not scalp your lawn in August.",
+      "Next, audit sky cover and drainage grades. If two-story siding shades more than 40% of your lot, MOVA's 3D LiDAR avoids RTK drop zones, though its 2.4-inch deck limits it to Southern Bermuda, Zoysia, or St. Augustine hybrids—or well-irrigated Ryegrass. On townhome retention berms exceeding 30% (17°), step straight up to Mammotion's 50% drivetrain or MOVA's 45% wheels so wet grass never triggers boundary-slip errors.",
+      "Finally, budget realistically for five-year consumables. Multiply your mower's street price by 1.25 to cover five seasons of 0.6mm–0.9mm blades (~$90), grid power (~$45 at $0.17/kWh), and one Year-4 battery pack ($45–$180). Only choose buried wire models like the Gardena Sileno Minimo or Worx WR165 if a flat sub-2,700 sq ft courtyard or extreme $530 budget cap makes a 90-minute perimeter install worthwhile."
+    ]
+  },
+  "wordCount": 1870,
+  "readTimeMinutes": 9
+}

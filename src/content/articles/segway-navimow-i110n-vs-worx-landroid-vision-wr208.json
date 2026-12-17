@@ -1,0 +1,235 @@
+{
+  "id": 85,
+  "type": "transactional",
+  "cluster": "head-to-head-comparisons",
+  "slug": "segway-navimow-i110n-vs-worx-landroid-vision-wr208",
+  "primaryKeyword": "segway navimow i110n vs worx landroid vision wr208",
+  "secondaryKeywords": [
+    "segway navimow i110n vs worx landroid vision wr208 amazon",
+    "segway navimow i110n",
+    "worx landroid vision wr208",
+    "rtk vs. vision-only comparison"
+  ],
+  "title": "Segway Navimow i110N vs. Worx Landroid Vision WR208",
+  "metaDescription": "RTK + Vision systematic stripes vs zero-antenna neural camera mowing. Compare edge precision, tree shade performance, and 5-year battery cost.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "RTK vs. Vision-Only",
+  "directAnswer": "For most US quarter-acre yards, the Segway Navimow i110N is the smarter buy over the Worx Landroid Vision WR208. Priced near $1,099 versus the WR208’s $1,399 street price, the i110N pairs systematic RTK-plus-vision mapping with a 0.25-acre rating and 2.0\"–3.6\" Tall Fescue-friendly cut height, trimming 5-year US total ownership cost to roughly $1,454 and breaking even in 11 months.",
+  "keyTakeaways": [
+    "Cut Height Fit: The Navimow i110N (2.0\"–3.6\") and MOVA 1000 LiDAR (1.2\"–3.9\") clear Tall Fescue targets (3.0\"–3.5\"), while the WR208 tops out at 3.5\" on US decks.",
+    "Slope Traction: Both the Navimow i110N and Worx Vision WR208/WR206 handle 30% (17°) grades, whereas rear-wheel-drive MOVA 1000 LiDAR climbs 45% (24°) slopes.",
+    "Annual Power Draw: Systematic U-pattern mowing keeps the i110N near 44 kWh/year ($7.04 at $0.16/kWh), while random-path passes push the WR208 to ~52 kWh/year ($8.32).",
+    "5-Year Break-Even: Replacing a $60/visit biweekly US lawn crew ($1,560/year) breaks even in 11 months on the i110N ($1,454 5-year TCO) vs. 13–14 months on the WR208 ($1,666)."
+  ],
+  "comparisonTable": {
+    "caption": "2026 Head-to-Head Hardware & US TCO Spec Comparison",
+    "headers": [
+      "Model",
+      "Capacity / Yard Fit",
+      "Navigation Tech",
+      "Max Slope & Cut Height",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i110N",
+        "Up to 0.25 acres (10,890 sq ft)",
+        "RTK Satellite + AI Vision (EFLS 2.0)",
+        "30% (17°) slope; 2.0\"–3.6\" height",
+        "$999–$1,099"
+      ],
+      [
+        "Worx Landroid Vision WR208",
+        "Up to 0.20 acres (8,712 sq ft)",
+        "Vision-only 140° HDR camera + AI",
+        "30% (17°) slope; 1.5\"–3.5\" height",
+        "$1,350–$1,499"
+      ],
+      [
+        "Worx Landroid Vision WR206",
+        "Up to 0.15 acres (6,534 sq ft)",
+        "Vision-only 140° HDR camera + AI",
+        "30% (17°) slope; 1.5\"–3.5\" height",
+        "$1,199–$1,299"
+      ],
+      [
+        "MOVA 1000 LiDAR",
+        "Up to 0.25 acres (10,890 sq ft)",
+        "360° 3D LiDAR + AI Vision (RTK-free)",
+        "45% (24°) slope; 1.2\"–3.9\" height",
+        "$999–$1,299"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Mount the Navimow i110N RTK reference station with at least 110 degrees of unobstructed sky; if your yard sits inside a tight wooded ravine, skip RTK entirely for LiDAR or Vision-only.",
+        "title": "Installation Reality Check"
+      },
+      "heading": "RTK + Vision vs. Camera-Only vs. 3D LiDAR Under US Tree Canopies",
+      "id": "rtk-vision-vs-camera-only-canopy-math",
+      "paragraphs": [
+        "The central engineering split between the Segway Navimow i110N and Worx Landroid Vision WR208 comes down to how they stay inside your property line. Segway’s EFLS 2.0 relies on centimeter-grade RTK satellite corrections assisted by its front AI camera; it handles brief shadow tunnels beside brick homes or narrow side gates cleanly, yet continuous dense oak canopy degrades satellite lock and stalls systematic mowing until signal returns.",
+        "The Worx WR208 and WR206 bypass satellite geometry altogether by using a 140-degree HDR camera to separate green turf from mulch, stone, or concrete. That makes setup effortless in walled or tree-lined backyards, though it introduces two real headaches: dusk mowing triggers Worx’s low-light curfew, and seamless grass-to-grass boundaries along a neighbor’s yard require staking magnetic boundary strips. Meanwhile, the MOVA 1000 LiDAR scans physical 3D yard landmarks via laser, keeping systematic rows intact under full canopy without RTK poles or magnetic strips."
+      ]
+    },
+    {
+      "bullets": [
+        "Segway Navimow i110N: $1,099 hardware + $160 blades + $35 power + $160 Year-4 battery = $1,454 5-year TCO",
+        "Worx Landroid Vision WR208: $1,399 hardware + $150 blades + $42 power + $75 battery = $1,666 5-year TCO",
+        "MOVA 1000 LiDAR: $1,299 MSRP + $165 blades + $37 power + $180 battery = $1,684 5-year TCO ($1,384 on $999 promo)"
+      ],
+      "heading": "5-Year US Ownership Cost: Blades, Batteries, and kWh Electricity",
+      "id": "five-year-us-tco-and-power-draw",
+      "paragraphs": [
+        "Electric utility impact on residential bills is negligible across all four robots, even in high-rate states ($0.34/kWh in California or New England vs. the $0.16/kWh US average). Because systematic U-pattern navigation avoids re-cutting the same patch twice, the Navimow i110N (~44 kWh/year, $7.04) and MOVA 1000 (~46 kWh/year, $7.36) run fewer weekly motor hours than the random-bounce Worx WR208 (~52 kWh/year, $8.32).",
+        "The bigger ledger gap comes from upfront street price and Year-4 consumables against a $60/visit biweekly US lawn crew ($1,560/year, or $7,800 over five years). Each unit consumes roughly $30 to $33 annually in 0.75mm razor blades. While Worx softens Year-4 upkeep with $75 open-platform 20V PowerShare battery swaps versus $160–$180 proprietary packs on Segway and MOVA, the i110N’s lower $1,099 entry price preserves a $212 five-year cost lead and hits break-even in 11 months."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, briefly. Segway’s EFLS 2.0 pairs RTK satellite lock with its front VisionFence camera for visual odometry, letting the i110N bridge narrow side yards and moderate tree overhangs. However, if dense oaks block more than 40% of your sky, the RTK-free MOVA 1000 LiDAR or Worx WR208 will navigate more reliably.",
+      "question": "Does the Segway Navimow i110N work under heavy tree cover?"
+    },
+    {
+      "answer": "It can if there is no hard border. Because the WR208 relies on visual contrast between grass and curbing, mulch, or fencing, two seamless lawns look like one continuous zone. Worx includes magnetic boundary strips you must stake across open property lines to enforce a hard virtual wall.",
+      "question": "Will the Worx Landroid Vision WR208 cross into my neighbor’s unfenced lawn?"
+    },
+    {
+      "answer": "Very little. Across a 32-week US mowing season, systematic models like the Navimow i110N and MOVA 1000 draw 44 to 46 kWh/year—just $7.04 to $7.36 at the $0.16/kWh national average. Random-path models like the WR208 run longer weekly hours, using roughly 52 kWh/year ($8.32).",
+      "question": "How much electricity do these robotic mowers use annually in the US?"
+    },
+    {
+      "answer": "Choose the MOVA 1000 LiDAR over the i110N when your yard has grades steeper than 30% (MOVA climbs 45%), dense tree canopies that degrade RTK satellite lock, or warm-season Bermuda turf needing a crisp 1.2\" to 1.5\" cut height below Segway’s 2.0\" deck floor.",
+      "question": "When is the MOVA 1000 LiDAR worth choosing over the Segway Navimow i110N?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mammotion-luba-2-awd-vs-mammotion-yuka",
+    "mammotion-luba-2-standard-vs-luba-2-h-series",
+    "sub-1000-wire-free-vs-sub-1000-wired-mower-5-year-verdict",
+    "best-rtk-antenna-roof-wall-pole-mounts"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i110N",
+    "Worx Landroid Vision WR208",
+    "Worx Landroid Vision WR206",
+    "MOVA 1000 LiDAR"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall TCO",
+      "bestFor": "Quarter-acre US suburban yards with open sky and cool-season turf",
+      "brand": "Segway",
+      "cons": [
+        "Requires mounting an external RTK pole/antenna with clear sky access",
+        "2.0\" minimum cut height sits too high for manicured hybrid Bermuda lawns"
+      ],
+      "cuttingHeight": "2.0\"–3.6\" (manual 10-step dial)",
+      "maxSlope": "30% (17°)",
+      "name": "Segway Navimow i110N",
+      "navigationTech": "EFLS 2.0 (RTK Satellite + AI VisionFence Camera)",
+      "priceTier": "$999–$1,099",
+      "pros": [
+        "True parallel striping cuts weekly runtime and electricity draw to ~44 kWh/year",
+        "Lowest 5-year US TCO (~$1,454) among quarter-acre systematic mowers",
+        "IP66 hose-washable chassis with smart object avoidance for toys and pets"
+      ],
+      "queryES": "Segway Navimow i110N robot cortacesped sin cable",
+      "queryUS": "Segway Navimow i110N robot lawn mower wire free",
+      "rivalComparison": "Compared to the Worx Landroid Vision WR208, the Navimow i110N covers 25% more turf (0.25 vs. 0.20 acres), mows in parallel rows instead of random paths, and costs roughly $300 less up front—saving over $210 in 5-year ownership costs.",
+      "summary": "Built for quarter-acre US suburban lots, the Segway Navimow i110N combines an external RTK antenna with an onboard AI VisionFence camera (EFLS 2.0) to mow in crisp, systematic parallel strips. Its 7.1-inch deck spins three 0.75mm pivoting razor blades adjustable from 2.0\" to 3.6\", matching cool-season Tall Fescue and Kentucky Bluegrass recommendations without scalping crowns. Powered by a 5.1Ah (110Wh) lithium pack delivering 120-minute runs, it draws roughly 44 kWh annually ($7.04 at $0.16/kWh). Factoring $32/year in blades and one $160 battery swap at Year 4, 5-year TCO lands at $1,454.",
+      "yardCapacity": "Up to 0.25 acres (10,890 sq ft)"
+    },
+    {
+      "badge": "Best Antenna-Free Setup",
+      "bestFor": "Fenced 0.15–0.20 acre yards with heavy tree cover and hardscape borders",
+      "brand": "Worx",
+      "cons": [
+        "Random-path navigation takes longer weekly hours and leaves unstriped turf",
+        "Open lawn borders shared with neighbors require staking magnetic strips"
+      ],
+      "cuttingHeight": "1.5\"–3.5\" (self-leveling deck)",
+      "maxSlope": "30% (17°)",
+      "name": "Worx Landroid Vision WR208",
+      "navigationTech": "Vision-Only 140° HDR Camera + Neural AI",
+      "priceTier": "$1,350–$1,499",
+      "pros": [
+        "Zero buried perimeter wires and zero RTK reference antennas to mount",
+        "Uses affordable $75 Worx 20V 4.0Ah PowerShare batteries shared across garden tools",
+        "Offset Cut-to-Edge blade disc reduces manual string trimming along pavers"
+      ],
+      "queryES": "Worx Landroid Vision WR208 robot cortacesped camara AI",
+      "queryUS": "Worx Landroid Vision WR208 AI robot lawn mower",
+      "rivalComparison": "Against the Segway Navimow i110N, the WR208 skips external RTK antenna mounting and offers cheaper $75 PowerShare battery replacements, yet its random mowing pattern leaves unstriped tracks and struggles if open lawn borders lack hardscaping or magnetic strips.",
+      "summary": "The Worx Landroid Vision WR208 eliminates both buried perimeter wires and yard-mounted RTK base stations by relying solely on a 140-degree HDR camera and onboard neural network. Rated for 0.20-acre (8,712 sq ft) lots with 30% (17°) slopes, its offset Cut-to-Edge deck trims closer to brick pavers and adjusts between 1.5\" and 3.5\". It runs on Worx’s modular 20V 4.0Ah PowerShare pack (~80Wh), meaning Year-4 battery swaps cost just $75. Because random-path coverage requires longer weekly duty cycles (~52 kWh/year), 5-year TCO reaches roughly $1,666 including blades and magnetic strip kits.",
+      "yardCapacity": "Up to 0.20 acres (8,712 sq ft)"
+    },
+    {
+      "badge": "Compact Courtyard Pick",
+      "bestFor": "Small 0.10–0.15 acre townhome or fenced patio lawns",
+      "brand": "Worx",
+      "cons": [
+        "0.15-acre ceiling leaves zero buffer for standard suburban US quarter-acre lots",
+        "High price-per-acre compared to systematic 0.25-acre competitors"
+      ],
+      "cuttingHeight": "1.5\"–3.5\" (self-leveling deck)",
+      "maxSlope": "30% (17°)",
+      "name": "Worx Landroid Vision WR206",
+      "navigationTech": "Vision-Only 140° HDR Camera + Neural AI",
+      "priceTier": "$1,199–$1,299",
+      "pros": [
+        "Drop-and-mow camera setup works immediately in shaded courtyards",
+        "Inexpensive $75 PowerShare battery swaps and 59 dB quiet operation",
+        "0.05-second AI reaction dodges hoses, patio toys, and pets reliably"
+      ],
+      "queryES": "Worx Landroid Vision WR206 robot cortacesped sin cable",
+      "queryUS": "Worx Landroid Vision WR206 robot lawn mower",
+      "rivalComparison": "Compared with its bigger sibling, the Worx Landroid Vision WR208, the WR206 shaves roughly $150 off street pricing by sizing down to 0.15 acres. However, the Segway Navimow i110N offers 67% more capacity and systematic striping for less money.",
+      "summary": "Targeted at compact 0.15-acre (6,534 sq ft) townhome and patio yards, the Worx Landroid Vision WR206 packages the same 140-degree HDR camera and 0.05-second obstacle avoidance as the WR208 in a lower-capacity tier. Its 7.0-inch self-leveling blade disc adjusts from 1.5\" to 3.5\" and climbs 30% grades on Worx’s 20V PowerShare battery architecture. Drawing roughly 38 kWh per season ($6.08/year) and needing about $130 in 0.7mm blades over five seasons plus a $75 battery refresh, its 5-year TCO sits near $1,490—though larger lots quickly outgrow its runtime.",
+      "yardCapacity": "Up to 0.15 acres (6,534 sq ft)"
+    },
+    {
+      "badge": "Best for Steep & Shaded Lots",
+      "bestFor": "Sloped 0.25-acre yards with dense oak canopies or low-cut Bermuda turf",
+      "brand": "MOVA",
+      "cons": [
+        "$1,299 regular MSRP pushes 5-year TCO higher unless bought on promo",
+        "Proprietary battery pack replacement runs roughly $180 at Year 4"
+      ],
+      "cuttingHeight": "1.2\"–3.9\" (app-controlled)",
+      "maxSlope": "45% (24°)",
+      "name": "MOVA 1000 LiDAR",
+      "navigationTech": "UltraView 360° 3D LiDAR + AI Vision",
+      "priceTier": "$999–$1,299",
+      "pros": [
+        "45% (24°) rear-wheel-drive climbing outmuscles both Segway and Worx on banks",
+        "App-adjusted 1.2\"–3.9\" range fits both Southern Bermuda and Northern Fescue",
+        "RTK-free 3D LiDAR maps systematically even under complete tree canopy cover"
+      ],
+      "queryES": "MOVA 1000 LiDAR robot cortacesped sin antena RTK",
+      "queryUS": "MOVA 1000 LiDAR robot lawn mower",
+      "rivalComparison": "Versus the Segway Navimow i110N, the MOVA 1000 LiDAR eliminates pole-mounted RTK hardware under heavy oak canopies and climbs 45% slopes instead of 30%. Against the Worx WR208, MOVA delivers true parallel striping and app-adjusted height at a lower street price.",
+      "summary": "The MOVA 1000 LiDAR (sold in the US as the LiDAX Ultra 1000) ditches satellite RTK antennas without sacrificing systematic U-shaped mapping by pairing 360-degree 3D LiDAR with AI vision. Rated for 0.25 acres, it stands out for two US turf specs: a 45% (24°) rear-wheel-drive slope rating and an app-controlled 1.2\"–3.9\" cutting height that satisfies both low-cut Bermuda and tall Northern Fescue. Fast 45-minute charging keeps daily cycles tight (~46 kWh/year, or $7.36). Including $165 in blades and a $180 battery replacement, 5-year TCO averages $1,684 at full $1,299 MSRP.",
+      "yardCapacity": "Up to 0.25 acres (10,890 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "US Buyer's Guide: Matching Navigation Tech and Turf Specs to Your Lot",
+    "paragraphs": [
+      "Start by sizing your mower with a 15% to 20% capacity buffer rather than buying at the ceiling of your lot square footage. Heavy June flush growth and narrow side-yard gates cut effective hourly coverage. A 0.19-acre yard forces the 0.20-acre Worx Landroid Vision WR208 into near-continuous shifts and overwhelms the 0.15-acre WR206, whereas the 0.25-acre Segway Navimow i110N and MOVA 1000 finish comfortably within scheduled daytime windows.",
+      "Match cutting height and sky exposure to your US turf zone before checking out. Southern Bermuda and Zoysia perform best at 1.25\" to 2.25\", where the MOVA 1000’s 1.2\" minimum excels. Transition-Zone Tall Fescue and Northern Kentucky Bluegrass require 3.0\" to 3.5\" to shade crabgrass—targets hit easily by the Navimow i110N (2.0\"–3.6\") and MOVA 1000 (1.2\"–3.9\"), while the WR208/WR206 top out right at 3.5\".",
+      "Finally, verify dock power access and 5-year consumables math. Place your charging base within 30 feet of an exterior 110V GFCI outlet, and budget $30 to $35 per season for 0.75mm replacement razor blades—swapping dull edges monthly prevents frayed leaf tips that trigger brown patch fungus. Reserve $75 to $180 for a Year-4 battery replacement, and choose LiDAR or Vision-only if mature tree cover blocks over 40% of your open sky."
+    ]
+  },
+  "wordCount": 1898,
+  "readTimeMinutes": 9
+}

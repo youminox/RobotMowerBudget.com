@@ -1,0 +1,235 @@
+{
+  "id": 16,
+  "type": "transactional",
+  "cluster": "head-to-head-comparisons",
+  "slug": "husqvarna-automower-115h-vs-worx-landroid-wr147",
+  "primaryKeyword": "husqvarna automower 115h vs worx landroid wr147",
+  "secondaryKeywords": [
+    "husqvarna automower 115h vs worx landroid wr147 amazon",
+    "husqvarna automower 115h (4g)",
+    "worx landroid m wr147",
+    "sub-$900 wire duel comparison"
+  ],
+  "title": "Husqvarna Automower 115H vs. Worx Landroid WR147 Under $900",
+  "metaDescription": "Best entry-level boundary-wire mower compared: Husqvarna's 3.6-inch high-cut durability vs Worx's Cut-to-Edge blade and removable 20V PowerShare battery.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": true,
+  "imagePath": "/images/articles/husqvarna-automower-115h-vs-worx-landroid-wr147.webp",
+  "imageAlt": "Two compact robotic lawn mowers positioned side by side on freshly cut suburban turf near a concrete patio and perimeter lawn edging",
+  "specHighlight": "Sub-$900 Wire Duel",
+  "directAnswer": "The Husqvarna Automower 115H (4G) wins the sub-$900 wire duel on five-year US ownership cost, delivering 0.4-acre capacity, cellular tracking, and a dedicated guide wire for roughly $549–$699 on Amazon. Over five years, total ownership runs near $1,120 with blades, electricity, and one battery swap—saving over $7,200 versus a $60-per-visit lawn crew and undercutting the Worx WR147.",
+  "keyTakeaways": [
+    "Turf Height Range: Husqvarna 115H and Segway i105N cut 2.0\"–3.6\" (Tall Fescue friendly); Worx WR147/WR155 drop to 1.5\"–3.5\" for Bermuda.",
+    "Slope Ceiling: Worx WR147 and WR155 climb 35% (20°) grades, topping the 30% (16.5°–17°) limit on Husqvarna 115H and Navimow i105N.",
+    "Annual Power Draw: Expect 55–88 kWh/yr across all four models ($9–$14/yr at the $0.16/kWh US average; $19–$30/yr at $0.34/kWh).",
+    "Break-Even Timeline: Replacing a $60/visit US lawn crew pays back the Husqvarna 115H in 5–6 months and the Worx WR147 in 6–7 months."
+  ],
+  "comparisonTable": {
+    "caption": "Sub-$900 Robotic Mower Spec and Street-Price Comparison (US Models)",
+    "headers": [
+      "Model",
+      "Capacity/Fit",
+      "Nav Tech or Build",
+      "Max Slope or Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Husqvarna Automower 115H (4G)",
+        "0.4 acres (17,424 sq ft)",
+        "Boundary + 1 guide wire, 4G",
+        "30% (16.5°), 2.0\"–3.6\" cut",
+        "$549–$699"
+      ],
+      [
+        "Worx Landroid M WR147",
+        "0.25 acres (10,890 sq ft)",
+        "Boundary wire + AIA, Wi-Fi",
+        "35% (20°), 1.5\"–3.5\" cut",
+        "$699–$849"
+      ],
+      [
+        "Worx Landroid L WR155",
+        "0.5 acres (21,780 sq ft)",
+        "Boundary wire + AIA, 20V 5Ah",
+        "35% (20°), 1.5\"–3.5\" cut",
+        "$899–$1,099"
+      ],
+      [
+        "Segway Navimow i105N",
+        "0.125 acres (5,445 sq ft)",
+        "Wire-free RTK GPS + VisionFence",
+        "30% (17°), 2.0\"–3.6\" cut",
+        "$799–$949"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Trenching 16-gauge copper wire 1.5 inches underground prevents core aerator tines from slicing your loop—saving a $45 splice kit and two hours of continuity testing.",
+        "title": "Engineering Tip: Burying Boundary Wire vs. Surface Pegs"
+      },
+      "heading": "Guide Wire Docking vs. AIA Perimeter Routing on Complex Lots",
+      "id": "guide-wire-docking-vs-aia-perimeter-routing",
+      "paragraphs": [
+        "Perimeter navigation defines how often a wired mower stalls before reaching its dock. The Husqvarna 115H (4G) adds a dedicated central guide wire alongside its outer boundary loop, letting the mower lock onto a direct centerline shortcut through 36-inch side gates and return home in minutes without carving ruts along your edge wire.",
+        "Worx's WR147 and WR155 rely solely on a single boundary loop paired with AIA (Artificial Intelligence Algorithm) cornering. While AIA rebounds smoothly through tight corridors during active mowing, a low battery forces both Landroid models to trace the entire outer perimeter counterclockwise back to base—wearing thin turf tracks near brick borders and occasionally snagging on exposed tree roots."
+      ]
+    },
+    {
+      "bullets": [
+        "5-Year US Lawn Crew ($60 × 28 cuts/yr): $8,400 total",
+        "Husqvarna 115H (4G) 5-Year TCO: ~$1,120 (saves $7,280)",
+        "Worx Landroid M WR147 5-Year TCO: ~$1,255 (saves $7,145)"
+      ],
+      "heading": "Five-Year US TCO: Electricity, Blades, and Battery Replacement Math",
+      "id": "five-year-us-tco-electricity-blades-and-battery-math",
+      "paragraphs": [
+        "Sticker price tells barely half the ownership story when comparing sub-$900 robots against US lawn crews charging $55–$75 per visit. Over 28 seasonal cuts per year, hiring a local crew costs $1,680 annually ($8,400 over five years). By contrast, running a 20W–30W robotic charger draws just 55 to 88 kWh per year—$9 to $14 annually at the $0.16/kWh US average, or $19 to $30 in $0.34/kWh markets.",
+        "Routine hardware upkeep stays equally predictable. Swapping 0.6mm–0.75mm razor blades every four to six weeks adds $20–$28/year ($100–$140 over five years), while one lithium pack swap in year four runs $75 for Worx PowerShare or $105 for Husqvarna. Combined five-year TCO lands between $1,120 and $1,390 across all four contenders."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Husqvarna aggressively discounted remaining perimeter-wire 115H inventory across Amazon and US dealers as flagship sales shifted toward wire-free EPOS units. At $549–$699, you get identical 4G cellular hardware, 0.4-acre capacity, and guide-wire docking for roughly half its launch MSRP, creating strong five-year TCO value.",
+      "question": "Why does the Husqvarna Automower 115H (4G) sell under $700 now?"
+    },
+    {
+      "answer": "Not completely, though it reduces trimming time by more than half. Its offset Cut-to-Edge disc reaches roughly two inches from flush stone pavers or driveway aprons. Against vertical wooden fences or raised timbers, you will still need a quick 10-minute string-trimmer pass every two weeks.",
+      "question": "Does the Worx Landroid WR147 eliminate manual string trimming?"
+    },
+    {
+      "answer": "Yes, both brands support burying 16-to-18-gauge copper wire up to 2 inches deep in soil or under hardwood mulch. Keep corners under 1.5 inches deep so loop signal strength remains clean, and leave small slack loops for future garden bed edits.",
+      "question": "Can I bury Husqvarna or Worx boundary wire under mulch or sod?"
+    },
+    {
+      "answer": "Both mowers use simple, user-serviceable wear parts. Budget $20–$28 annually for razor blades and $75–$105 for one battery swap around year four. Worx's 20V PowerShare pack costs about $30 less, while Husqvarna's guide wire reduces wheel-motor wear through shorter docking trips.",
+      "question": "How do 5-year repair costs compare between the 115H and WR147?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mammotion-luba-2-awd-vs-segway-navimow-i110n",
+    "dreame-a1-pro-vs-mammotion-luba-2-awd",
+    "segway-navimow-i105n-vs-navimow-i110n",
+    "best-underground-boundary-wire-break-locators"
+  ],
+  "amazonBrandsModels": [
+    "Husqvarna Automower 115H (4G)",
+    "Worx Landroid M WR147",
+    "Worx Landroid L WR155",
+    "Segway Navimow i105N"
+  ],
+  "products": [
+    {
+      "badge": "Best 5-Year TCO Value",
+      "bestFor": "Complex 0.2–0.4 acre US yards with narrow gates and Tall Fescue",
+      "brand": "Husqvarna",
+      "cons": [
+        "Leaves 5–6 inch uncut fence borders",
+        "Proprietary 18V battery costs ~$105 to replace"
+      ],
+      "cuttingHeight": "2.0\"–3.6\"",
+      "maxSlope": "30% (16.5°) inside / 15% edge",
+      "name": "Husqvarna Automower 115H (4G)",
+      "navigationTech": "Boundary wire + 1 guide wire + 4G cellular",
+      "priceTier": "$549–$699",
+      "pros": [
+        "0.4-acre capacity under $700 street price",
+        "Included 4G cellular tracking and guide wire",
+        "Quiet 58 dB(A) operation for dawn runs"
+      ],
+      "queryES": "Husqvarna Automower 115H 4G robot cortacesped",
+      "queryUS": "Husqvarna Automower 115H 4G robotic lawn mower",
+      "rivalComparison": "Compared directly with the Worx Landroid M WR147, the Husqvarna 115H (4G) covers 60% more acreage (0.4 vs. 0.25 acres), includes built-in 4G theft tracking, and uses a guide wire for faster docking—though it leaves wider untrimmed borders.",
+      "summary": "Built for thicker North American turf, the Husqvarna Automower 115H (4G) pairs a 2.0\" to 3.6\" cutting deck with an 8.7\" three-blade disc running at a whisper-quiet 58 dB(A). Its single guide wire routes the 21-pound chassis straight back to the dock through narrow 36-inch side gates instead of wandering along the outer loop. Powered by an 18V 2.0Ah (36Wh) pack, it draws roughly 75 kWh per season—about $12 annually at $0.16/kWh. Factoring $599 street pricing, $22/year in 0.6mm razor blades, and one $105 year-four battery swap, five-year US ownership totals near $1,120.",
+      "yardCapacity": "Up to 0.4 acres (17,424 sq ft)"
+    },
+    {
+      "badge": "Best Edge & Warm-Season Fit",
+      "bestFor": "Quarter-acre Bermuda/Zoysia lawns and Worx 20V tool owners",
+      "brand": "Worx",
+      "cons": [
+        "No guide wire slows return-to-dock trips",
+        "Stock wheels can spin on damp clay slopes"
+      ],
+      "cuttingHeight": "1.5\"–3.5\"",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid M WR147",
+      "navigationTech": "Boundary wire + AIA + Wi-Fi/Bluetooth",
+      "priceTier": "$699–$849",
+      "pros": [
+        "Offset Cut-to-Edge disc minimizes manual trimming",
+        "Swappable 20V 4.0Ah PowerShare battery ecosystem",
+        "Handles 35% slopes and 1.5-inch warm-season turf"
+      ],
+      "queryES": "Worx Landroid WR147 robot cortacesped 20V",
+      "queryUS": "Worx Landroid M WR147 20V robotic lawn mower",
+      "rivalComparison": "Unlike the Husqvarna Automower 115H (4G), the Worx Landroid M WR147 drops its cutting floor to 1.5 inches for tight Bermuda grass, climbs steeper 35% slopes, and trims closer to walls, yet lacks native 4G cellular or a guide wire.",
+      "summary": "The Worx Landroid M WR147 targets quarter-acre US suburban lots (10,890 sq ft) with an offset Cut-to-Edge blade disc that trims within two inches of brick edging and cedar fences. Its 20V 4.0Ah (80Wh) PowerShare battery swaps directly with Worx string trimmers and blowers, lowering replacement battery costs to roughly $75. Using AIA navigation without a guide wire, it clears 35% (20°) grades at 63 dB(A) and adjusts between 1.5\" and 3.5\". Over five years at $799 upfront, ~$25/year in blades, and $11/year in electricity, total ownership runs roughly $1,255.",
+      "yardCapacity": "Up to 0.25 acres (10,890 sq ft)"
+    },
+    {
+      "badge": "Best Half-Acre Capacity Step-Up",
+      "bestFor": "12,000–18,000 sq ft lots needing wider deck runtime buffer",
+      "brand": "Worx",
+      "cons": [
+        "Often exceeds $900 outside seasonal Amazon sales",
+        "Lacks built-in 4G unless adding paid module"
+      ],
+      "cuttingHeight": "1.5\"–3.5\"",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid L WR155",
+      "navigationTech": "Boundary wire + AIA + Wi-Fi (modular ACS)",
+      "priceTier": "$899–$1,099",
+      "pros": [
+        "True 0.5-acre rating with 5.0Ah–6.0Ah battery",
+        "Wider cutting deck finishes big lots faster",
+        "Accepts plug-in ultrasonic obstacle avoidance module"
+      ],
+      "queryES": "Worx Landroid L WR155 robot cortacesped",
+      "queryUS": "Worx Landroid L WR155 robotic lawn mower",
+      "rivalComparison": "Against the Husqvarna Automower 115H (4G), the Worx Landroid L WR155 handles 25% more turf (0.5 vs. 0.4 acres) and hugs edges tighter, though you typically pay $250 more upfront and lose native 4G tracking without add-on modules.",
+      "summary": "Stepping up to half-acre capability (21,780 sq ft), the Worx Landroid L WR155 solves the WR147's runtime bottleneck on 12,000- to 18,000-square-foot yards. It pairs a wider Cut-to-Edge deck with a 20V 5.0Ah or 6.0Ah (100–120Wh) PowerShare battery, shaving hours off daily runtimes while holding the same 1.5\" to 3.5\" height range and 35% slope rating. Expect annual electricity around 88 kWh ($14/yr at $0.16/kWh). While MSRP sits higher, Amazon seasonal drops near $899 push five-year TCO to roughly $1,390—worthwhile when a quarter-acre unit would otherwise run nonstop.",
+      "yardCapacity": "Up to 0.5 acres (21,780 sq ft)"
+    },
+    {
+      "badge": "Best Wire-Free Small-Lot Option",
+      "bestFor": "Open-sky townhome or city lawns under 5,445 sq ft",
+      "brand": "Segway Navimow",
+      "cons": [
+        "Capped strictly at 1/8 acre (5,445 sq ft)",
+        "Dense tree canopy weakens RTK satellite locks"
+      ],
+      "cuttingHeight": "2.0\"–3.6\"",
+      "maxSlope": "30% (17°)",
+      "name": "Segway Navimow i105N",
+      "navigationTech": "Wire-free EFLS 2.0 RTK GPS + VisionFence AI",
+      "priceTier": "$799–$949",
+      "pros": [
+        "Zero perimeter wire setup with RTK + Vision",
+        "Systematic parallel striping and AI obstacle avoidance",
+        "IP66 waterproof chassis handles garden-hose rinsing"
+      ],
+      "queryES": "Segway Navimow i105N robot cortacesped sin cable",
+      "queryUS": "Segway Navimow i105N wire free robot mower",
+      "rivalComparison": "Versus the Worx Landroid M WR147, the Segway Navimow i105N eliminates boundary-wire breaks and cuts parallel lines with AI obstacle dodging, but covers half the acreage (0.125 vs. 0.25 acres) and stops at a 2.0-inch floor.",
+      "summary": "If burying perimeter wire across patio pavers sounds unappealing, the Segway Navimow i105N brings wire-free RTK GPS and 140° VisionFence AI mapping down to $799–$949. Built for compact 1/8-acre (5,445 sq ft) townhome and city lots, it mows crisp parallel stripes at 58 dB(A) across a 2.0\" to 3.6\" height span and carries an IP66 hose-washable shell. Its 2.55Ah pack consumes only ~55 kWh/year ($9/yr at $0.16/kWh). Five-year ownership runs roughly $1,220—delivering tidy stripes as long as tall trees do not block sky views.",
+      "yardCapacity": "Up to 0.125 acres (5,445 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Match Your Yard, Grass Species, and Canopy Before Buying",
+    "paragraphs": [
+      "Start by measuring actual mowable turf—subtracting your house footprint, driveway, and mulch beds—then buy 25% extra capacity. A 9,000-square-foot lawn pushes the 0.25-acre Worx WR147 near 10 hours of daily runtime in June, leaving zero recovery buffer after thunderstorms. For 10,000 to 16,000 square feet, either the 0.4-acre Husqvarna 115H (4G) or 0.5-acre Worx WR155 keeps daily mowing under six hours and extends battery cycle life.",
+      "Next, match your grass cultivar to the deck floor. Cool-season Tall Fescue and Kentucky Bluegrass thrive at 3.0\" to 3.5\" to shade out crabgrass, fitting the 2.0\"–3.6\" range of the Husqvarna 115H and Segway i105N. Warm-season Bermuda and Zoysia prefer tight 1.5\"–2.0\" cuts that only the Worx WR147 and WR155 reach without scalping uneven soil bumps.",
+      "Finally, audit overhead tree cover and perimeter trim tolerance. Heavy oak or pine shade disrupts GPS signals on the Segway i105N, making buried copper wire on the Husqvarna or Worx models vastly more reliable. Budget $25/year for replacement 0.6mm–0.75mm blades, swap one lithium pack in year four ($75–$105), and plan a 15-minute string-trimming pass if you choose Husqvarna's center-mounted deck over Worx's offset blade."
+    ]
+  },
+  "wordCount": 1647,
+  "readTimeMinutes": 8
+}

@@ -1,0 +1,168 @@
+{
+  "id": 60,
+  "type": "informational",
+  "cluster": "head-to-head-comparisons",
+  "slug": "european-vs-us-model-numbers-robot-mowers-differences",
+  "primaryKeyword": "segway navimow i105n vs i105e us vs eu robot mower differences",
+  "secondaryKeywords": [
+    "segway navimow i105n vs i105e us vs eu robot mower differences guide",
+    "us spec guide robot mower",
+    "us residential lawn automation",
+    "segway navimow i105n"
+  ],
+  "title": "US vs. EU Robot Mower Models (i105N vs. i105E, H-Series Cut)",
+  "metaDescription": "Why US models carry higher cutting decks, 120V power supplies, FCC radio bands, and regional Amazon warranty locks—avoid gray-market imports.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "US Spec Guide",
+  "directAnswer": "Evaluating the Segway Navimow i105N vs. i105E reveals four critical US vs. EU robot mower differences: cutting height, grid voltage, RF compliance, and firmware locks. The US i105N cuts 2.0\" to 3.6\" on 120V/60Hz power for American turf, whereas the EU i105E caps at 0.8\" to 2.4\", requires 230V/50Hz input, and enforces EU-geolocked RTK radio firmware.",
+  "keyTakeaways": [
+    "Turf Canopy Limits: The Segway Navimow i105N cuts 2.0\"–3.6\" and the Mammotion LUBA 2 AWD 5000H reaches 2.2\"–4.0\", whereas EU i105E decks cap at 2.4\" and scalp tall fescue.",
+    "Grid & kWh Efficiency: US models use UL-listed 100–120V/60Hz bricks; an i105N (55 Wh) draws ~28 kWh/year ($4.48 at $0.16/kWh), avoiding 15–20% transformer standby losses.",
+    "FCC Spectrum Locks: Imported i105E units use EU 868 MHz RTK and European cellular bands, triggering server geofence locks and zero US warranty support.",
+    "5-Year TCO Savings: A domestic i105N ($799) costs ~$995 over five years including 0.9 mm SK5 blades and power, saving $8,105 against $65/visit US lawn crews."
+  ],
+  "comparisonTable": {
+    "caption": "US vs. EU Robot Mower Spec & 5-Year Budget Comparison",
+    "headers": [
+      "Metric",
+      "Navimow i105N (US)",
+      "Navimow i105E (EU)",
+      "Navimow i110N (US)",
+      "LUBA 2 AWD 5000H (US)"
+    ],
+    "rows": [
+      [
+        "Cutting Height",
+        "2.0\"–3.6\" (51–92 mm)",
+        "0.8\"–2.4\" (20–60 mm)",
+        "2.0\"–3.6\" (51–92 mm)",
+        "2.2\"–4.0\" (55–100 mm)"
+      ],
+      [
+        "Max Area & Slope",
+        "0.125 ac / 30% (17°)",
+        "0.125 ac / 30% (17°)",
+        "0.25 ac / 30% (17°)",
+        "1.25 ac / 80% (38°) AWD"
+      ],
+      [
+        "Power & Battery",
+        "100–120V 60Hz / 55 Wh",
+        "220–240V 50Hz / 55 Wh",
+        "100–120V 60Hz / 112 Wh",
+        "100–120V 60Hz / 324 Wh"
+      ],
+      [
+        "Energy ($0.16/kWh)",
+        "~28 kWh ($4.48/yr)",
+        "Needs 240V step-up",
+        "~52 kWh ($8.32/yr)",
+        "~135 kWh ($21.60/yr)"
+      ],
+      [
+        "US Price & Compliance",
+        "$749–$799 (FCC)",
+        "Gray-market / Locked",
+        "$999–$1,099 (FCC)",
+        "$2,499–$2,799 (FCC)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Keep tall fescue and St. Augustine at 3.0\"–3.6\" during July heat. Dropping to a 2.4\" EU deck exposes soil to sun, spikes root temperatures, and invites crabgrass.",
+        "title": "US Turf Canopy Rule"
+      },
+      "heading": "Turf Agronomy: Why EU 2.4-Inch Decks Scalp American Lawns",
+      "id": "deck-height-agronomy-us-vs-eu",
+      "paragraphs": [
+        "European yards favor fine ryegrass and bentgrass clipped tightly between 1.2\" and 2.0\", explaining why the EU Segway Navimow i105E maxes out at 2.4\" (60 mm). By contrast, US residential lawn automation must support tall fescue, Kentucky bluegrass, and St. Augustine grasses that require 3.0\" to 4.0\" height to shade roots and suppress weeds. Consequently, North American Segway Navimow i105N and i110N decks adjust from 2.0\" to 3.6\".",
+        "Mammotion applies the same regional engineering split with its H-Series designation. While standard LUBA 2 decks top out at 2.7\" (70 mm), the US-focused Mammotion LUBA 2 AWD 5000H elevates dual cutting discs to 2.2\"–4.0\" (55–100 mm) and expands vertical obstacle clearance to 3.1\" (80 mm). That extra height prevents scalping over tree roots and keeps root-zone soil 5°F–8°F cooler during peak summer."
+      ]
+    },
+    {
+      "bullets": [
+        "Navimow i105N (1/8 acre, 55 Wh): ~28 kWh/year ($3.08 at $0.11/kWh; $9.52 at $0.34/kWh).",
+        "Navimow i110N (1/4 acre, 112 Wh): ~52 kWh/year ($8.32 at $0.16/kWh US average).",
+        "LUBA 2 AWD 5000H (1.25 acres, 324 Wh): ~135 kWh/year ($21.60 at $0.16/kWh)."
+      ],
+      "heading": "120V/60Hz vs. 230V/50Hz Power Bricks and US Electricity Math",
+      "id": "grid-voltage-and-kwh-economics",
+      "paragraphs": [
+        "Although the i105N and i105E share an internal 21.6V, 2.55 Ah (55 Wh) lithium-ion pack and 0.9 mm SK5 carbon-steel pivoting blades, their external charging supplies are grid-locked. The US i105N includes a UL-listed 100–120V/60Hz Type A/B adapter, whereas the EU i105E relies on a 220–240V/50Hz Type C/F brick incompatible with standard American outdoor GFCI outlets.",
+        "Operating a US-spec mower adds negligible utility load across $0.11/kWh (Pacific Northwest) to $0.34/kWh (California/Northeast) residential rates. Accounting for 85% charger efficiency and continuous RTK antenna draw across a 28-week season, a Segway Navimow i105N consumes roughly 28 kWh annually—about $4.48 at the $0.16/kWh US average, avoiding the 15–20% standby waste of an outdoor step-up transformer."
+      ]
+    },
+    {
+      "heading": "FCC Spectrum Rules, Cellular Bands, and RTK Firmware Locks",
+      "id": "fcc-rf-bands-and-rtk-geolocks",
+      "paragraphs": [
+        "Any practical US spec guide for robot mowers must flag radio-frequency compliance before price. Wire-free RTK machines pair GNSS satellite corrections with sub-GHz radio links and 4G LTE telemetry. European i105E units transmit on ETSI 868 MHz bands that violate FCC Part 15 allocations, whereas US i105N and i110N models run FCC-certified 915 MHz ISM radios and North American LTE modems.",
+        "Segway also enforces server-side geofencing tied to regional serial prefixes. Booting an i105E under US GPS coordinates triggers region-mismatch lockouts that disable boundary mapping, OTA firmware updates, and cellular anti-theft tracking. Domestic service centers reject CE-badged hardware as well, stranding gray-market buyers with $180+ international shipping bills whenever a sensor or wheel motor fails."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Saving $120 on a gray-market i105E vanishes immediately once you spend $150 on a weatherproof 240V step-up converter and forfeit factory warranty coverage.",
+        "title": "Avoid False Bargain Imports"
+      },
+      "heading": "5-Year TCO: Domestic Navimow Hardware vs. US Lawn Crews",
+      "id": "five-year-tco-us-lawn-service-math",
+      "paragraphs": [
+        "Hiring a US residential mow-and-blow crew costs $50 to $85 per visit on 1/8-acre to 1/4-acre suburban parcels, and $90 to $110 per visit on 1-acre lots. Across five 28-week mowing seasons (140 visits), a modest $65/visit contract totals $9,100 before spring cleanups or fuel surcharges.",
+        "Buying a US-spec Segway Navimow i105N ($799 MSRP, frequently $749 on Amazon) dramatically compresses five-year ownership costs. Adding five seasons of 0.9 mm SK5 blade kits ($18/year = $90), electricity (~$22.40 at $0.16/kWh), and one Year-4 55 Wh battery swap (~$110) yields a $971–$1,021 five-year TCO. Stepping up to the i110N ($999–$1,099) lands near $1,297–$1,397—still saving over $7,700 versus hired crews."
+      ]
+    },
+    {
+      "bullets": [
+        "Fenced lawns under 0.125 acres (2.0\"–3.6\" cut): Segway Navimow i105N ($749–$799).",
+        "Split-zone 0.25-acre yards needing longer cycles: Segway Navimow i110N ($999–$1,099).",
+        "Rough 1+ acre slopes (up to 80%) or 4.0\" fescue: Mammotion LUBA 2 AWD 5000H ($2,499–$2,799)."
+      ],
+      "heading": "Matching US Lot Size and Slope to Domestic Robot Chassis",
+      "id": "choosing-the-right-us-spec-chassis",
+      "paragraphs": [
+        "Selecting the right domestic hardware comes down to mowable square footage and grade rather than headline marketing. The Segway Navimow i105N fits flat or gently sloped 1/8-acre (5,445 sq. ft.) yards up to 30% (17°) incline. Moving up to 1/4-acre (10,890 sq. ft.) properties warrants the Segway Navimow i110N, whose 5.1 Ah (112 Wh) battery halves recharge interruptions.",
+        "Large or rugged US properties outgrow two-wheel-drive micro-mowers quickly. The Mammotion LUBA 2 AWD 5000H covers up to 1.25 acres using a 15.8\" dual-disc deck, 324 Wh pack, and all-wheel-drive motors rated for 80% (38°) drainage swales. Though priced at $2,499–$2,799, its 4.0\" high-cut range outperforms smaller decks on thick Southern Zoysia and uneven acreage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A 230V step-up transformer powers the European charger, but the mower still fails reliably in US yards. Segway enforces GPS geofencing, runs EU 868 MHz RTK links that conflict with FCC Part 15 rules, and blocks US warranty claims and OTA updates on gray-market units.",
+      "question": "Can I run a European Segway Navimow i105E in the US using a voltage converter?"
+    },
+    {
+      "answer": "Mammotion's H-Series elevates the dual-disc chassis to 2.2\"–4.0\" (55–100 mm) and raises obstacle clearance to 3.1\" (80 mm). Non-H models cap at 1.0\"–2.7\", which suits closely cropped European ryegrass or golf-style Bermuda but scalps tall fescue and bumpy US lawns.",
+      "question": "What separates Mammotion's H-Series deck from standard robot mowers?"
+    },
+    {
+      "answer": "At the $0.16/kWh US average, charging an i105N's 55 Wh battery and running its RTK base draws roughly 28 kWh per 28-week season, costing $4.48 annually. Even at $0.34/kWh in California or New England, seasonal electricity remains under $10.",
+      "question": "How much electricity does a Segway Navimow i105N use per US mowing season?"
+    },
+    {
+      "answer": "Measure mowable turf excluding beds and hardscape. Below 4,800 sq. ft., the i105N ($749–$799) handles daily trimming comfortably. Between 5,000 and 10,890 sq. ft., the i110N ($999–$1,099) doubles battery capacity to 112 Wh and avoids mid-yard recharge pauses.",
+      "question": "Is the Navimow i110N worth $200 to $300 more than the i105N?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "one-large-robot-mower-vs-two-budget-mowers-multi-zone",
+    "single-disc-vs-dual-disc-robot-mower-cutting-width",
+    "mammotion-luba-2-awd-vs-husqvarna-450x-nera",
+    "where-to-mount-rtk-reference-antenna-best-signal"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Segway Navimow i110N",
+    "Mammotion LUBA 2 AWD 5000H"
+  ],
+  "wordCount": 1240,
+  "readTimeMinutes": 6
+}

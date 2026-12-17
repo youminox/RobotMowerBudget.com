@@ -1,0 +1,162 @@
+{
+  "id": 31,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "where-to-mount-rtk-reference-antenna-best-signal",
+  "primaryKeyword": "where to mount robot mower rtk antenna roof vs yard",
+  "secondaryKeywords": [
+    "where to mount robot mower rtk antenna roof vs yard guide",
+    "rtk placement blueprint robot mower",
+    "us residential lawn automation",
+    "mammotion rtk l-bracket wall/roof mount"
+  ],
+  "title": "Where to Mount an RTK Antenna: Yard Pole vs. Eave vs. Roof Peak",
+  "metaDescription": "Achieve 120°+ unobstructed sky view without tripping over yard stakes—exact clearance rules from metal roofs, chimneys, and mature tree canopies.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "RTK Placement Blueprint",
+  "directAnswer": "Mount your robot mower RTK antenna on a fascia eave or gable wall with an L-bracket for 80% of US suburban yards, capturing a 125-degree-plus sky cone without roof-peak lightning exposure. Use a 6- to 8-foot yard pole only on open turf 25+ feet from two-story walls, saving roof peaks for wooded 0.75-acre-plus lots.",
+  "keyTakeaways": [
+    "Fascia L-bracket mounts cost $40–$95, hold 0.8-inch RTK fix rates above 97%, and avoid shingle penetrations.",
+    "Keep RTK domes 20+ inches clear of roof eaves and stucco walls to prevent L1/L2 multipath bounce.",
+    "Ground yard poles cost $35–$65 but often need buried conduit or a $170+ solar kit for power.",
+    "A 4W RTK station uses ~35 kWh yearly—just $4.20–$11.90 at $0.12–$0.34/kWh US utility rates."
+  ],
+  "comparisonTable": {
+    "caption": "US Residential RTK Antenna Mounting Options: Sky View, Cost, and Risk Comparison",
+    "headers": [
+      "Mount Location",
+      "Clear Sky Cone",
+      "Hardware & Install Cost",
+      "Signal & Surge Risk",
+      "Best US Yard Profile"
+    ],
+    "rows": [
+      [
+        "Yard Ground Pole (6–8 ft)",
+        "95°–135° (open lawn)",
+        "$35–$65 DIY; $170+ w/ solar",
+        "Low surge; high shade/trimmer risk",
+        "Flat 0.15–0.4 acre open turf far from walls"
+      ],
+      [
+        "Fascia Eave L-Bracket",
+        "125°–150° (above gutter)",
+        "$40–$95 DIY ($180 pro)",
+        "Low multipath at 20+ in overhang",
+        "Suburban 0.25–0.75 acre 1- or 2-story homes"
+      ],
+      [
+        "Gable Wall Peak Mount",
+        "140°–165° (high siding)",
+        "$50–$120 DIY + 10m cable",
+        "Minimal bounce; moderate wind load",
+        "Tight side yards, tall hedges, L-shaped lots"
+      ],
+      [
+        "Roof Ridge / Chimney Mast",
+        "165°–180° (unobstructed)",
+        "$140–$320 + grounding kit",
+        "High lightning/leak & ladder risk",
+        "Wooded 0.75–2.0 acre lots with 40+ ft trees"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Clamp your RTK dome onto a 10-foot painter's pole at each candidate spot for 24 hours before drilling. Confirm ≥98% RTK Fixed status and ≥18 shared L1/L2 satellites in the app before driving lag screws into fascia or brick.",
+        "title": "24-Hour Pole Test Before Drilling"
+      },
+      "heading": "How 120-Degree Sky Cones and Multipath Bounce Govern RTK Lock",
+      "id": "sky-cone-geometry-and-multipath-error",
+      "paragraphs": [
+        "Dual-band L1/L2 RTK systems require 15 to 20 shared satellites between the stationary reference dome and the mowing deck above a 15-degree horizon mask. Mounting an antenna inside a narrow 10-foot side yard beside vinyl, aluminum, or stucco siding creates multipath bounce—delayed radio reflections that degrade 0.8-inch accuracy into 6-inch drift and repeated positioning timeouts.",
+        "Apply the 2x setback rule when scouting yard vs. house positions: a 24-foot two-story wall shadows roughly 45 feet of turf to its north. Elevating the puck to the fascia line clears half of the blocked sky dome instantly, avoiding the fall risk and waterproofing headaches of climbing a 6:12 or 8:12 pitch asphalt roof."
+      ]
+    },
+    {
+      "bullets": [
+        "Footing depth: Sink poles 18–24 inches in 50 lb concrete below frost lines in northern US states.",
+        "Rigidity limit: Keep unbraced steel masts under 8 feet; 0.5-inch wind sway causes mower edge jitter.",
+        "Cable reach: A Segway Navimow 10m Antenna Extension Kit spans up to 32.8 feet from dock to pole.",
+        "Trim protection: Maintain a 12-inch mulch ring so string trimmers never nick low-voltage DC leads."
+      ],
+      "heading": "Yard Pole Setups: Zero-Ladder Access vs. Canopy Shadowing",
+      "id": "yard-pole-engineering-and-trench-costs",
+      "paragraphs": [
+        "Driving a 1-inch schedule 40 galvanized steel pole into a flower bed looks frugal at $35–$65 and makes connector checks effortless from the ground. In flat, treeless 0.15- to 0.40-acre subdivisions where turf sits 25+ feet clear of neighboring two-story roofs, a 7-foot yard pole routinely maintains 98% fixed positioning.",
+        "Hidden TCO appears once you route power away from the house. Unless an outdoor GFCI sits beside the pole, running low-voltage DC across lawn requires 6-inch PVC trenching—or adding the Mammotion Solar Panel Power Kit for RTK ($150–$200) to eliminate cords, though shaded poles under northern oaks starve solar panels during cloudy spring weeks."
+      ]
+    },
+    {
+      "heading": "Fascia Eave and Gable Wall Mounting: The Suburban Sweet Spot",
+      "id": "fascia-eave-and-gable-wall-mounting",
+      "paragraphs": [
+        "For roughly 80% of US single-family homes, bolting an extruded bracket to a south- or west-facing fascia board delivers the highest signal-per-dollar return. Purpose-built hardware like the Mammotion RTK L-Bracket Wall/Roof Mount ($40–$55 on Amazon) clears aluminum gutter aprons so stormwater sheets never pool around the antenna radome or wick into cable glands.",
+        "Extending the bracket 18 to 24 inches past roof overhangs unlocks a clean 135°–150° sky view while routing the DC lead discreetly behind downspout straps to a garage outlet. With a 12-foot stepladder and two 5/16-inch stainless lag screws into 2x6 sub-fascia, DIY installation takes 45 minutes versus $180–$275 for local pro mounting."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Standing-seam steel and copper roofs reflect GNSS carrier waves upward and detune internal patch antennas. Use a non-penetrating seam clamp paired with a minimum 24-inch vertical riser above the ridge line.",
+        "title": "Metal Roof Reflection Warning"
+      },
+      "heading": "Roof Peak Mounts: When 180-Degree Sky View Justifies Surge Risk",
+      "id": "roof-peak-mounts-wind-lightning-risk",
+      "paragraphs": [
+        "Roof ridge or chimney mounts are justified only on heavily wooded 0.75- to 2.0-acre lots where 45-foot oaks drop eave satellite counts below 14 shared locks. Raising the base station 3 feet above the highest ridge opens a near-180° sky hemisphere and improves LoRa radio penetration across wraparound yards separated by masonry chimneys or foil-faced sheathing.",
+        "However, roof-peak mounting carries steep five-year TCO risks. Penetrating architectural shingles risks $450–$900 moisture repairs if butyl flashing tape cracks, and peak masts attract lightning surges across the Midwest and Southeast. Adding a NEC-compliant #10 AWG copper ground wire, coaxial/DC surge arrestor, and extension cabling pushes installed hardware and labor to $260–$420."
+      ]
+    },
+    {
+      "bullets": [
+        "5-Year Grid Electricity: $21–$60 total over five seasons—less than a single $65 lawn-service visit.",
+        "Solar Payback Threshold: A $170+ solar RTK kit pays back only if trenching conduit exceeds $200.",
+        "Winterization: Bring indoor AC power bricks inside during freezing off-seasons while leaving sealed masts calibrated."
+      ],
+      "heading": "Power Cable Routing, Extension Kits, and 5-Year Electricity Math",
+      "id": "power-routing-kwh-budget-and-kits",
+      "paragraphs": [
+        "An RTK base station sips power, drawing 3.5W to 5W continuously over 24V DC. Operating 24/7 across an eight-month US mowing season burns roughly 23 kWh, or 35 kWh year-round. Even between low $0.12/kWh Midwest utility rates and steep $0.34/kWh California or Northeast tiers, annual electricity runs $4.20 to $11.90.",
+        "Unexpected installation expenses stem from cable reach rather than utility bills. Stock cords measure 16–33 feet, so bridging an attached garage GFCI to a rear gable frequently requires a Segway Navimow 10m Antenna Extension Kit ($60–$80) or brand-matched waterproof coupler. Form a 4-inch drip loop below every exterior junction and coat barrel threads with dielectric grease."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Because the RTK base station sets the fixed coordinate origin for your entire property map, shifting it even 12 inches invalidates saved boundaries and no-go zones. Finish your permanent pole, eave, or roof install before final mapping unless your app offers coordinate migration.",
+      "question": "Does moving an RTK antenna from a yard pole to the roof require remapping?"
+    },
+    {
+      "answer": "Avoid attic installs unless only thin asphalt shingles sit above an uninsulated space. Foil radiant barriers, HVAC ductwork, metal nail plates, and wet winter snow attenuate weak L1/L2 signals by 8–15 dB, turning 0.8-inch precision into 8-inch drift and frequent boundary halts.",
+      "question": "Can I hide an RTK antenna inside my attic to protect it from hail?"
+    },
+    {
+      "answer": "Mount the dome 18 to 24 inches above the top rail of a 6-foot privacy fence, placing total pole height at 7.5 to 8 feet. Sink the mast 18 inches in concrete so 35 mph gusts do not sway the receiver and jitter tracking.",
+      "question": "How tall should a yard RTK pole be to clear a 6-foot privacy fence?"
+    },
+    {
+      "answer": "Select newer systems let one elevated RTK station broadcast LoRa corrections to multiple compatible mowers within 300–500 feet, saving $150–$250 in duplicate mounts. Older single-pair kits require separate frequency channels or distinct RTK antennas spaced at least 3 feet apart outdoors.",
+      "question": "Can one roof-mounted RTK antenna run two robot mowers on a large property?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-build-flush-mowing-strip-eliminate-trimming",
+    "charging-station-placement-rules-shade-level-wifi",
+    "how-to-power-robot-mower-dock-outdoors-gfci-code",
+    "fall-winterization-and-battery-storage-checklist"
+  ],
+  "amazonBrandsModels": [
+    "Mammotion RTK L-Bracket Wall/Roof Mount",
+    "Segway Navimow 10m Antenna Extension Kit",
+    "Mammotion Solar Panel Power Kit for RTK"
+  ],
+  "wordCount": 1237,
+  "readTimeMinutes": 6
+}

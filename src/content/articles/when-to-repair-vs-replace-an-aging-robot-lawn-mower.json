@@ -1,0 +1,170 @@
+{
+  "id": 200,
+  "type": "informational",
+  "cluster": "maintenance-and-troubleshooting",
+  "slug": "when-to-repair-vs-replace-an-aging-robot-lawn-mower",
+  "primaryKeyword": "should i repair or replace my old robot lawn mower",
+  "secondaryKeywords": [
+    "should i repair or replace my old robot lawn mower guide",
+    "lifecycle decision math robot mower",
+    "us residential lawn automation",
+    "worx wa3578 20v 4.0ah powershare battery"
+  ],
+  "title": "Repair vs. Replace: The 50% Rule for 4-to-7-Year-Old Robot Mowers",
+  "metaDescription": "Compare the cost of a $120 battery or $180 wheel motor against upgrading to modern sub-$1,300 wire-free RTK/LiDAR models.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Lifecycle Decision Math",
+  "directAnswer": "Should you repair or replace an old robot lawn mower? Apply the 50% Rule: repair a 4-to-7-year-old unit only if parts plus labor stay below 50% of a comparable new model ($450–$550 on a $999 machine) and add two mowing seasons. Swapping a $60–$90 battery or $25 blades pays back; $350–$550 mainboard repairs rarely do.",
+  "keyTakeaways": [
+    "50% Threshold Rule: Cap single repairs at $450–$550 on aging units when 0.25-acre wire-free replacements sell near $999–$1,099.",
+    "Battery Payback: A $60–$90 Worx WA3578 20V 4.0Ah PowerShare Battery (80 Wh) adds 2.5–3.5 seasons under $36/year.",
+    "Terminal Faults: Water-damaged mainboards or paired wheel gearboxes ($320–$550 installed) breach lifecycle economics immediately.",
+    "Crew Comparison: Even a new $1,099 mower undercuts $65/visit US lawn crews ($1,820 across 28 weekly cuts)."
+  ],
+  "comparisonTable": {
+    "caption": "Repair vs. Replacement Lifecycle Economics for 4-to-7-Year-Old Robot Mowers (0.25-Acre Yard)",
+    "headers": [
+      "Failed Component",
+      "Typical US Cost",
+      "DIY Time",
+      "Added Lifespan",
+      "50% Rule Verdict (vs. $999 New)"
+    ],
+    "rows": [
+      [
+        "20V 4.0Ah Battery (80 Wh)",
+        "$60–$90 DIY / $145 Shop",
+        "10 mins",
+        "2.5–3.5 seasons",
+        "REPAIR (6%–14% of new)"
+      ],
+      [
+        "Blade Disc & 0.75mm Blades",
+        "$20–$65 DIY / $120 Shop",
+        "20 mins",
+        "1–2 seasons",
+        "REPAIR (2%–12% of new)"
+      ],
+      [
+        "Buried Wire / Loop Sensor",
+        "$25–$90 DIY / $225 Pro",
+        "60 mins",
+        "2+ seasons",
+        "REPAIR (DIY) / BORDERLINE (Pro)"
+      ],
+      [
+        "Single Wheel Drive Motor",
+        "$165–$240 DIY / $330 Shop",
+        "75 mins",
+        "1.5–3 seasons",
+        "BORDERLINE (Inspect pair)"
+      ],
+      [
+        "Main PCB / Base Power",
+        "$320–$480 Parts / $550+ Shop",
+        "90+ mins",
+        "Uncertain",
+        "REPLACE (45%–55%+ of new)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Measure battery resting voltage first; below 17.5V on a 20V pack confirms dead cells. Spin both drive wheels manually to feel gritty gear resistance before buying fresh cells.",
+        "title": "Bench Check Before Ordering Parts"
+      },
+      "heading": "The 4-to-7-Year Wear Curve: What Actually Fails First",
+      "id": "four-to-seven-year-wear-curve",
+      "paragraphs": [
+        "Most US residential lawn automation units hit an aging inflection point after year four. Lithium-ion packs lose 20% to 30% of usable capacity after 350 to 500 cycles, trimming 90-minute mowing windows down to 55 minutes. At the $0.16/kWh US electricity average ($0.11–$0.34/kWh regionally), annual power draw stays negligible at $8 to $15 for a 0.25-acre (10,890 sq ft) lawn.",
+        "Mechanical wear clusters around high-load parts: 0.6mm to 0.9mm blade-disc bearings packed with wet clippings, rear wheel planetary gears climbing 25% to 35% slopes, and UV-hardened EPDM chassis gaskets. By year six, buried 18-gauge perimeter wires also suffer frost heave and corroded splices that mimic fatal motherboard faults."
+      ]
+    },
+    {
+      "bullets": [
+        "Repair when total parts-plus-labor stays under $200 and adds two full mowing seasons.",
+        "Replace when any quote crosses 50% of a new unit ($450–$550 on $999).",
+        "Count chronic boundary-wire troubleshooting hours against an aging legacy unit's value.",
+        "Retire 6-to-7-year-old chassis showing green PCB pin corrosion or cracked seals."
+      ],
+      "heading": "Lifecycle Decision Math: Running the 50% Rule",
+      "id": "lifecycle-decision-math-fifty-percent-rule",
+      "paragraphs": [
+        "Answering 'Should I repair or replace my old robot lawn mower?' requires calculating cost per added mowing season rather than staring at one repair quote. A $999 to $1,099 replacement amortized over six seasons costs roughly $167 to $183 annually. If a 5-year-old chassis needs a $430 shop repair buying just 18 more months, cost jumps to $287 per year.",
+        "By contrast, a $75 DIY battery swap adding three seasons costs only $25 per year. Even buying a new $1,099 mower remains dramatically cheaper than US lawn care services charging $55 to $95 per visit ($1,540 to $2,660 across 28 weekly cuts), so never abandon automated mowing over one worn chassis."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Before approving a $220 motor repair on a 6-year-old unit, inspect the opposite wheel hub and height-adjuster gear. Two stacked mid-tier repairs quickly breach $450.",
+        "title": "Avoid Cascading Repair Traps"
+      },
+      "heading": "Batteries and Blades vs. Mainboards: Where Repairs Pay Back",
+      "id": "consumables-versus-core-electronics",
+      "paragraphs": [
+        "Wear items almost always justify fixing. Owners of older Worx Landroid mowers can install an OEM Worx WA3578 20V 4.0Ah PowerShare Battery (80 Wh max, 72 Wh nominal at 18V) for $60 to $90 on Amazon in ten minutes. Paired with $22 in 0.75mm titanium-coated blades and cleaned charging contacts, a sluggish mower often regains three dependable seasons.",
+        "Core electronics flip the math. Replacing a water-damaged main PCB, dead RTK module, or burned station power supply runs $320 to $550 after dealer bench labor and firmware pairing. Likewise, a $200 single wheel gearbox repair frequently precedes failure on the opposing motor carrying identical runtime hours."
+      ]
+    },
+    {
+      "heading": "When Wire-Free LiDAR or RTK Outperforms a Repair",
+      "id": "wire-free-lidar-rtk-upgrade-economics",
+      "paragraphs": [
+        "Deciding 'Should I repair or replace my old robot lawn mower?' gets simpler when an aging boundary-wire unit breaks alongside deteriorating perimeter cable. Re-trenching 500 feet of 18-gauge wire costs $250 to $450 in pro labor or a lost weekend. Stepping up to wire-free navigation eliminates loop-signal faults and post-aeration wire splices.",
+        "For open 0.25-acre US yards up to 30% (17°) slopes, the Segway Navimow i110N ($1,099 MSRP, often $788–$849 on Amazon) pairs RTK-plus-vision mapping with a 5.1Ah battery and 2.0-to-3.6-inch cutting height. Tree-shaded lots or steeper 45% (24°) grades favor the MOVA 1000 LiDAR ($999–$1,299), delivering 360° 3D LiDAR and 1.2-to-3.9-inch height adjustment without satellite poles."
+      ]
+    },
+    {
+      "bullets": [
+        "Verify charger brick output with a multimeter: expect steady 24V–28V DC under load.",
+        "Measure perimeter wire loop resistance; healthy 500-foot 18-gauge cable reads under 15 ohms.",
+        "Buff stainless charging paddles with 400-grit sandpaper to clear carbon arcing film.",
+        "Clear compacted mulch beneath the cutting disc so grass drag never mimics motor stalls."
+      ],
+      "heading": "15-Minute Triage Before Retiring an Aging Robot Mower",
+      "id": "fifteen-minute-pre-retirement-triage",
+      "paragraphs": [
+        "Never condemn a 4-to-7-year-old mower on a 'No Loop Signal' or 'Charger Error' alert without basic multimeter testing. A corroded $12 waterproof splice, oxidized dock paddles, or a dead $45 external power brick routinely masquerade as fatal motherboard failures. Five minutes with a $20 meter prevents premature $1,000 replacements.",
+        "If triage confirms a fried PCB or dual stripped gearboxes, salvage working hardware before recycling the chassis. Healthy 20V PowerShare packs like the Worx WA3578 power cordless trimmers and blowers, while spare 0.75mm blades, garages, and intact wire reels resell locally for $50 to $120."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, provided the drive gearboxes, blade motor, and mainboard pass inspection. Spending $60 to $90 on a Worx WA3578 20V 4.0Ah PowerShare Battery restores 2.5 to 3.5 seasons—just $25 to $36 per added year, staying far below the 50% replacement threshold and keeping your total hardware spend minimal.",
+      "question": "Is it worth replacing the battery in a 5-year-old robot mower?"
+    },
+    {
+      "answer": "If your mower cost $1,000—or a modern wire-free replacement like the Segway Navimow i110N retails between $788 and $1,099—any repair quote exceeding $450 to $550 triggers replacement. Once parts plus bench labor hit half the cost of a warrantied unit, upgrading makes stronger financial sense.",
+      "question": "What repair cost triggers the 50% rule on robot mowers?"
+    },
+    {
+      "answer": "Most US residential robot mowers last 5 to 8 years (1,500 to 2,500 mowing hours) with scheduled blade and battery swaps. Heavy clay turf, 30% slopes, and unshaded southern summers exceeding 95°F accelerate gearbox and gasket wear, pushing major failures closer to year four or five.",
+      "question": "How long do robot lawn mowers last in US yards?"
+    },
+    {
+      "answer": "Fix isolated wire breaks yourself using $15 waterproof connectors and an RF tracer if your mower is under five years old. When frost heave causes recurring loop faults alongside a $250+ mechanical repair, upgrading to a MOVA 1000 LiDAR or Navimow i110N eliminates wire maintenance.",
+      "question": "Should I repair broken boundary wire or buy a wire-free mower?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "pet-safety-dog-waste-avoidance-and-kids-yard-rules",
+    "hoa-rules-noise-ordinances-and-neighbor-etiquette",
+    "lithium-ion-winter-storage-voltage-rule-double-lifespan",
+    "rtk-gps-vs-3d-lidar-vs-ai-vision-robot-mowers"
+  ],
+  "amazonBrandsModels": [
+    "Worx WA3578 20V 4.0Ah PowerShare Battery",
+    "Segway Navimow i110N",
+    "MOVA 1000 LiDAR"
+  ],
+  "wordCount": 1183,
+  "readTimeMinutes": 6
+}

@@ -1,0 +1,164 @@
+{
+  "id": 162,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "setting-up-robot-mower-around-in-ground-swimming-pools",
+  "primaryKeyword": "robot lawn mower safety around inground swimming pool",
+  "secondaryKeywords": [
+    "robot lawn mower safety around inground swimming pool guide",
+    "pool perimeter safety robot mower",
+    "us residential lawn automation",
+    "segway navimow i110n"
+  ],
+  "title": "In-Ground Pool Safety: Preventing Robot Mowers From Taking a Swim",
+  "metaDescription": "Mandatory 24-to-36 inch dry setbacks, coping height thresholds, and physical border curbs so wet-grass skids never drop a $2,000 bot into a pool.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Pool Perimeter Safety",
+  "directAnswer": "Preventing a robot lawn mower from plunging into an inground swimming pool requires a 14–18 inch no-go setback on flat turf (28–36 inches on slopes over 15%), backed by a 1.75-inch raised coping lip or metal edging. Since IPX6/IP66 seals only resist hose washdowns—not pool submersion—dual barriers protect $900–$2,000 hardware and $8,000+ in 5-year US lawn-care savings.",
+  "keyTakeaways": [
+    "IPX6/IP66 seals only withstand hose spray; 5 minutes submerged in chlorinated pools ruins lithium packs and mainboards.",
+    "Set 14–18 inch setbacks on flat turf and 28–36 inches where grades exceed 15% toward coping.",
+    "Spending $225–$450 on 100 feet of 1.75-inch raised edging physically stops casters if navigation drifts.",
+    "Avoiding one $929–$1,999 pool dunking preserves roughly $8,400 in 5-year US lawn-service savings at $0.16/kWh power."
+  ],
+  "comparisonTable": {
+    "caption": "Poolside Perimeter Safety Systems: Stopping Mechanisms, Setbacks, and US Costs",
+    "headers": [
+      "Safety Layer / System",
+      "Stopping Mechanism",
+      "Recommended Pool Setback",
+      "Upfront US Cost",
+      "Primary Failure Risk"
+    ],
+    "rows": [
+      [
+        "Software No-Go Zone (RTK + Vision)",
+        "GPS/EFLS 2.0 + camera border lock (e.g., Segway Navimow i110N)",
+        "14–18 in (flat); 28–36 in (slope >15%)",
+        "$0 (app-mapped)",
+        "4–12 in RTK drift under roof/tree shade"
+      ],
+      [
+        "3D LiDAR Exclusion Map",
+        "Point-cloud mapping (e.g., Dreame Roboticmower A1 Pro)",
+        "14–18 in from flush water coping",
+        "$0 (app-mapped)",
+        "Infrared laser passes into calm water"
+      ],
+      [
+        "Buried Boundary Wire",
+        "Electromagnetic 18 AWG loop signal",
+        "12–14 in from coping edge",
+        "$45–$120 (wire + stakes)",
+        "Aerator or edger nicks break loop signal"
+      ],
+      [
+        "Raised Metal Landscape Edging",
+        "Physical wheel stop + bumper trigger (1.75–2.0 in lip)",
+        "0 in (installed flush to coping)",
+        "$225–$450 per 100 linear ft",
+        "Low (<1.5 in) lip lets front casters climb"
+      ],
+      [
+        "Washed River-Rock Moat (12 in)",
+        "Rolling resistance traps narrow caster wheels",
+        "12 in wide along deck edge",
+        "$140–$320 per 100 linear ft",
+        "Overgrown weeds bridge traction over stone"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Never turn on a submerged mower. Disconnect the battery within 60 seconds, flush chlorine residue with distilled water, and dry in a dehumidified room for 72 hours—saltwater plunges typically total the mainboard.",
+        "title": "Zero-Tolerance Chlorine Protocol"
+      },
+      "heading": "Why Pool Decks Trick Robot Navigation Systems",
+      "id": "pool-perimeter-failure-physics",
+      "paragraphs": [
+        "Many homeowners assume an IPX6 or IP66 enclosure—featured on the Segway Navimow i110N and Dreame Roboticmower A1 Pro—makes a unit pool-safe. Those ratings only test pressurized hose jets during cleaning. At 4 to 8 feet underwater, hydrostatic pressure forces chlorinated or saltwater past housing gaskets within minutes, shorting the battery management system (BMS), corroding stator windings, and ruining $929–$1,999 hardware.",
+        "Calm water also creates sensor blind spots. On 3D LiDAR units, infrared pulses penetrate clear water instead of reflecting back, disguising a flush pool edge as open terrain. Meanwhile, satellite-based RTK receivers experience multipath signal bounce off wet concrete decks and glass railings, occasionally shifting virtual boundaries 4 to 12 inches toward the water."
+      ]
+    },
+    {
+      "bullets": [
+        "Flat turf-to-coping (0–5% grade): 14–18 inch virtual setback plus weekly string-trimming.",
+        "Downhill turf toward deck (>15% grade): 28–36 inch setback to offset dew skids.",
+        "Raised bullnose coping (1.75+ in vertical face): 10–12 inch setback; lip blocks casters.",
+        "Flush skimmer lids: Map 12-inch internal islands so blades never strike plastic covers."
+      ],
+      "heading": "Minimum Setback Distances, Coping Drops, and Slope Math",
+      "id": "setback-distances-and-slope-grading",
+      "paragraphs": [
+        "Effective robot lawn mower safety around inground swimming pool decks hinges on dynamic stopping distance, not static dimensions. On level Bermuda or tall fescue turf, a 14-to-18-inch setback keeps an 8.7-inch cutting deck and front casters clear of flush travertine coping. However, wherever lawn grades tilt downhill toward the pool, morning dew cuts tire grip and doubles braking distance.",
+        "Although the Segway Navimow i110N climbs 30% (16.7°) slopes and the Dreame A1 Pro handles 45% (24°), downhill momentum toward water leaves zero error margin. Expand virtual boundaries to 28–36 inches on grades above 15%, and maintain cutting heights between 2.2 and 3.5 inches so 0.6mm–0.9mm razor blades never nick coping joints."
+      ]
+    },
+    {
+      "heading": "Comparing Boundary Wire, RTK, and 3D LiDAR Around Water",
+      "id": "rtk-vs-lidar-vs-wire-pool-mapping",
+      "paragraphs": [
+        "Choosing the right guidance system shapes pool perimeter safety robot mower reliability across typical 1/4-acre (10,890 sq ft) to 1/2-acre US backyards. Buried 18 AWG boundary wire forms a deterministic electromagnetic barrier 12–14 inches from coping; it ignores pool-house roof shadows and water glare, though core aerators or metal edgers can sever the copper loop.",
+        "Wire-free mowers require stricter mapping margins. The Segway Navimow i110N combines EFLS 2.0 RTK positioning with its VisionFence camera to distinguish turf from concrete, yet tall privacy fences or lanai roofs can weaken satellite lock. Conversely, the Dreame Roboticmower A1 Pro maps hardscaping to 1 cm via 360° 3D LiDAR without GPS, provided owners draw app no-go zones along waterlines."
+      ]
+    },
+    {
+      "bullets": [
+        "14-gauge steel edging ($2.25–$4.50/ft): Anchor 2.0 inches proud of soil grade as a bumper stop.",
+        "12-inch river-rock moat ($1.40–$3.20/ft): High rolling resistance stalls narrow front caster wheels.",
+        "Mortared paver soldier course ($4.00–$7.50/ft): Creates a permanent 2.0-inch bullnose barrier."
+      ],
+      "heading": "Low-Cost Physical Barriers That Guarantee Zero Plunges",
+      "id": "physical-barriers-and-edging-upgrades",
+      "paragraphs": [
+        "Software geofences alone should never guard a $45,000+ pool against firmware bugs or wet-turf skids. Installing a physical wheel-stop converts a potential water plunge into a routine bump-sensor reversal. Because residential robot mowers use 2.5-to-3.5-inch front caster wheels and 1.2-to-2.0-inch deck clearance, any rigid vertical lip rising 1.75 to 2.5 inches above turf stops forward momentum immediately.",
+        "For a typical 16×32-foot or 20×40-foot rectangular pool bordering 100 to 120 linear feet of grass, physical upgrades cost a fraction of a ruined robot. Heavy-gauge steel landscape edging or a 12-inch river-rock buffer strip trips mechanical bumper sensors on contact while creating a crisp, low-maintenance edge for weekly string trimming."
+      ]
+    },
+    {
+      "callout": {
+        "body": "IPX6/IP66 warranties exclude pool submersion, and US homeowner policies carry $1,000–$2,500 deductibles—making a $225 steel edging border the highest-ROI safeguard in US residential lawn automation.",
+        "title": "Check Warranty & Deductible Fine Print"
+      },
+      "heading": "5-Year TCO: Poolside Automation vs. Lawn Service",
+      "id": "pool-side-tco-and-seasonal-maintenance",
+      "paragraphs": [
+        "From a household budget perspective, preventing water immersion protects major long-term savings. On a 1/4-acre US pool lot, lawn crews charge $50 to $110 per visit; at $65/visit across 30 annual cuts, homeowners pay $1,950 per year, or $9,750 over 5 years. A 5.0–5.1 Ah (~90–108 Wh) mower consumes 25–40 kWh annually—just $4 to $13 at $0.11–$0.34/kWh.",
+        "Combining a $929 Navimow i110N, $225 for 100 feet of raised steel edging, and $40/year for 0.75mm blades and electricity totals $1,354 over 5 years—delivering $8,396 in net savings. Schedule daytime runs after dew dries, activate rain sensors, and blow clippings away from coping weekly to keep pool skimmers clear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. IP66 only resists brief, high-pressure garden-hose spray—never full immersion. At 4 to 8 feet deep, hydrostatic pressure forces chlorinated or saltwater past housing seals, destroying the BMS and hub motors within minutes. Manufacturer warranties immediately void once internal moisture indicators trip.",
+      "question": "Will an IP66 waterproof robot mower survive falling into a swimming pool?"
+    },
+    {
+      "answer": "Keep the Segway Navimow i110N's virtual boundary 14 to 18 inches back from level pool coping, expanding to 28–36 inches on slopes over 15% toward the deck. Set cutting height between 2.0 and 3.6 inches and install raised edging as a physical fail-safe.",
+      "question": "How close to an inground pool can a Segway Navimow i110N safely mow?"
+    },
+    {
+      "answer": "Never rely on automatic detection alone. While the Dreame Roboticmower A1 Pro maps solid coping and furniture to 1 cm accuracy via 3D LiDAR, 905nm infrared beams pass into calm water instead of reflecting. Always program an app no-go boundary 14–18 inches from waterlines.",
+      "question": "Does 3D LiDAR on the Dreame A1 Pro automatically detect inground pool water?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "diy-perimeter-boundary-wire-staking-vs-trenching-guide",
+    "how-to-install-guide-wire-husqvarna-gardena",
+    "how-to-create-perimeter-wire-islands-around-trees-beds",
+    "segway-navimow-i105n-vs-navimow-i110n"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i110N",
+    "Dreame Roboticmower A1 Pro"
+  ],
+  "wordCount": 1196,
+  "readTimeMinutes": 6
+}

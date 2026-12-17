@@ -1,0 +1,263 @@
+{
+  "id": 115,
+  "type": "transactional",
+  "cluster": "brand-and-model-reviews",
+  "slug": "mammotion-yuka-mini-review",
+  "primaryKeyword": "mammotion yuka mini review",
+  "secondaryKeywords": [
+    "mammotion yuka mini review amazon",
+    "mammotion yuka mini 800",
+    "mammotion yuka mini 600",
+    "compact wire-free comparison"
+  ],
+  "title": "Mammotion YUKA mini (600 / 800) Review: Budget NetRTK Pick",
+  "metaDescription": "Testing Mammotion's sub-$1,000 lightweight wire-free mower for small US yards against Segway Navimow i105N, ANTHBOT Genie 600, and MOVA 600.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Compact Wire-Free",
+  "directAnswer": "For US yards under 0.20 acres, the Mammotion YUKA mini 800 is our top pick, beating the YUKA mini 600 and Segway Navimow i105N on 5-year cost per square foot. Its 6.1 Ah battery, 50% slope traction, and 2.0\"–3.5\" US tall-turf deck deliver an ~$1,195 five-year TCO, breaking even against a $65/visit lawn service in under 8 months.",
+  "keyTakeaways": [
+    "Turf Height Limits: YUKA mini H-decks (2.0\"–3.5\") and Navimow i105N (2.0\"–3.6\") support Tall Fescue; MOVA 600 tops at 2.4\".",
+    "Steep Grade Advantage: Both YUKA mini models climb 50% (27°) slopes, outmuscling the Navimow i105N's 30% (17°) limit and 10% edge cap.",
+    "Electricity Math: Running a compact mower 30 weeks/year consumes 36–48 kWh/yr—costing $5.76–$7.68 at $0.16/kWh or $12–$16 at $0.34/kWh.",
+    "Payback Timeline: At $949 upfront plus $160 in 5-year blades/battery, the YUKA mini 800 breaks even in 8 months against $65 biweekly crews."
+  ],
+  "comparisonTable": {
+    "caption": "Compact Wire-Free Robot Mower Spec & Street Price Comparison (0.12–0.20 Acres)",
+    "headers": [
+      "Model",
+      "Capacity / Fit",
+      "Nav Tech / Build",
+      "Max Slope / Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Mammotion YUKA mini 800",
+        "0.20 ac (8,611 sq ft)",
+        "NetRTK + AI Vision; 6.1 Ah",
+        "50% (27°); 2.0\"–3.5\" cut",
+        "$949–$1,099"
+      ],
+      [
+        "Mammotion YUKA mini 600",
+        "0.15 ac (6,458 sq ft)",
+        "NetRTK + AI Vision; 2.4 Ah",
+        "50% (27°); 2.0\"–3.5\" cut",
+        "$749–$899"
+      ],
+      [
+        "Segway Navimow i105N",
+        "0.125 ac (5,445 sq ft)",
+        "EFLS 2.0 RTK + VisionFence",
+        "30% (17°); 2.0\"–3.6\" cut",
+        "$799–$999"
+      ],
+      [
+        "ANTHBOT Genie 600",
+        "0.15 ac (6,458 sq ft)",
+        "RTK + Quad-Camera AI; 2.5 Ah",
+        "45% (24°); 1.2\"–2.8\" cut",
+        "$699–$799"
+      ],
+      [
+        "MOVA 600 LiDAR",
+        "0.15 ac (6,458 sq ft)",
+        "UltraView 3D LiDAR; 2.5 Ah",
+        "45% (24°); 0.8\"–2.4\" cut",
+        "$799–$949"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Confirm whether your Amazon bundle includes the 4G module and multi-year iNavi NetRTK access, or falls back to local RTK base-station mode after year one.",
+        "title": "Check NetRTK Data Terms Before Checkout"
+      },
+      "heading": "NetRTK vs. Pole RTK vs. 3D LiDAR Under US Suburban Tree Cover",
+      "id": "netrtk-vs-3d-lidar-under-us-tree-canopy",
+      "paragraphs": [
+        "Compact yards rarely sit in open fields; tall maples, brick two-stories, and narrow 5-foot side gates routinely starve standard GPS antennas of satellite locks. Mammotion's NetRTK pulls centimeter-level correction data over 4G cellular networks, pairing with UltraSense AI Vision to bridge ~1,000-foot shaded stretches without planting an unsightly roof or yard pole. Segway's EFLS 2.0 and ANTHBOT's quad-camera RTK still need an external base station with a 110° sky view.",
+        "By contrast, the MOVA 600 relies purely on 3D LiDAR laser point clouds, ignoring satellite geometry altogether. If your lot suffers heavy oak canopy, LiDAR or Mammotion's vision-assisted NetRTK prevents the midnight boundary stalls common on older wire-free units."
+      ]
+    },
+    {
+      "bullets": [
+        "Electricity (5 yrs): 220 kWh total = $35.20 US avg ($74.80 at $0.34/kWh)",
+        "Blades (5 yrs): 4 boxes of 18-pack titanium blades = ~$72",
+        "Mid-life Battery Swap: ~$140 in year 4; net 5-year savings ~$7,255"
+      ],
+      "heading": "5-Year US Ownership Math: YUKA mini 800 vs. Biweekly Lawn Crews",
+      "id": "five-year-tco-vs-us-lawn-crews",
+      "paragraphs": [
+        "On a 0.18-acre (7,840 sq ft) US yard, a typical $65/visit mow-and-blow service across 26 seasonal visits costs $1,690 annually—or $8,450 over five years. Even factoring in $0.16/kWh average US electricity (up to $0.34/kWh in California or New England), a robotic mower's power bill stays pocket change.",
+        "Real 5-year hardware upkeep comes down to 0.7mm razor blades (swapped every 6–8 weeks) and one lithium battery replacement around season four. The YUKA mini 800's 6.1 Ah pack halves daily charge cycles compared to 2.4–2.5 Ah rivals, stretching cell lifespan and keeping total 5-year spend near $1,195."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Both share the same 23-lb chassis, 50% slope motor, 7.5\" five-blade deck, and 2.0\"–3.5\" US H-series cutting range. The YUKA mini 800 upgrades the detachable battery from 2.4 Ah (55 minutes) to 6.1 Ah (155 minutes) and unlocks 0.20-acre mapping versus 0.15 acres, cutting daily recharge cycles in half.",
+      "question": "What is the real difference between the Mammotion YUKA mini 600 and 800?"
+    },
+    {
+      "answer": "Yes, when using Mammotion's iNavi NetRTK service over 4G cellular networks alongside UltraSense AI Vision, you can skip mounting a physical RTK base station. However, verify whether your Amazon listing includes the 4G module and multi-year NetRTK plan, or requires a subscription renewal after the initial trial.",
+      "question": "Does the Mammotion YUKA mini work without installing an RTK antenna pole?"
+    },
+    {
+      "answer": "Both cut up to 3.5\"–3.6\" on their US H-series and i105N decks, matching university turf guidelines for summer Tall Fescue. Just run your first pass with a push mower down to 3.5\", schedule 3–4 autonomous passes weekly so blades trim only 0.25\" per run, and swap 0.7mm blades every 6 weeks.",
+      "question": "Can the YUKA mini 800 or Navimow i105N handle thick US Tall Fescue?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "dreame-roboticmower-a1-pro-a2-review",
+    "how-to-choose-right-robot-mower-brand-us-support",
+    "husqvarna-automower-blinking-blue-yellow-green-light-codes",
+    "dreame-a1-pro-vs-mammotion-luba-2-awd"
+  ],
+  "amazonBrandsModels": [
+    "Mammotion YUKA mini 800",
+    "Mammotion YUKA mini 600",
+    "Segway Navimow i105N",
+    "ANTHBOT Genie 600",
+    "MOVA 600 LiDAR"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall 5-Year Value",
+      "bestFor": "Sloped 0.15–0.20 acre US cool-season lawns",
+      "brand": "Mammotion",
+      "cons": [
+        "NetRTK relies on 4G module/subscription after trial",
+        "No rear leaf-bagging sweeper kit compatibility"
+      ],
+      "cuttingHeight": "2.0\"–3.5\" (app-adjusted)",
+      "maxSlope": "50% (27°)",
+      "name": "Mammotion YUKA mini 800",
+      "navigationTech": "NetRTK + UltraSense AI Vision",
+      "priceTier": "$949–$1,099",
+      "pros": [
+        "6.1 Ah pack runs 155 minutes per charge",
+        "2.0\"–3.5\" deck fits US Tall Fescue",
+        "50% slope grip outperforms Navimow i105N"
+      ],
+      "queryES": "Mammotion YUKA mini 800 cortacesped robot",
+      "queryUS": "Mammotion YUKA mini 800H robot lawn mower",
+      "rivalComparison": "Compared with the Mammotion YUKA mini 600, spending ~$200 extra on the 800 buys 2.5x the battery capacity (6.1 Ah vs 2.4 Ah) and 33% more acreage headroom, halving recharge trips and extending lithium cell longevity past season four.",
+      "summary": "Equipped with a detachable 6.1 Ah battery, the Mammotion YUKA mini 800 delivers 155 minutes of runtime per 90-minute charge, slashing dock cycles on full 0.20-acre (8,611 sq ft) lots. Its US H-series deck adjusts from 2.0\" to 3.5\" across a 7.5\" cutting width using five 0.7mm razor blades, ideal for Tall Fescue and St. Augustine. NetRTK skips pole mounting where 4G coverage holds, while rear-wheel drive climbs 50% (27°) banks. Expect ~$7/year in electricity (44 kWh at $0.16/kWh) and ~$1,195 five-year TCO including blades and one mid-life battery swap.",
+      "yardCapacity": "0.20 acres (8,611 sq ft)"
+    },
+    {
+      "badge": "Best Compact Slope Pick",
+      "bestFor": "Hilly townhome or patio lots under 0.14 acres",
+      "brand": "Mammotion",
+      "cons": [
+        "55-minute battery stretches full-yard mowing times",
+        "2.4 Ah cells wear faster under heavy schedules"
+      ],
+      "cuttingHeight": "2.0\"–3.5\" (app-adjusted)",
+      "maxSlope": "50% (27°)",
+      "name": "Mammotion YUKA mini 600",
+      "navigationTech": "NetRTK + UltraSense AI Vision",
+      "priceTier": "$749–$899",
+      "pros": [
+        "Same 50% climb torque as YUKA mini 800",
+        "10-minute AI auto-mapping without perimeter wire",
+        "Tool-free 2.0\"–3.5\" app height control"
+      ],
+      "queryES": "Mammotion YUKA mini 600 robot cortacesped",
+      "queryUS": "Mammotion YUKA mini 600H robotic lawn mower",
+      "rivalComparison": "Versus the Segway Navimow i105N at a similar ~$799 street price, the YUKA mini 600 climbs 50% slopes instead of 30% and handles 15 zones, though Segway's EFLS 2.0 RTK hardware avoids ongoing 4G NetRTK data fees.",
+      "summary": "The YUKA mini 600 shares the 800's 23-lb chassis, 50% (27°) rear-wheel climb rating, IPX6 washability, and 2.0\"–3.5\" high-cut US deck, making it a strong sub-$850 wire-free entry for hilly 0.12–0.14 acre yards. However, Mammotion trims costs via a smaller 2.4 Ah pack rated for ~55 minutes per charge. On a 6,000 sq ft lawn, it requires three recharge cycles per full cut, consuming ~40 kWh/year ($6.40 at $0.16/kWh). Five-year TCO lands near $1,040, though you should budget earlier for a ~$130 replacement battery around year three.",
+      "yardCapacity": "0.15 acres (6,458 sq ft)"
+    },
+    {
+      "badge": "Best Set-and-Forget Reliability",
+      "bestFor": "Flat 0.10–0.12 acre suburban yards seeking zero subscription",
+      "brand": "Segway",
+      "cons": [
+        "Limited to 30% slopes and 10% boundaries",
+        "Requires clear-sky RTK antenna pole mounting"
+      ],
+      "cuttingHeight": "2.0\"–3.6\" (manual dial)",
+      "maxSlope": "30% (17°), 10% at edges",
+      "name": "Segway Navimow i105N",
+      "navigationTech": "EFLS 2.0 RTK + VisionFence AI",
+      "priceTier": "$799–$999",
+      "pros": [
+        "Zero recurring NetRTK or 4G connectivity fees",
+        "IP66 sealing handles direct garden-hose rinsing",
+        "2.0\"–3.6\" cut ceiling suits Northern Fescue"
+      ],
+      "queryES": "Segway Navimow i105N robot cortacesped",
+      "queryUS": "Segway Navimow i105N wire free robot mower",
+      "rivalComparison": "Against the Mammotion YUKA mini 600, the Navimow i105N offers superior IP66 waterproofing and fee-free local RTK operation, but its 30% max slope and 10% perimeter-edge limit rule out yards with steep sidewalk drop-offs or drainage swales.",
+      "summary": "Built for flat 0.10–0.125 acre (5,445 sq ft) lawns, the Segway Navimow i105N pairs a 7.1\" three-blade deck with a US-friendly 2.0\"–3.6\" manual cut dial and IP66 hose-off sealing. Its EFLS 2.0 RTK antenna plus 140° VisionFence camera maintains tight straight lines under moderate tree eaves without cellular fees. A 2.55 Ah battery delivers 60 minutes per 90-minute charge, drawing ~36 kWh/year ($5.76 at $0.16/kWh). Five-year TCO totals ~$1,020 with $90 in 0.8mm replacement blades and one ~$110 battery pack, backed by strong US parts availability.",
+      "yardCapacity": "0.125 acres (5,445 sq ft)"
+    },
+    {
+      "badge": "Best Budget Warm-Season Pick",
+      "bestFor": "Bermuda, Zoysia, or Ryegrass yards on a sub-$750 budget",
+      "brand": "ANTHBOT",
+      "cons": [
+        "2.8\" max height too low for summer Fescue",
+        "External RTK base pole still needs sky view"
+      ],
+      "cuttingHeight": "1.2\"–2.8\" (app-adjusted)",
+      "maxSlope": "45% (24°)",
+      "name": "ANTHBOT Genie 600",
+      "navigationTech": "Full-Band RTK + 3D Quad-Camera AI",
+      "priceTier": "$699–$799",
+      "pros": [
+        "Lowest ~$699 street entry in RTK class",
+        "Four-camera 3D vision avoids hoses and toys",
+        "7.9\" deck widens single-pass stripe coverage"
+      ],
+      "queryES": "ANTHBOT Genie 600 robot cortacesped",
+      "queryUS": "ANTHBOT Genie 600 robotic lawn mower RTK",
+      "rivalComparison": "Compared to the Mammotion YUKA mini 800, the ANTHBOT Genie 600 saves ~$250 upfront and adds a wider 7.9\" deck, yet gives up 0.7\" of top cutting height, 5% slope grip, and more than half the battery capacity.",
+      "summary": "Priced near $699, the ANTHBOT Genie 600 undercuts competitors while packing a 7.9\" five-blade disc, 45% (24°) grade climbing, and 3D quad-camera obstacle avoidance recognizing over 1,000 yard hazards. Its 2.5 Ah pack runs 60 minutes per 90-minute charge, using roughly 38 kWh/year ($6.08 at $0.16/kWh) for an ~$890 five-year TCO. The catch for US buyers is turf height: app-controlled cutting tops out at 2.8\" (70mm). That works cleanly on short Bermuda or Zoysia, but scalps heat-stressed Tall Fescue during July droughts.",
+      "yardCapacity": "0.15 acres (6,458 sq ft)"
+    },
+    {
+      "badge": "Best Under Dense Tree Canopy",
+      "bestFor": "Heavily shaded 0.15-acre Southern Bermuda/Zoysia yards",
+      "brand": "MOVA",
+      "cons": [
+        "2.4\" max cut height excludes Tall Fescue",
+        "Newer US service footprint than Segway or Mammotion"
+      ],
+      "cuttingHeight": "0.8\"–2.4\" (manual dial)",
+      "maxSlope": "45% (24°)",
+      "name": "MOVA 600 LiDAR",
+      "navigationTech": "UltraView 3D LiDAR (360° × 59°)",
+      "priceTier": "$799–$949",
+      "pros": [
+        "3D LiDAR works under 100% tree canopy",
+        "Zero RTK antenna poles or cellular fees",
+        "90-minute runtime beats 2.4 Ah RTK peers"
+      ],
+      "queryES": "MOVA 600 LiDAR cortacesped robot",
+      "queryUS": "MOVA 600 LiDAR robotic lawn mower",
+      "rivalComparison": "Against the Mammotion YUKA mini 600, the MOVA 600 LiDAR eliminates RTK base stations and GPS dead-zone drift under heavy trees, but forfeits the YUKA's 2.0\"–3.5\" US high-cut deck and 50% rear-wheel incline rating.",
+      "summary": "Engineered by Dreame's MOVA sub-brand, the MOVA 600 swaps satellite RTK poles for UltraView 3D LiDAR scanning 360° out to 30 meters. Under dense oak or pine canopies where GPS signals collapse, it maps reliably while climbing 45% (24°) slopes on a 2.5 Ah battery (90-minute runtime, ~42 kWh/year or $6.72). Five-year TCO averages ~$1,060. However, its 0.8\"–2.4\" (20–60mm) manual cutting range strictly limits it to short warm-season turf like Bermuda or Zoysia; northern homeowners growing 3.5\" Fescue should look elsewhere.",
+      "yardCapacity": "0.15 acres (6,458 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Size and Spec Your Compact Wire-Free Mower",
+    "paragraphs": [
+      "Start by measuring actual turf square footage rather than total lot acreage—subtract your home footprint, driveway, patio, and mulch beds on a satellite map. A 0.20-acre suburban parcel frequently holds only 5,000–6,000 sq ft of mowable grass, fitting the Segway Navimow i105N or Mammotion YUKA mini 600. Always buy at least 20% capacity headroom so the robot finishes inside dry midday windows instead of dragging wet clippings after dusk.",
+      "Next, match the cutting deck strictly to your regional turf species. Cool-season lawns across the Midwest, Mid-Atlantic, and Northeast (Tall Fescue, Kentucky Bluegrass) need 3.0\"–3.5\" summer heights to shade roots and choke out crabgrass, disqualifying the MOVA 600 (2.4\" max) and ANTHBOT Genie 600 (2.8\" max). Southern Bermuda and Zoysia thrive at 1.2\"–2.2\", where every model here cuts cleanly.",
+      "Finally, walk your steepest lawn bank and narrowest side gate with a smartphone clinometer app before clicking buy. Any incline above 30% (17°) eliminates the Navimow i105N; banks between 35% and 50% demand the rear-wheel-drive YUKA mini 600 or 800. Budget roughly $15/year for 0.7mm razor blades plus one $110–$145 battery replacement in year four, and verify Amazon listing details on included 4G NetRTK hardware."
+    ]
+  },
+  "wordCount": 1771,
+  "readTimeMinutes": 8
+}

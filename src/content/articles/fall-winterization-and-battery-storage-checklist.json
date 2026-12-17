@@ -1,0 +1,167 @@
+{
+  "id": 37,
+  "type": "informational",
+  "cluster": "maintenance-and-troubleshooting",
+  "slug": "fall-winterization-and-battery-storage-checklist",
+  "primaryKeyword": "how to winterize a robot lawn mower and battery",
+  "secondaryKeywords": [
+    "how to winterize a robot lawn mower and battery guide",
+    "winterization protocol robot mower",
+    "us residential lawn automation",
+    "sockitbox large weatherproof electrical connection box"
+  ],
+  "title": "Fall Winterization & Indoor Li-Ion Storage Checklist (US North)",
+  "metaDescription": "Exact 60%–80% battery charge target, frost-free basement storage temp (40°F–65°F), and how to seal outdoor cable terminals before freezing snow.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Winterization Protocol",
+  "directAnswer": "To learn how to winterize a robot lawn mower and battery in northern US zones, make a final 2.5-inch cut before hard frost, dry-brush the deck, and charge the lithium-ion pack to 50%–80% (18.5V–20.5V on 21.6V units). Store the mower indoors at 40°F–68°F and seal outdoor power bricks inside a SockitBox Large Weatherproof Electrical Connection Box.",
+  "keyTakeaways": [
+    "Storing a 21.6V 5.0Ah (108Wh) pack at 50%–70% SoC at 50°F keeps aging below 2%, protecting a $140–$260 battery.",
+    "Never charge lithium-ion packs below 41°F: sub-freezing charging causes anode plating, permanently cutting runtime 20%–35%.",
+    "A $30 SockitBox Large Weatherproof Electrical Connection Box prevents $140–$320 power-supply failures from snowmelt moisture.",
+    "Dry cleaning, 0.75mm blade swaps ($15), and one winter check cost under $0.05 at $0.16/kWh."
+  ],
+  "comparisonTable": {
+    "caption": "Northern US Robot Mower Winterization Specs & Avoided Repair Costs",
+    "headers": [
+      "Subsystem",
+      "Fall Prep Spec",
+      "Storage Temp",
+      "Failure Risk",
+      "Avoided Cost"
+    ],
+    "rows": [
+      [
+        "Li-Ion Pack (108Wh)",
+        "50%–80% SoC; switch OFF",
+        "40°F–68°F dry room",
+        "Charging <41°F causes plating",
+        "$140–$260"
+      ],
+      [
+        "Chassis & Deck",
+        "Dry-brushed; no hose spray",
+        "40°F–68°F off concrete",
+        "Water rusts spindle bearings",
+        "$110–$220"
+      ],
+      [
+        "28V Power Brick",
+        "Unplugged; greased contacts",
+        "Indoors or SockitBox",
+        "Meltwater shorts PSU",
+        "$120–$320"
+      ],
+      [
+        "Loop / RTK Dock",
+        "Capped spades; silicone grease",
+        "Outdoor / Mammotion LUBA 2 Garage Canopy",
+        ">20 ohm corrosion fault",
+        "$45–$160"
+      ],
+      [
+        "0.75mm Blades",
+        "Swapped; 1.5 Nm torque",
+        "Indoors on chassis",
+        "Dull blades raise amp draw 18%",
+        "$12–$28"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Water forced past wheel-hub O-rings in October corrodes Hall-effect encoders and mainboard traces by April. Dry brushing protects shaft seals and prevents $150+ spring PCB replacements.",
+        "title": "Why Hose Washing Voids Warranties"
+      },
+      "heading": "Timing Your Final Cool-Season Cut and Dry-Deck Protocol",
+      "id": "final-fall-mowing-and-dry-deck-cleaning",
+      "paragraphs": [
+        "In USDA Zones 3–6, Kentucky bluegrass, ryegrass, and tall fescue halt growth once soil drops below 50°F, usually late October through mid-November. Before starting your winterization protocol robot mower shutdown, set the deck to 2.5–3.0 inches for the final two passes. Cutting under 2.0 inches exposes crowns to desiccation, while turf above 3.5 inches mats under snowpack.",
+        "After the last cut, dry-clean the chassis indoors—never aim a hose or pressure washer at the deck. Even IPX5 housings use shaft seals that let pressurized water enter spindle bearings and wheel gearboxes. Use a stiff nylon brush, wooden scraper, and air under 30 PSI to clear compacted thatch from the disc, sensors, and 0.75mm blades."
+      ]
+    },
+    {
+      "bullets": [
+        "Target resting charge: 50%–80% SoC (3.7V–3.95V per cell) before switching power off.",
+        "Rest the chassis on wood shelving or cardboard, never bare concrete, to avoid condensation.",
+        "One 30-minute January top-up consumes 0.05 kWh ($0.01 at the $0.16/kWh US average)."
+      ],
+      "heading": "Indoor Li-Ion Storage: Voltage Targets and Thermal Limits",
+      "id": "lithium-ion-battery-state-of-charge-math",
+      "paragraphs": [
+        "Mastering how to winterize a robot lawn mower and battery hinges on slowing calendar aging inside 18650 or 21700 lithium-ion cells. Storing a 21.6V 5.0Ah (108Wh) pack at 100% accelerates cathode oxidation, while leaving it below 10% risks deep-discharge lockout. Charge or run the pack to 50%–80% state of charge (18.5V–20.5V resting), then flip the main power switch off.",
+        "Store the mower in a dry basement or utility room at 40°F–68°F. Unheated northern garages regularly drop below 32°F, and charging lithium cells below 41°F causes metallic lithium plating on the anode, permanently cutting runtime 20%–35%. Set a January reminder to power the unit on briefly and verify charge stays above 30%."
+      ]
+    },
+    {
+      "heading": "Shielding Base Stations, RTK Masts, and Power Bricks",
+      "id": "protecting-outdoor-dock-rtk-and-power-bricks",
+      "paragraphs": [
+        "Homeowners running US residential lawn automation routinely leave buried boundary loops and RTK masts outside year-round. Wire pinned or buried 1–3 inches deep tolerates -20°F frost, provided you unplug the dock and seal exposed wire spades in a zip bag with silicone dielectric grease. Unsealed copper oxidizes over winter, pushing loop resistance past 20 ohms and triggering spring loop faults.",
+        "External 24V–36V power bricks are far more vulnerable to snowmelt. If you cannot pull the cable indoors, enclose the transformer and plug junction inside an IP55 SockitBox Large Weatherproof Electrical Connection Box raised 4 inches off grade. For RTK docks left bolted outdoors, a Mammotion LUBA 2 Garage Canopy sheds freezing rain and shields charging contacts from UV cracking."
+      ]
+    },
+    {
+      "bullets": [
+        "Torque M4 blade screws to 1.2–1.5 Nm so every 0.75mm blade pivots freely.",
+        "Clean front caster bearings to prevent tracking drift on 20%–35% slopes.",
+        "Label disconnected low-voltage cables and store spare blades with the mower key."
+      ],
+      "heading": "Fall Hardware Inspection and Pre-Spring Blade Prep",
+      "id": "spring-blade-hardware-and-firmware-audit",
+      "paragraphs": [
+        "Completing mechanical inspection during fall teardown avoids April dealer backlogs and $90+ diagnostic fees. Remove the cutting disc to verify smooth bearing spin, clear any wound twine from axle shafts, and install fresh 0.75mm–0.9mm stainless razor blades ($12–$18 per 30-pack). Nicked or dull blades raise cutting motor amp draw 15%–20%, shrinking per-charge runtime and fraying grass tips.",
+        "Wipe dock charging paddles and chassis contact strips with 99% isopropyl alcohol—never use abrasive sandpaper, which removes anti-corrosion nickel plating. Inspect rear traction lugs; worn tread on 20%–35% (11°–19°) slopes causes wheel-slip faults and turf divots in wet April soil. Finally, install pending firmware over home Wi-Fi before powering off so seasonal battery safety patches apply cleanly."
+      ]
+    },
+    {
+      "callout": {
+        "body": "A $30 weatherproof box and $6 tube of dielectric grease protect $400 in battery and transformer hardware, while one 5-minute January voltage check adds two seasons to cell life.",
+        "title": "5-Year Budget Check: $36 Saves $400+"
+      },
+      "heading": "5-Year TCO Math: Preserving Cells and Avoiding Service Calls",
+      "id": "five-year-tco-impact-of-proper-winterization",
+      "paragraphs": [
+        "Across northern states with 24–28 mowing weeks annually, disciplined storage is the highest-return step in any how to winterize a robot lawn mower and battery guide. Leaving a mower outdoors through freezing cycles typically ruins a 108Wh–216Wh lithium pack by year three ($180–$260) and corrodes a 28V power supply ($140), adding $320–$510 in avoidable five-year hardware costs.",
+        "Proper winter prep costs roughly $36 once for a SockitBox Large Weatherproof Electrical Connection Box and dielectric grease, plus under 0.15 kWh of winter top-up power ($0.02–$0.05 at $0.11–$0.34/kWh US rates). Preserving 80%+ battery capacity across five northern mowing seasons keeps robotic TCO roughly $3,800–$6,200 below a $65/week regional lawn service."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, provided you disconnect AC power and bring the transformer indoors—or seal the plug inside an IP55 SockitBox Large Weatherproof Electrical Connection Box. Coat charging paddles and boundary-wire spades with dielectric grease, and cover the base plate with a Mammotion LUBA 2 Garage Canopy to prevent ice-heave cracking.",
+      "question": "Can I leave my robot mower charging station outside all winter in snow?"
+    },
+    {
+      "answer": "Store the lithium-ion pack at 50%–80% state of charge—about 18.5V–20.5V on a 21.6V system—before turning the main switch off. Holding 100% accelerates cathode aging, while storing below 15% risks parasitic drain dropping cells past the BMS cutoff, permanently bricking a $150–$260 battery before April.",
+      "question": "What battery percentage should a robot mower have before winter storage?"
+    },
+    {
+      "answer": "Only if winter air inside that garage stays above 40°F. Where unheated northern garages drop to 0°F–25°F, move the mower or removable battery into a 45°F–68°F basement or utility closet. Sub-freezing storage risks irreversible anode lithium plating if the charger engages below 41°F.",
+      "question": "Is it safe to store a robot lawn mower in an unheated garage?"
+    },
+    {
+      "answer": "Maintaining a dormant 108Wh–216Wh pack costs under a nickel. One January top-up from 40% to 70% draws roughly 0.04–0.08 kWh, plus negligible telemetry if briefly awakened. Even in high-rate northeastern states averaging $0.26–$0.34/kWh, total November-through-March winter battery maintenance electricity remains below $0.05.",
+      "question": "How much electricity does maintaining a robot mower battery over winter cost?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-find-and-repair-broken-boundary-wire",
+    "fixing-rtk-signal-weak-and-positioning-float-errors",
+    "how-to-prevent-robot-lawn-mower-theft-security-guide",
+    "best-wire-free-robot-lawn-mowers"
+  ],
+  "amazonBrandsModels": [
+    "SockitBox Large Weatherproof Electrical Connection Box",
+    "Mammotion LUBA 2 Garage Canopy"
+  ],
+  "wordCount": 1190,
+  "readTimeMinutes": 6
+}

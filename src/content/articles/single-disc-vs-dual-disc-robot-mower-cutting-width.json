@@ -1,0 +1,161 @@
+{
+  "id": 44,
+  "type": "informational",
+  "cluster": "head-to-head-comparisons",
+  "slug": "single-disc-vs-dual-disc-robot-mower-cutting-width",
+  "primaryKeyword": "single disc vs dual disc robot lawn mower cutting width",
+  "secondaryKeywords": [
+    "single disc vs dual disc robot lawn mower cutting width guide",
+    "deck width math robot mower",
+    "us residential lawn automation",
+    "mammotion luba 2 awd 3000"
+  ],
+  "title": "Single-Disc (7–9\") vs. Dual-Disc (14–16\") Decks: Speed & Cost",
+  "metaDescription": "Compare blade replacement count (3 vs 8 blades), mowing hours per 1/2 acre, and scalp resistance on uneven crowned lawns.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-20",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Deck Width Math",
+  "directAnswer": "Comparing a single disc vs dual disc robot lawn mower cutting width comes down to yard size and runtime windows. A 7–9 inch single-disc deck mows 1,400–2,200 sq ft/hr and fits lawns under 0.35 acres for $800–$1,400. A 13–15.7 inch dual-disc deck reaches 3,200–4,800 sq ft/hr, cutting mowing hours by 45%–55% while adding $25–$65 in five-year blade costs.",
+  "keyTakeaways": [
+    "Jumping from 7.1\" to 15.7\" cuts mowing pass count by 57% after 1.5\" RTK overlap.",
+    "Electricity stays minimal: $5–$14/year at $0.17/kWh average US rates ($0.11–$0.34/kWh range).",
+    "Dual-disc decks run 6–12 blades instead of 3, adding $40–$65 over five years.",
+    "Single-disc units beat $65/visit US lawn crews by $5,500+ on yards under 0.35 acres."
+  ],
+  "comparisonTable": {
+    "caption": "Single-Disc vs. Dual-Disc Robot Mower Specs & 5-Year US Costs",
+    "headers": [
+      "Deck Type & Model",
+      "Width & Blades",
+      "Net Speed (Sq Ft/Hr)",
+      "Annual Power & Blades",
+      "Max Yard & Slope"
+    ],
+    "rows": [
+      [
+        "7.1\" Single-Disc (Segway Navimow i110N)",
+        "7.1 in / 3 blades",
+        "1,400–1,800 sq ft/hr",
+        "$5 kWh + $10 blades",
+        "0.25 ac / 30% (17°)"
+      ],
+      [
+        "8.7\" Mid Single-Disc (Typical RTK)",
+        "8.7 in / 3 blades",
+        "1,900–2,300 sq ft/hr",
+        "$7 kWh + $12 blades",
+        "0.35 ac / 35% (19°)"
+      ],
+      [
+        "13.0\" Dual-Disc (ECOVACS GOAT A2500 RTK)",
+        "13.0 in / 6 blades",
+        "3,100–3,800 sq ft/hr",
+        "$10 kWh + $18 blades",
+        "0.625 ac / 50% (27°)"
+      ],
+      [
+        "15.7\" Dual-Disc (Mammotion LUBA 2 AWD 3000)",
+        "15.7 in / 12 blades",
+        "4,000–4,800 sq ft/hr",
+        "$13 kWh + $24 blades",
+        "0.75 ac / 80% (38°)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "7.1\" single-disc net swath: 5.6\" fresh cut after 1.5\" overlap (2.14 passes/ft).",
+        "13.0\" dual-disc net swath: 11.5\" fresh cut after overlap (1.04 passes/ft).",
+        "15.7\" dual-disc net swath: 14.2\" fresh cut after overlap (0.85 passes/ft)."
+      ],
+      "heading": "Deck Width Math: Effective Swath vs. Nominal Cutting Width",
+      "id": "deck-width-math-and-overlap-efficiency",
+      "paragraphs": [
+        "Evaluating a single disc vs dual disc robot lawn mower cutting width starts with effective swath rather than spec-sheet diameter. Systematic RTK mowers intentionally overlap adjacent passes by 1.2 to 1.8 inches so wheel drift on damp turf never leaves stray whiskers. On a 7.1-inch single-disc machine like the Segway Navimow i110N, a 1.5-inch overlap leaves just 5.6 inches of net fresh cut per pass.",
+        "Dual-disc chassis flip that deck width math robot mower buyers often underestimate. A 15.7-inch dual-disc deck loses the same 1.5 inches to pass overlap, yielding 14.2 inches of fresh cut—a 2.54x gain in real-world swath from a 2.21x wider housing. At a 1.4 ft/s mowing pace, net coverage jumps from roughly 1,650 sq ft/hr to 4,200 sq ft/hr after perimeter turns."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Replacing 0.75mm aftermarket blades every 35 days across six 7-month seasons runs $45–$60 on a 3-blade hub versus $95–$125 on a 12-blade dual deck—still below two gas mower tune-ups.",
+        "title": "5-Year Consumable Reality Check"
+      },
+      "heading": "Dual-Motor Draw, US kWh Rates, and 5-Year Blade Math",
+      "id": "motor-draw-kwh-and-blade-replacement-economics",
+      "paragraphs": [
+        "Spinning two independent blade motors increases electrical load from roughly 22 watts on a compact single disc to 40–55 watts on a 13–15.7 inch dual-disc deck. Yet because dual discs finish a half-acre yard in under half the operating hours, total charging consumption stays remarkably close. Across a 28-week US mowing season, typical usage runs 35–50 kWh for single-disc decks versus 55–80 kWh for dual-disc systems.",
+        "At the $0.17/kWh US residential average (ranging from $0.11/kWh in Washington to $0.34/kWh in California and New England), annual power costs only $6 to $14. Hardware consumables create the larger gap. Pivoting 0.6mm–0.9mm razor blades dull every 4–6 weeks on abrasive Zoysia or sandy soil, meaning 12-blade decks like the Mammotion LUBA 2 AWD 3000 consume four times more steel than 3-blade hubs."
+      ]
+    },
+    {
+      "heading": "Turf Agronomics: Center-Gap Missed Grass, Stripes, and Scalping",
+      "id": "turf-quality-striping-and-scalping-risk",
+      "paragraphs": [
+        "Engineers offset dual cutting discs longitudinally by 1.5 to 2.5 inches so blade arcs overlap slightly at the centerline, eliminating the uncut center strip that plagued early twin-spindle decks. That staggered layout also reduces grass-clump choking in lush spring Tall Fescue or Perennial Ryegrass, because each disc clears half the horizontal density before clippings drop into the turf canopy.",
+        "Wider 14–16 inch decks demand flatter grading, however. On undulating lawns with tree roots, French drains, or uneven St. Augustine sod set to 3.5 inches, a wide rigid pan bridges humps and scalps crowns more readily than a nimble 7.1-inch disc. Single-disc mowers track micro-contours tightly and squeeze through 32-inch backyard gates that block wide dual-disc chassis."
+      ]
+    },
+    {
+      "bullets": [
+        "Pick 7–9\" single-disc for lawns under 0.30 acres, under 30% slope, and 34\" side gates.",
+        "Pick 13\" dual-disc for 0.35–0.60 acres when 45-minute fast charging fits narrow schedules.",
+        "Pick 15.7\" AWD dual-disc for 0.50–0.75 acres, 3.5\"+ fescue height, or 45%+ grades."
+      ],
+      "heading": "How Segway, ECOVACS, and Mammotion Price Deck Speed",
+      "id": "real-world-hardware-and-slope-traction",
+      "paragraphs": [
+        "Current Amazon pricing shows how manufacturers bundle deck width with battery architecture and slope hardware. The Segway Navimow i110N ($788–$1,099) pairs a 7.1-inch single disc with a 5.1Ah (~110 Wh) battery for 120-minute runs, handling up to 0.25 acres and 30% (17°) grades. Stepping up, the ECOVACS GOAT A2500 RTK ($1,200–$1,999) uses a 13.0-inch dual-disc deck, 33V 3.0Ah (99 Wh) fast-charging pack, and 50% (27°) climbing traction.",
+        "At the heavy-duty tier, the Mammotion LUBA 2 AWD 3000 ($2,499) combines a 15.7-inch dual-disc deck and 12 blades with a 220–264 Wh battery and all-wheel hub motors rated to 80% (38°) slopes. Its High-Cut (H) trim spans 2.2\"–4.0\" for northern cool-season grasses, whereas standard single-disc decks often top out near 2.4\"–3.0\", limiting tall turf flexibility."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Stay with a 7–9\" single-disc below 0.35 acres and 30% grades to keep 5-year TCO near $1,300. Upgrade to dual-disc once daily mowing exceeds 6 hours.",
+        "title": "Rule of Thumb: The 0.35-Acre & 30% Slope Threshold"
+      },
+      "heading": "5-Year US TCO: Choosing Your Acreage Break-Even Point",
+      "id": "five-year-tco-vs-us-lawn-service",
+      "paragraphs": [
+        "In US residential lawn automation, comparing hardware cost against contracted mowing exposes the real break-even point. Hiring a US lawn crew at $55–$95 per visit over 26 cuts annually totals $1,430–$2,470 per year, or $7,150–$12,350 across five years. A $999 single-disc mower plus $55 in blades, $35 in electricity, and one $180 replacement battery lands near $1,269 over five years—saving over $5,800.",
+        "Paying $2,499 for a 15.7-inch dual-disc unit raises five-year TCO to roughly $2,950 after blades, kWh, and one $280 battery pack. On a flat quarter-acre lot, that extra $1,680 buys little beyond daytime quiet hours. Above 0.35 acres (15,246 sq ft), however, single-disc units must run 10–14 hours daily, colliding with irrigation cycles, pets, and weekend yard use."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Often faster than double. Because both decks lose roughly 1.5 inches to RTK pass overlap, jumping from a 7.1-inch single disc to a 15.7-inch dual disc raises net fresh swath from 5.6 to 14.2 inches—lifting real-world throughput from ~1,650 to ~4,200 sq ft/hr.",
+      "question": "Does a dual-disc robot mower cut twice as fast as a single-disc model?"
+    },
+    {
+      "answer": "No, when properly aligned. Manufacturers stagger the two blade discs slightly fore and aft so their cutting arcs overlap at the center line. Center-gap streaking only appears if blades jam with wet grass clumps or break after hitting yard debris.",
+      "question": "Do dual-disc robot mowers leave an uncut strip down the middle?"
+    },
+    {
+      "answer": "Expect $12–$24 per year versus $8–$12 for a 3-blade single disc. Quality 0.75mm titanium-coated steel blades sell in 30-packs for $15–$22 on Amazon, letting you replace a full 12-blade set every 4–6 weeks for under $100 over five years.",
+      "question": "How much extra do replacement blades cost on a 12-blade dual-disc deck?"
+    },
+    {
+      "answer": "Only with heavy scheduling compromises. At 1,650 sq ft/hr net speed plus 1:1 charge downtime, a 0.50-acre (21,780 sq ft) lawn needs roughly 26 total cycle hours per full pass—forcing near-continuous operation during peak spring growth instead of clean daytime windows.",
+      "question": "Can a 7-inch single-disc robot mower handle a half-acre US yard?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "one-large-robot-mower-vs-two-budget-mowers-multi-zone",
+    "mammotion-luba-2-awd-vs-segway-navimow-i110n",
+    "dreame-a1-pro-vs-mammotion-luba-2-awd",
+    "mammotion-luba-2-awd-review"
+  ],
+  "amazonBrandsModels": [
+    "Mammotion LUBA 2 AWD 3000",
+    "ECOVACS GOAT A2500 RTK",
+    "Segway Navimow i110N"
+  ],
+  "wordCount": 1234,
+  "readTimeMinutes": 6
+}

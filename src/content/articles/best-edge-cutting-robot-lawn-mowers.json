@@ -1,0 +1,263 @@
+{
+  "id": 93,
+  "type": "transactional",
+  "cluster": "lawn-size-and-slope-guides",
+  "slug": "best-edge-cutting-robot-lawn-mowers",
+  "primaryKeyword": "best edge cutting robot lawn mower",
+  "secondaryKeywords": [
+    "best edge cutting robot lawn mower amazon",
+    "dreame roboticmower a2",
+    "worx landroid m wr147",
+    "close-to-border cut comparison"
+  ],
+  "title": "Best Edge-Cutting Robot Mowers (Minimize String Trimming)",
+  "metaDescription": "Which robotic mowers leave the thinnest uncut border? Compare Worx Cut-to-Edge offset decks, Segway Ride-on-Boundary mode, Dreame A2 EdgeMaster, and ECOVACS.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Close-to-Border Cut",
+  "directAnswer": "For the best edge cutting robot lawn mower, the Dreame Roboticmower A2 wins overall because its motorized EdgeMaster blade disc extends within 2.0 inches of walls and fences without satellite dropouts. Against a $70/visit US lawn crew, it breaks even in 12 months and delivers an estimated 5-year total cost near $1,840, including $17/year in electricity.",
+  "keyTakeaways": [
+    "True wall clearance requires motorized disc extension (<2.0 inches on Dreame A2) or an offset deck (Worx WR147); straddling (Segway i110N) suits flush pavers.",
+    "Cool-season Tall Fescue and St. Augustine need 3.0\"–3.6\" cut heights on the Segway i110N (2.0\"–3.6\") and ECOVACS A2500 RTK (1.2\"–3.6\").",
+    "Slopes past 30% eliminate the Segway i110N (30% yard / 10% border) and Worx WR208 (30%), favoring 50%-rated Dreame A2 and ECOVACS A2500 RTK.",
+    "All five units draw 80–135 kWh/year ($13–$22 at $0.16/kWh US avg, or up to $46 at $0.34/kWh), reaching break-even in 7–13 months vs. $70/visit crews."
+  ],
+  "comparisonTable": {
+    "caption": "Close-to-Border Cut Comparison: Top 5 Edge-Cutting Robot Mowers (US Specs & Street Pricing)",
+    "headers": [
+      "Model",
+      "Capacity/Fit",
+      "Nav Tech or Build",
+      "Max Slope or Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Dreame Roboticmower A2",
+        "0.30–0.74 acre",
+        "3D LiDAR + AI cam; EdgeMaster (<2.0\")",
+        "50% (26.5°); 1.2\"–2.8\" cut",
+        "$1,450–$1,850"
+      ],
+      [
+        "Worx Landroid M WR147",
+        "0.25 acre",
+        "Boundary wire + AIA; offset Cut-to-Edge",
+        "35% (20°); 1.2\"–2.4\" cut",
+        "$820–$950"
+      ],
+      [
+        "Segway Navimow i110N",
+        "0.25 acre",
+        "EFLS 2.0 RTK + VisionFence; straddle edge",
+        "30% (17°) / 10% edge; 2.0\"–3.6\"",
+        "$1,299–$1,399"
+      ],
+      [
+        "ECOVACS GOAT A2500 RTK",
+        "0.62 acre",
+        "LiDAR-RTK + 3D-ToF; TruEdge dual 13\" discs",
+        "50% (27°); 1.2\"–3.6\" electric",
+        "$1,650–$1,999"
+      ],
+      [
+        "Worx Landroid Vision WR208",
+        "0.20 acre",
+        "140° HDR AI Vision; offset Cut-to-Edge",
+        "30% (16.5°); 1.2\"–2.4\" cut",
+        "$1,050–$1,250"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Flush paver borders favor ride-on-edge straddling (Segway i110N); vertical fences and raised beds require extending discs (Dreame A2) or offset decks (Worx).",
+        "title": "Hardscape Rule of Thumb"
+      },
+      "heading": "Offset Decks vs. Extending Blade Discs: Why Border Gaps Persist",
+      "id": "offset-decks-vs-extending-blade-geometry",
+      "paragraphs": [
+        "Most robotic mowers center their spinning blade disc inside a safety shell, leaving a 4.0- to 5.5-inch uncut strip along fences and raised beds. Manufacturers shrink that gap using three mechanical layouts: fixed offset decks (Worx WR147 and WR208), virtual boundary straddling (Segway i110N), and motorized lateral disc extension (Dreame A2).",
+        "Fixed offset decks move the cutting arc within 1.3 inches of one chassis flank, helping on straight runs but missing tight inside corners. Virtual straddling eliminates trimming along flush concrete driveways by driving two wheels onto the hardscape, yet still leaves a 4-inch strip beside vertical walls, retaining timbers, and chain-link fences where wheels cannot climb."
+      ]
+    },
+    {
+      "bullets": [
+        "5-Year Grid Power: $65–$110 total at the $0.16/kWh US national average",
+        "5-Year Blades & Year-4 Battery: $175–$325 across single- vs. dual-disc decks",
+        "Service Savings vs. $70/Visit Crew: $6,260–$7,260 net 5-year savings across all five models"
+      ],
+      "heading": "5-Year US Ownership Math: Electricity, Blades, and Trimmer Labor",
+      "id": "five-year-us-tco-and-trimming-math",
+      "paragraphs": [
+        "Grid power stays minor on US utility bills. Across a 30-week season, a 0.25- to 0.50-acre mower uses 80–135 kWh/year—roughly $13 to $22 annually at $0.16/kWh, or $27 to $46 in $0.34/kWh California and Northeast zones. Consumables stay predictable: 0.7mm–0.9mm blades run $20–$32/year, plus one $75–$165 Year-4 battery replacement.",
+        "Compare that to hiring a US lawn crew at $70/visit over 24 annual cuts ($1,680/year, or $8,400 over five years). Just as importantly, accurate border-cutting decks shrink weekend string-trimming from 35 minutes weekly to 10 minutes biweekly—reclaiming roughly 15 hours of seasonal yard labor with zero gas or trimmer-line headaches."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No robot mower removes string trimming completely, because blade discs sit inside safety guards. However, extending discs (Dreame A2) and offset decks (Worx WR147) trim within 1.3–2.0 inches of walls, while straddling RTK units wipe out strips along flush pavers—cutting manual trimming time by roughly 75–85%.",
+      "question": "Do edge-cutting robot mowers completely eliminate string trimming?"
+    },
+    {
+      "answer": "Use 0.75mm to 0.9mm stainless or titanium-coated blades rather than thin 0.45mm strips. Thicker blades resist chipping on acorns, pinecones, and concrete aprons while slicing tough Tall Fescue and Bermuda stolons cleanly. Budget $20–$32 per year for fresh blade sets swapped every four to six weeks.",
+      "question": "How thick should replacement blades be for US Bermuda or Fescue?"
+    },
+    {
+      "answer": "Set a 4- to 6-inch virtual buffer along uncurbed retaining walls or loose mulch beds so straddling wheels cannot slip off the edge. Segway caps virtual border slopes at 10%, while the wire-free Worx Vision WR208 uses magnetic border strips to guard open flowerbeds.",
+      "question": "What happens if my lawn border has a steep drop-off or mulch bed?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "optimal-robot-mowing-height-cool-season-grass-fescue-bluegrass",
+    "best-robot-mowers-fenced-yards-narrow-gates",
+    "optimal-robot-mowing-height-warm-season-bermuda-zoysia-st-augustine",
+    "one-large-robot-mower-vs-two-budget-mowers-multi-zone"
+  ],
+  "amazonBrandsModels": [
+    "Dreame Roboticmower A2",
+    "Worx Landroid M WR147",
+    "Segway Navimow i110N",
+    "ECOVACS GOAT A2500 RTK",
+    "Worx Landroid Vision WR208"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall Edge Clearance",
+      "bestFor": "Tree-shaded yards with walls, fences, and steep grades",
+      "brand": "Dreame",
+      "cons": [
+        "2.8-inch max cut height sits slightly low for peak-summer Tall Fescue",
+        "US Amazon stock fluctuates compared with newer Dreame A3 models"
+      ],
+      "cuttingHeight": "1.2\"–2.8\" (app-adjusted)",
+      "maxSlope": "50% (26.5°)",
+      "name": "Dreame Roboticmower A2",
+      "navigationTech": "OmniSense 2.0 (3D LiDAR + 1080p AI camera, wire-free)",
+      "priceTier": "$1,450–$1,850",
+      "pros": [
+        "EdgeMaster disc extends under 2.0 inches from fences and walls",
+        "3D LiDAR avoids RTK base mounting and oak-canopy signal drops",
+        "50% (26.5°) hub torque climbs steep retention-wall banks"
+      ],
+      "queryES": "Dreame Roboticmower A2 robot cortacesped LiDAR EdgeMaster",
+      "queryUS": "Dreame Roboticmower A2 LiDAR EdgeMaster robot lawn mower",
+      "rivalComparison": "Compared with the Segway Navimow i110N, the Dreame Roboticmower A2 trims noticeably closer to vertical walls via its extending blade disc and climbs 50% slopes rather than 30%, though the Segway cuts 0.8 inches taller for Fescue.",
+      "summary": "Dreame’s Roboticmower A2 targets the toughest trimming bottleneck: vertical walls and raised beds where straddling wheels cannot climb. Its EdgeMaster linkage slides the cutting disc laterally on perimeter runs, trimming within 2.0 inches of structures. Under heavy oak canopy where satellite RTK falters, 70-meter 3D LiDAR and an HDR camera hold tight mapping across 50% slopes. Its 2.8-inch ceiling fits Bermuda, Zoysia, and Ryegrass well. Drawing ~105 kWh/year ($17 at $0.16/kWh) plus $24/year in 0.75mm blades puts 5-year TCO near $1,840, breaking even in 12 months versus $70/visit crews.",
+      "yardCapacity": "0.30–0.74 acre (1,200–3,000 m²)"
+    },
+    {
+      "badge": "Best Budget Break-Even",
+      "bestFor": "Cost-focused 1/4-acre warm-season lawns",
+      "brand": "Worx",
+      "cons": [
+        "2.4-inch deck ceiling stresses Tall Fescue during July heat waves",
+        "Random-path navigation takes longer and needs periodic wire repairs"
+      ],
+      "cuttingHeight": "1.2\"–2.4\" (4-step manual)",
+      "maxSlope": "35% (20°)",
+      "name": "Worx Landroid M WR147",
+      "navigationTech": "Boundary wire + AIA narrow-passage algorithm",
+      "priceTier": "$820–$950",
+      "pros": [
+        "Sub-$950 street price breaks even in 7 months vs. weekly service",
+        "Offset Cut-to-Edge deck trims flush borders down to ~1.3 inches",
+        "Shared 20V Power Share battery keeps Year-4 swaps around $75"
+      ],
+      "queryES": "Worx Landroid M WR147 robot cortacesped cable perimetral",
+      "queryUS": "Worx Landroid M WR147 robot lawn mower cut to edge",
+      "rivalComparison": "Against the wire-free Worx Landroid Vision WR208, the Worx Landroid M WR147 saves $200–$300 upfront, covers 25% more turf, and climbs 35% grades instead of 30%, trading wireless setup for unmatched 5-year hardware savings.",
+      "summary": "At $820–$950 street price, the Worx Landroid M WR147 delivers the fastest payback in this close-to-border cut comparison if you accept burying perimeter wire once. Its chassis shifts the spinning disc toward the side skirt, delivering a Cut-to-Edge pass roughly 1.3 inches inside the wheel track along flush pavers. Using Worx’s 20V 4.0Ah Power Share pack keeps Year-4 battery replacement near $75. Consuming ~85 kWh/year ($14 annually) and $20/year in 0.7mm blades yields a ~$1,140 5-year TCO, breaking even in roughly 7 months against $70/visit US crews.",
+      "yardCapacity": "0.25 acre (10,890 sq ft)"
+    },
+    {
+      "badge": "Best for Tall Fescue Lawns",
+      "bestFor": "Suburban 1/4-acre Fescue or St. Augustine yards with flush edging",
+      "brand": "Segway",
+      "cons": [
+        "10% slope limit along virtual borders forces wider setbacks on sloped curbs",
+        "Straddle edging cannot reach grass pressed against vertical walls or fences"
+      ],
+      "cuttingHeight": "2.0\"–3.6\" (manual dial)",
+      "maxSlope": "30% (17°) yard; 10% border",
+      "name": "Segway Navimow i110N",
+      "navigationTech": "EFLS 2.0 (RTK GPS + VisionFence AI camera)",
+      "priceTier": "$1,299–$1,399",
+      "pros": [
+        "2.0\"–3.6\" cutting height matches Tall Fescue and St. Augustine guidelines",
+        "Ride-on-edge boundary straddling cleans flush walkways cleanly",
+        "IP66 weather sealing and quiet 58 dB(A) daytime mowing"
+      ],
+      "queryES": "Segway Navimow i110N robot cortacesped sin cable",
+      "queryUS": "Segway Navimow i110N wire free robot lawn mower",
+      "rivalComparison": "Compared to the ECOVACS GOAT A2500 RTK, the Segway Navimow i110N costs $400–$600 less and slips through narrow 1/4-acre gates easily, but sacrifices electric height adjustment, 50% slope climbing, and 0.62-acre speed.",
+      "summary": "The Segway Navimow i110N solves the top US homeowner complaint with compact robot mowers: scalping cool-season grass. Its 2.0\"–3.6\" range protects Tall Fescue, Kentucky Bluegrass, and St. Augustine through summer drought. For borders, EFLS 2.0 RTK and VisionFence allow two wheels to straddle flush brick pavers or driveway aprons, erasing string-trimming on flat hardscapes. On a 0.25-acre lot, it uses ~90 kWh/year ($14.50 at $0.16/kWh) and $22/year in 0.75mm blades, placing 5-year TCO around $1,640 with a 10-month break-even against $70/visit services.",
+      "yardCapacity": "0.25 acre (10,890 sq ft)"
+    },
+    {
+      "badge": "Best High-Speed Half-Acre Cut",
+      "bestFor": "Half-acre sloped US properties needing fast perimeter runs",
+      "brand": "ECOVACS",
+      "cons": [
+        "Six-blade dual-disc head raises annual blade replacement cost",
+        "Requires mounting an external RTK beacon with open sky view"
+      ],
+      "cuttingHeight": "1.2\"–3.6\" (app-electric)",
+      "maxSlope": "50% (27°)",
+      "name": "ECOVACS GOAT A2500 RTK",
+      "navigationTech": "LiDAR-enhanced RTK + 3D-ToF + AI camera",
+      "priceTier": "$1,650–$1,999",
+      "pros": [
+        "Dual staggered 13-inch blade discs mow up to 4,300 sq ft/hour",
+        "1.2\"–3.6\" electric height adjusts by zone inside the app",
+        "LiDAR + RTK fusion holds centimeter accuracy past scattered trees"
+      ],
+      "queryES": "ECOVACS GOAT A2500 RTK robot cortacesped",
+      "queryUS": "ECOVACS GOAT A2500 RTK robot lawn mower",
+      "rivalComparison": "Versus the Dreame Roboticmower A2, the ECOVACS GOAT A2500 RTK delivers a wider 13-inch dual-disc cut, electric 3.6-inch height adjustment, and faster charging for 0.62-acre lots, though Dreame’s extending disc gets closer to vertical walls.",
+      "summary": "Engineered for 1/2- to 5/8-acre lots, the ECOVACS GOAT A2500 RTK pairs dual staggered discs (13-inch swath, six blades) with rapid 45-minute charging to cover roughly 4,300 sq ft per hour. Its TruEdge perimeter pass uses 3D LiDAR and RTK lock to follow garden curbs cleanly, though overhanging shrubs still leave minor touch-up strips. App-driven 1.2\"–3.6\" height adjustment fits both Bermuda and Tall Fescue. Accounting for 135 kWh/year ($21.60/yr), $32/year in blades, and a $165 Year-4 battery puts 5-year TCO near $2,140—breaking even in 13 months.",
+      "yardCapacity": "0.62 acre (27,000 sq ft)"
+    },
+    {
+      "badge": "Best Zero-Mapping Plug-and-Play",
+      "bestFor": "Small walled yards where GPS fails and wire isn't wanted",
+      "brand": "Worx",
+      "cons": [
+        "Blurred grass-to-mulch edges require laying magnetic border strips",
+        "Cannot mow after dusk without adding the optional LED headlight"
+      ],
+      "cuttingHeight": "1.2\"–2.4\" (30–60 mm)",
+      "maxSlope": "30% (16.5°)",
+      "name": "Worx Landroid Vision WR208",
+      "navigationTech": "140° HDR wide-angle AI Vision camera (wire-free)",
+      "priceTier": "$1,050–$1,250",
+      "pros": [
+        "Zero boundary wires, RTK poles, or manual app perimeter walks",
+        "Offset Cut-to-Edge blade deck hugs crisp brick and stone borders",
+        "Uses swappable 20V Power Share packs in tight courtyards"
+      ],
+      "queryES": "Worx Landroid Vision WR208 robot cortacesped sin cable",
+      "queryUS": "Worx Landroid Vision WR208 robot lawn mower",
+      "rivalComparison": "Compared with the Segway Navimow i110N, the Worx Landroid Vision WR208 skips RTK antenna mounting in walled courtyards and saves ~$150 upfront, but covers less yard (0.20 vs. 0.25 acre) and navigates in random passes.",
+      "summary": "The Worx Landroid Vision WR208 drops RTK beacons and perimeter wires altogether, using a 140-degree HDR neural-network camera to separate turf from concrete, mulch, and pets. Its offset Cut-to-Edge deck matches the WR147’s tight side clearance along crisp masonry edges and uncurbed drops guarded by Worx magnetic strips. Because camera vision needs clear contrast, faded mulch edges or deep dusk shadows require minor border cleanup. Using ~80 kWh/year ($13 annually) and $20/year in 0.7mm blades yields a ~$1,430 5-year TCO—breaking even in 10 months on 1/5-acre city lots.",
+      "yardCapacity": "0.20 acre (8,700 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Match an Edge-Cutting Robot Mower to Your US Yard",
+    "paragraphs": [
+      "Start by auditing your perimeter geometry, not just square footage. Walk your lot with a tape measure: if over 60% of your edges are flush concrete driveways or flat stone pavers, the Segway Navimow i110N or ECOVACS GOAT A2500 RTK can straddle the seam cleanly. Where fences, brick planters, and tree rings dominate, prioritize the Dreame A2’s extending disc or Worx’s offset Cut-to-Edge deck.",
+      "Next, pair cutting height and sensors with your turf species and shade canopy. Cool-season Tall Fescue, Kentucky Bluegrass, and warm-season St. Augustine hold up best at 3.0\"–3.6\" during summer heat, making the Segway i110N and ECOVACS A2500 RTK stronger agronomic matches than 2.4\"-capped decks. Under dense oak or pine cover where RTK signals weaken, 3D LiDAR (Dreame A2) or Vision AI (Worx WR208) prevents border drift.",
+      "Finally, run 5-year hardware economics before ordering on Amazon. Cost-focused owners with open 1/4-acre Bermuda or Zoysia lawns achieve the fastest payback—around 7 months—with the Worx Landroid M WR147, budgeting $20/year in 0.7mm blades and one $75 Year-4 Power Share battery. Half-acre sloped yards justify stepping up to the ECOVACS A2500 RTK or Dreame A2."
+    ]
+  },
+  "wordCount": 1813,
+  "readTimeMinutes": 8
+}

@@ -1,0 +1,234 @@
+{
+  "id": 155,
+  "type": "transactional",
+  "cluster": "head-to-head-comparisons",
+  "slug": "worx-landroid-vision-vs-husqvarna-115h",
+  "primaryKeyword": "worx landroid vision vs husqvarna 115h",
+  "secondaryKeywords": [
+    "worx landroid vision vs husqvarna 115h amazon",
+    "worx landroid vision wr206",
+    "husqvarna automower 115h (4g)",
+    "camera vs. boundary wire comparison"
+  ],
+  "title": "Worx Landroid Vision vs. Husqvarna 115H: Camera vs. Wire",
+  "metaDescription": "Spend a weekend staking perimeter wire for Husqvarna's 3.6-inch high-cut reliability or drop Worx Vision straight on the lawn? Full TCO verdict.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Camera vs. Boundary Wire",
+  "directAnswer": "The Husqvarna Automower 115H (4G) wins for most US homeowners on 5-year total cost of ownership. Around $799 on Amazon, it handles 0.40 acres, reaches a 3.6-inch cut height for Tall Fescue, and totals roughly $977 over five years. Choose the wire-free Worx Landroid Vision WR208 only for flat, sub-0.20-acre warm-season lawns with defined hardscape borders.",
+  "keyTakeaways": [
+    "Cut height splits cool and warm turf: Husqvarna 115H hits 3.6 inches and WR147 hits 3.5 inches; Vision caps at 2.4 inches.",
+    "Slope traction favors wired builds: Worx WR147 climbs 35% (20°) grades versus 30% (16.5°) on 115H, WR208, and WR206.",
+    "Grid power stays tiny: expect 22–38 kWh/yr across all four mowers, costing $3.50–$6.10 annually at $0.16/kWh US rates.",
+    "Break-even hits fast: against a $65/visit lawn service ($1,820/year), the 115H pays back in 3.1 mowing months, saving $8,123."
+  ],
+  "comparisonTable": {
+    "caption": "Camera vs. Boundary Wire: Side-by-Side Specs & US Street Pricing",
+    "headers": [
+      "Model",
+      "Capacity/Fit",
+      "Nav Tech or Build",
+      "Max Slope or Spec",
+      "Est. Street Price"
+    ],
+    "rows": [
+      [
+        "Husqvarna Automower 115H (4G)",
+        "Up to 0.40 ac (17,424 sq ft)",
+        "16AWG boundary wire + 4G cellular",
+        "30% (16.5°) slope | 2.0\"–3.6\" cut",
+        "$699–$1,099"
+      ],
+      [
+        "Worx Landroid Vision WR208",
+        "Up to 0.20 ac (8,712 sq ft)",
+        "Wire-free Full HD V-SLAM camera",
+        "30% (16.5°) slope | 1.2\"–2.4\" cut",
+        "$999–$1,199"
+      ],
+      [
+        "Worx Landroid M WR147",
+        "Up to 0.25 ac (10,890 sq ft)",
+        "Boundary wire + AIA + Cut-to-Edge",
+        "35% (20.0°) slope | 1.5\"–3.5\" cut",
+        "$599–$699"
+      ],
+      [
+        "Worx Landroid Vision WR206",
+        "Up to 0.15 ac (6,534 sq ft)",
+        "Wire-free Full HD V-SLAM camera",
+        "30% (16.5°) slope | 1.2\"–2.4\" cut",
+        "$949–$1,149"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Vision cameras require daylight (or an add-on FiatLux LED light) to read edges. Wired mowers cut quietly at 10 PM, avoiding daytime kids, dogs, and sprinklers.",
+        "title": "Night-Mowing & Dew Trade-Off"
+      },
+      "heading": "Optical V-SLAM vs. 16AWG Boundary Wire Under Real US Canopies",
+      "id": "optical-v-slam-vs-16awg-wire-reliability",
+      "paragraphs": [
+        "Camera-guided mowers like the Worx Vision WR206 and WR208 rely on contrast recognition between green turf, concrete walks, and dark mulch. Under midday sun with crisp edging, V-SLAM tracks borders cleanly. However, mature oak shade, dusk shadows, or heavy autumn leaf drop blur visual boundaries, causing missed patches or error stops unless you install magnetic RFID strips.",
+        "A pegged or trenched 16AWG wire on the Husqvarna 115H (4G) or Worx WR147 creates an electromagnetic loop immune to darkness, fog, or canopy cover. Core aeration requires burying wire 2 inches deep, and broken splices take 20 minutes with a tracer, yet wired units finish wet night schedules that blind optical mowers."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Weekly $65 lawn visits cost $9,100 over five years (28 weeks/yr). A Husqvarna 115H (4G) totals ~$977 with blades, power, and one battery—netting $8,123 saved.",
+        "title": "5-Year Lawn Crew vs. Robot Ledger"
+      },
+      "heading": "5-Year Ownership Math and US Turf Height Constraints",
+      "id": "five-year-tco-and-turf-agronomy-math",
+      "paragraphs": [
+        "Electricity rarely impacts robotic mower budgets: even at California's $0.32/kWh peak tariff, 35 kWh/yr on a Husqvarna 115H (4G) costs $11.20 annually—under $56 over five years. Real TCO variance comes from one year-three lithium battery swap ($69–$95), annual 0.6mm–0.75mm razor blade kits ($9–$11/yr), and whether perimeter wire repairs eat weekend time.",
+        "Turf agronomy dictates satisfaction faster than electronics. US cool-season lawns (Tall Fescue, Kentucky Bluegrass) require 3.0 to 3.6 inches of leaf height to shade roots and block crabgrass. Both Worx Vision units cap at 2.4 inches, stressing summer fescue. By contrast, the Husqvarna 115H (4G) and Worx WR147 reach 3.6 and 3.5 inches cleanly."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Not reliably without strips. Because the WR208 uses optical contrast, seamless turf running into a neighbor's grass looks like one lawn. Worx includes magnetic RFID border strips in the box for open transitions—peg them along the property line so the mower's bottom sensor stops cleanly.",
+      "question": "Can the Worx Landroid Vision WR208 cross a shared lawn border without a fence?"
+    },
+    {
+      "answer": "No. Husqvarna bundles 10 years of 4G LTE Automower Connect service with zero monthly fees on US 4G-equipped 115H units. You can adjust mowing schedules, pause during rain, and track GPS theft alerts remotely from anywhere, whereas Bluetooth-only mowers require standing within 100 feet.",
+      "question": "Does the Husqvarna Automower 115H (4G) require a paid cellular subscription?"
+    },
+    {
+      "answer": "Replace all three pivoting 0.6mm to 0.75mm razor blades every 4 to 6 weeks during peak growing months. Dull blades fray grass tips brown and raise battery draw by roughly 10%. Aftermarket 30-blade packs run $12 to $16 on Amazon, costing under $11 annually.",
+      "question": "How often do robotic mower razor blades need replacing on US lawns?"
+    },
+    {
+      "answer": "Surface-pegged wire sitting in thatch will get cut by hollow-tine aerators. Although grass roots pull pegged 16AWG cable roughly half an inch underground within two months, safe aeration requires burying wire 1.5 to 2 inches deep with a flat spade or wire-trenching tool during setup.",
+      "question": "Will core aeration damage the Husqvarna 115H or Worx WR147 boundary wire?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "segway-navimow-i105n-vs-navimow-i110n",
+    "one-large-robot-mower-vs-two-budget-mowers-multi-zone",
+    "single-disc-vs-dual-disc-robot-mower-cutting-width",
+    "best-rtk-antenna-roof-wall-pole-mounts"
+  ],
+  "amazonBrandsModels": [
+    "Worx Landroid Vision WR206",
+    "Husqvarna Automower 115H (4G)",
+    "Worx Landroid Vision WR208",
+    "Worx Landroid M WR147"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall 5-Year TCO",
+      "bestFor": "0.20–0.40 acre Tall Fescue or Bluegrass lawns with shade trees",
+      "brand": "Husqvarna",
+      "cons": [
+        "Requires 3–4 hours of perimeter wire installation",
+        "2.1Ah battery yields shorter 60-minute run cycles"
+      ],
+      "cuttingHeight": "2.0\"–3.6\"",
+      "maxSlope": "30% (16.5°)",
+      "name": "Husqvarna Automower 115H (4G)",
+      "navigationTech": "16AWG Boundary + Guide Wire, 4G LTE",
+      "priceTier": "$699–$1,099",
+      "pros": [
+        "2.0\"–3.6\" cut height suits cool-season US turf",
+        "4G cellular app control works reliably off-site",
+        "0.40-acre capacity lowers cost per square foot"
+      ],
+      "queryES": "Husqvarna Automower 115H 4G robot cortacesped cable perimetral",
+      "queryUS": "Husqvarna Automower 115H 4G robotic lawn mower",
+      "rivalComparison": "Compared with the Worx Landroid Vision WR208, the 115H (4G) doubles yard capacity to 0.40 acres, adds 1.2 inches of top cut height for fescue, and includes 4G cellular anti-theft tracking for roughly $200 to $300 less.",
+      "summary": "Built around a proven 16AWG perimeter loop and guide wire, the Husqvarna Automower 115H (4G) trades three hours of initial setup for dependable mowing under oak shade, damp twilight, and autumn leaves. Its 8.7-inch disc spins three 0.6mm razor blades across a 2.0-to-3.6-inch range—ideal headroom for US Tall Fescue and Kentucky Bluegrass. Drawing roughly 35 kWh/yr ($5.60 at $0.16/kWh) from an 18V 2.1Ah (38Wh) pack, its 5-year TCO totals near $977 at a $799 street price, saving $8,123 against weekly $65 lawn visits.",
+      "yardCapacity": "0.40 acres (17,424 sq ft)"
+    },
+    {
+      "badge": "Best Wire-Free Camera Pick",
+      "bestFor": "Flat sub-0.20 acre Bermuda or Zoysia yards with hard borders",
+      "brand": "Worx",
+      "cons": [
+        "2.4-inch max height scalps summer Tall Fescue",
+        "Optical camera loses accuracy in deep shade or dusk"
+      ],
+      "cuttingHeight": "1.2\"–2.4\"",
+      "maxSlope": "30% (16.5°)",
+      "name": "Worx Landroid Vision WR208",
+      "navigationTech": "Wire-Free Full HD V-SLAM Camera + RFID Strips",
+      "priceTier": "$999–$1,199",
+      "pros": [
+        "Zero perimeter wire trenching or splice repairs",
+        "Active camera dodges hoses, toys, and pets",
+        "Swappable 20V 4.0Ah PowerShare battery ecosystem"
+      ],
+      "queryES": "Worx Landroid Vision WR208 robot cortacesped sin cable camara",
+      "queryUS": "Worx Landroid Vision WR208 boundaryless robotic mower",
+      "rivalComparison": "Versus the wired Worx Landroid M WR147, the Vision WR208 removes wire-splice headaches and dodges pet toys dynamically, but gives up 0.05 acres of range, 5% slope grip, and 1.1 inches of cut height for $400 more.",
+      "summary": "Built for suburban lots with crisp concrete or mulch borders, the Worx Landroid Vision WR208 eliminates boundary wire using a Full HD neural-network camera. Setup takes 20 minutes, and its swappable 20V 4.0Ah (80Wh) PowerShare battery consumes roughly 28 kWh/yr ($4.48/yr). Its 1.2-to-2.4-inch cut height restricts optimal turf compatibility to Bermuda, Zoysia, or Ryegrass, while open grass borders with neighbors require magnetic RFID strips. Including 0.75mm blades and one replacement battery, 5-year TCO runs near $1,237 at a $1,099 street price.",
+      "yardCapacity": "0.20 acres (8,712 sq ft)"
+    },
+    {
+      "badge": "Best Budget & Steep Slope Value",
+      "bestFor": "Budget buyers with 0.15–0.25 acre yards and 35% banks",
+      "brand": "Worx",
+      "cons": [
+        "Wi-Fi-only telemetry drops out near property edges",
+        "Perimeter wire remains vulnerable to aerators and edgers"
+      ],
+      "cuttingHeight": "1.5\"–3.5\"",
+      "maxSlope": "35% (20.0°)",
+      "name": "Worx Landroid M WR147",
+      "navigationTech": "Boundary Wire + AIA + Cut-to-Edge Disc",
+      "priceTier": "$599–$699",
+      "pros": [
+        "Lowest 5-year TCO near $775 total cost",
+        "35% (20°) grade rating leads all four mowers",
+        "1.5\"–3.5\" cut range handles fescue and bermuda"
+      ],
+      "queryES": "Worx Landroid M WR147 robot cortacesped cable perimetral",
+      "queryUS": "Worx Landroid M WR147 robotic lawn mower 1/4 acre",
+      "rivalComparison": "Against the Husqvarna Automower 115H (4G), the Worx WR147 costs $150 to $200 less upfront and climbs steeper 35% banks, though it lacks 4G cellular tracking, covers 0.15 fewer acres, and leaves wider strips in tight side yards.",
+      "summary": "Priced near $599 to $699 on Amazon, the wired Worx Landroid M WR147 delivers the lowest 5-year ownership cost in this comparison. It manages 0.25 acres using AIA navigation and an offset Cut-to-Edge blade disc that trims closer to walls. Its 1.5-to-3.5-inch height dial serves both Southern Bermuda and Northern Tall Fescue, while its 35% (20-degree) slope rating leads all four contenders. Counting 29 kWh/yr power ($4.64/yr), 0.75mm blades, and one 4.0Ah battery, 5-year TCO lands near $775—breaking even in under three months.",
+      "yardCapacity": "0.25 acres (10,890 sq ft)"
+    },
+    {
+      "badge": "Compact Courtyard Option",
+      "bestFor": "Small sunlit townhome lawns under 6,500 sq ft",
+      "brand": "Worx",
+      "cons": [
+        "2.0Ah battery doubles recharge interruptions daily",
+        "Poor price-per-acre value compared to WR208 and 115H"
+      ],
+      "cuttingHeight": "1.2\"–2.4\"",
+      "maxSlope": "30% (16.5°)",
+      "name": "Worx Landroid Vision WR206",
+      "navigationTech": "Wire-Free Full HD V-SLAM Camera + RFID Strips",
+      "priceTier": "$949–$1,149",
+      "pros": [
+        "Fast 20-minute wire-free courtyard setup",
+        "Light 22 kWh/yr annual power draw",
+        "Active obstacle avoidance protects patio furniture"
+      ],
+      "queryES": "Worx Landroid Vision WR206 M600 robot cortacesped sin cable",
+      "queryUS": "Worx Landroid Vision WR206 M600 robotic mower",
+      "rivalComparison": "Compared directly with the Worx Landroid Vision WR208, the WR206 trims rated capacity by 25% and halves battery reserve from 4.0Ah to 2.0Ah for minimal price relief, making the WR208 stronger hardware value unless WR206 drops sharply.",
+      "summary": "Sharing the same neural-network camera hardware as the WR208, the Worx Landroid Vision WR206 scales down to 0.15 acres (6,534 sq ft) and a smaller 20V 2.0Ah (40Wh) PowerShare battery. While its 22 kWh/yr power draw ($3.52/yr) barely registers on utility bills, the half-size pack spends more daylight hours recharging on fragmented townhome yards. Mirroring the WR208's 1.2-to-2.4-inch cut ceiling and 30% slope cap, its ~$999 street price pushes 5-year TCO near $1,110 for tight courtyard footprints.",
+      "yardCapacity": "0.15 acres (6,534 sq ft)"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Pick Between Camera Vision and Boundary Wire for Your Lot",
+    "paragraphs": [
+      "Measure actual mowable grass in square feet before comparing features. Between 0.25 and 0.40 acres (10,890 to 17,424 sq ft), neither Worx Vision unit carries enough battery runtime to keep pace with spring growth—buy the Husqvarna Automower 115H (4G). On compact 0.15-to-0.25-acre yards with slopes above 30% (16.5°), the Worx Landroid M WR147's 35% traction rating prevents perimeter sliding.",
+      "Match grass species to cutting height next. If your yard grows Tall Fescue, St. Augustine, or Kentucky Bluegrass, skip the 2.4-inch ceiling on the WR206 and WR208 and choose the 3.6-inch Husqvarna 115H (4G) or 3.5-inch WR147. Reserve the Worx Vision WR208 strictly for warm-season Bermuda or Zoysia lawns under 0.20 acres bordered by concrete curbs, brick pavers, or distinct mulch beds.",
+      "Budget for five-year consumables rather than sticker price alone. Plan on $45 to $55 in 0.6mm–0.75mm razor blades, $20 to $30 in grid power at $0.16/kWh, and $70 to $95 for one replacement lithium battery in year three. Wired owners should also trench 16AWG cable 1.5 inches deep or keep $15 in waterproof gel connectors ready."
+    ]
+  },
+  "wordCount": 1622,
+  "readTimeMinutes": 8
+}

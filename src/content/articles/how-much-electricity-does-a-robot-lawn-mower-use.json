@@ -1,0 +1,169 @@
+{
+  "id": 25,
+  "type": "informational",
+  "cluster": "cost-and-roi-planning",
+  "slug": "how-much-electricity-does-a-robot-lawn-mower-use",
+  "primaryKeyword": "how much electricity does a robot lawn mower use",
+  "secondaryKeywords": [
+    "how much electricity does a robot lawn mower use guide",
+    "kwh utility math robot mower",
+    "us residential lawn automation",
+    "segway navimow i105n"
+  ],
+  "title": "How Much Electricity Does a Robot Lawn Mower Use Per Month?",
+  "metaDescription": "Exact kWh consumption math for 1/4-acre to 1-acre robotic mowers across US state electricity tariffs ($0.11 to $0.34/kWh), including standby dock draw.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "kWh Utility Math",
+  "directAnswer": "A residential robot lawn mower uses 4.5 to 19 kWh per month on typical 0.125- to 0.75-acre US lawns. At the $0.17/kWh national average, monthly charging and dock standby cost $0.77 to $3.23—or $0.50 to $6.46 across $0.11 to $0.34/kWh utility tiers—roughly 1% of a $50 to $110 per-visit lawn service.",
+  "keyTakeaways": [
+    "The 55 Wh Segway Navimow i105N uses 4.5–5.5 kWh monthly ($0.85 at $0.17/kWh).",
+    "Dock standby and boundary-wire loops draw 1.1 to 3.6 kWh monthly before mowing begins.",
+    "Steep 30%–80% slopes and dull 0.6mm–0.9mm blades raise monthly kWh by 15%–35%.",
+    "Annual electricity runs $6–$23, costing under half of one $50–$110 US lawn crew visit."
+  ],
+  "comparisonTable": {
+    "caption": "Monthly Robot Mower Electricity Use and Cost by US Yard Class",
+    "headers": [
+      "Model / Yard Class",
+      "Max Coverage",
+      "Battery Pack",
+      "Monthly kWh",
+      "Cost ($0.11 / $0.17 / $0.34/kWh)"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i105N",
+        "0.125 ac (5,445 sq ft)",
+        "55 Wh (2.55 Ah)",
+        "4.5–5.5 kWh",
+        "$0.55 / $0.85 / $1.70"
+      ],
+      [
+        "Mid-Size RTK/Vision",
+        "0.25 ac (10,890 sq ft)",
+        "95–110 Wh",
+        "6.5–8.5 kWh",
+        "$0.83 / $1.28 / $2.55"
+      ],
+      [
+        "Husqvarna Automower 115H (4G)",
+        "0.40 ac (17,424 sq ft)",
+        "36 Wh (2.0 Ah)",
+        "7.5–9.5 kWh",
+        "$0.94 / $1.45 / $2.89"
+      ],
+      [
+        "Mammotion LUBA 2 AWD 3000",
+        "0.75 ac (32,670 sq ft)",
+        "259.2 Wh (12 Ah)",
+        "15.0–19.0 kWh",
+        "$1.87 / $2.89 / $5.78"
+      ],
+      [
+        "Large Estate AWD",
+        "1.25 ac (54,450 sq ft)",
+        "259–320 Wh",
+        "21.0–26.0 kWh",
+        "$2.59 / $4.00 / $7.99"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "The Navimow i105N's 80W power brick pulls peak load only during bulk charging (~90 minutes). Multiplying 80W by 24 hours falsely inflates monthly bills tenfold.",
+        "title": "Why Charger Wattage Misleads Homeowners"
+      },
+      "heading": "How Battery Capacity and Dock Standby Drive Monthly kWh",
+      "id": "monthly-kwh-math-by-yard-size",
+      "paragraphs": [
+        "Determining how much electricity does a robot lawn mower use starts with battery watt-hours (Wh) rather than peak charger wattage. Multiply voltage by amp-hours—such as the Segway Navimow i105N's 21.6V, 2.55 Ah battery (55 Wh) or the Husqvarna Automower 115H (4G)'s 18V, 2.0 Ah pack (36 Wh)—then divide by an 83% AC-to-DC efficiency factor to get wall-outlet draw per cycle.",
+        "Active charging is only half the equation. A base station pulls 1.5W to 5W continuously for battery maintenance, RTK reference links, or boundary-wire signals, adding 1.1 to 3.6 kWh monthly. On a 0.125-acre (5,445 sq ft) lawn running 40 cycles per month, the Navimow i105N draws roughly 2.7 kWh for mowing plus 1.8 kWh for standby, totaling 4.5 to 5.5 kWh."
+      ]
+    },
+    {
+      "bullets": [
+        "Scalping below 1.5 inches or cutting over one-third of blade height raises motor amps 20%.",
+        "Sustained 25%–80% (14°–38°) slopes reduce battery runtime per charge by up to 30%.",
+        "Dull 0.6mm–0.9mm steel blades increase cutting-disc drag by 10%–15%.",
+        "Morning dew clumps clippings under decks, triggering earlier recharge cycles."
+      ],
+      "heading": "Why Slopes, Cutting Height, and Blade Thickness Spike Energy Draw",
+      "id": "turf-resistance-slopes-and-blade-drag",
+      "paragraphs": [
+        "Equal acreage never guarantees equal kWh bills because grass species and terrain govern motor amperage. Cutting 3.5- to 4.0-inch tall fescue or St. Augustine grass creates much higher disc drag than trimming 1.2-inch Bermuda. Steep grades amplify that demand: climbing 30% (17°) to 80% (38°) inclines forces drive motors to pull peak current, shortening per-charge runtime.",
+        "Hardware sizing is critical on hilly 0.5- to 0.75-acre (21,780 to 32,670 sq ft) lots. The Mammotion LUBA 2 AWD 3000 pairs dual cutting discs with a 259.2 Wh (21.6V, 12 Ah) pack, averaging 15 to 19 kWh monthly on steep terrain. Across all models, replacing nicked 0.6mm–0.9mm razor blades monthly prevents grass shredding that spikes motor draw."
+      ]
+    },
+    {
+      "heading": "Monthly Operating Costs Across US Utility Tiers ($0.11 to $0.34/kWh)",
+      "id": "us-electricity-rate-breakdown",
+      "paragraphs": [
+        "Because robotic mowers draw single-digit to low-teen kilowatt-hours, regional US utility tariffs produce small dollar differences. In low-rate states averaging $0.11/kWh, a 5 kWh compact schedule costs $0.55 monthly, while a 17 kWh AWD setup costs $1.87. At the $0.17/kWh national residential average, those bills sit at $0.85 and $2.89—less than one gallon of gas.",
+        "Homeowners on $0.34/kWh time-of-use plans in California or New England pay $1.70 monthly for a 5 kWh compact mower and $5.78 for a 17 kWh estate unit. Scheduling mowing and charging outside 4 PM to 9 PM peak windows trims coastal utility bills by 20% to 35% while keeping lithium-ion cells cooler during 95°F summer afternoons."
+      ]
+    },
+    {
+      "bullets": [
+        "Enable rain sensors so wet turf never doubles rolling resistance.",
+        "Reduce mowing frequency during July–August heat when grass growth slows.",
+        "Clean charging contacts monthly to prevent resistance heat loss."
+      ],
+      "heading": "Boundary Wire Loops vs. RTK Navigation: Pathing Energy Losses",
+      "id": "wire-free-rtk-vs-boundary-loop-efficiency",
+      "paragraphs": [
+        "Guidance technology alters monthly kWh almost as much as square footage. Boundary-wire robots like the Husqvarna Automower 115H (4G) follow pseudo-random bounce paths across a 0.4-acre (17,424 sq ft) yard. Although its 36 Wh battery is compact, constant 3W to 5W perimeter-loop transmission and 25% to 35% overlapping passes push consumption to 7.5–9.5 kWh monthly.",
+        "Systematic RTK-GPS and vision mowers—such as the Segway Navimow i105N and Mammotion LUBA 2 AWD 3000—stripe turf in parallel lanes with minimal overlap. Removing the buried loop transmitter drops standby draw to 1.5W–2.5W while cutting daily runtime hours. On comparable 0.25-acre lawns, systematic routing saves 1.5 to 3.0 kWh monthly and reduces wheel-gearbox wear."
+      ]
+    },
+    {
+      "callout": {
+        "body": "On a 0.4-acre lawn at $0.17/kWh, 5 years of electricity (~$50) plus blades and one battery swap (~$300) costs less than four $90 crew visits.",
+        "title": "5-Year Utility & Service Reality Check"
+      },
+      "heading": "5-Year Energy Economics vs. Gas Mowers and US Lawn Crews",
+      "id": "robot-mower-kwh-vs-gas-and-lawn-services",
+      "paragraphs": [
+        "Evaluating a five-year total cost of ownership (TCO) puts robotic electricity into clear financial perspective. Across a typical seven-month US mowing season from April to October, residential robot mowers consume 35 to 133 kWh annually—just $6 to $23 per year at $0.17/kWh. Over five full years, $30 to $115 in electricity remains a tiny fraction of ownership cost.",
+        "Conversely, hiring a US lawn service at $50 to $110 per visit runs $200 to $440 monthly, or $7,000 to $15,400 over five 35-week seasons. Gas mowers also consume $40 to $180 annually in fuel, oil, and spark plugs. Even adding $30 yearly for 0.6mm–0.9mm blades and one year-four battery swap, robotic mowing wins decisively."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Continuous dock standby draws minimal power, typically 1.5W to 5W when idle. Over a 720-hour month, that baseline equals 1.1 to 3.6 kWh, costing just $0.19 to $0.61 at the $0.17/kWh US average. Unplugging the station daily saves pennies while risking battery deep-discharge during warm-weather storage.",
+      "question": "Does leaving a robot mower dock plugged in waste electricity?"
+    },
+    {
+      "answer": "An AWD unit like the Mammotion LUBA 2 AWD 3000 climbing 30% to 80% (17° to 38°) slopes typically consumes 20% to 35% more monthly kWh than a flat-yard model of equal acreage. Expect 15 to 19 kWh monthly on hilly 0.75-acre lawns, costing $2.55 to $3.23 at $0.17/kWh.",
+      "question": "How much extra electricity does an AWD mower use on hills?"
+    },
+    {
+      "answer": "Yes. Outside the active growing season, charge the mower's lithium-ion battery to 60%–80%, power the unit off, and store both the robot and power supply indoors above 40°F. Unplugging the dock for five winter months eliminates standby kWh draw and protects circuit boards from freezing condensation.",
+      "question": "Should I unplug my robot mower dock for the winter?"
+    },
+    {
+      "answer": "Setting cutting height to 3.5–4.0 inches for tall fescue actually reduces monthly kWh compared with scalping at 1.2–1.5 inches, provided frequent mowing trims only the top third of the grass blade. Lower stem resistance keeps brushless motor amps down and extends runtime between charges.",
+      "question": "Do taller cutting heights of 3.5 to 4.0 inches increase kWh?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-robot-lawn-mowers-under-1500",
+    "best-robot-lawn-mowers-under-800",
+    "robot-lawn-mower-vs-lawn-care-service-5-year-cost",
+    "where-to-mount-rtk-reference-antenna-best-signal"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Mammotion LUBA 2 AWD 3000",
+    "Husqvarna Automower 115H (4G)"
+  ],
+  "wordCount": 1199,
+  "readTimeMinutes": 6
+}

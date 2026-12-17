@@ -1,0 +1,168 @@
+{
+  "id": 172,
+  "type": "informational",
+  "cluster": "installation-and-yard-setup",
+  "slug": "mapping-narrow-side-yards-and-urban-canyon-corridors",
+  "primaryKeyword": "robot lawn mower narrow side yard corridor setup",
+  "secondaryKeywords": [
+    "robot lawn mower narrow side yard corridor setup guide",
+    "tight side-yard setup robot mower",
+    "us residential lawn automation",
+    "dreame roboticmower a1 pro"
+  ],
+  "title": "Mapping Narrow Side Yards Between Two-Story Houses (Corridor Tips)",
+  "metaDescription": "How 4-foot-wide side alleys block RTK satellites—pairing vision-assisted channels, 3D LiDAR, or offset guide wires to keep side grass trimmed.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Tight Side-Yard Setup",
+  "directAnswer": "A reliable robot lawn mower narrow side yard corridor setup between two-story US homes requires 36 to 40 inches of unobstructed turf for transit and 48 inches for multi-pass mowing. Because 22-foot eaves block satellite signals, use 3D LiDAR units like the Dreame Roboticmower A1 Pro or vision-fused RTK, keeping annual electricity under $15 at $0.16/kWh.",
+  "keyTakeaways": [
+    "Measure net turf past AC pads and splash blocks: 39.4 in. minimum for RTK-vision channels, 34 in. for LiDAR transit.",
+    "Two-story facades create 12–30 in. GPS multipath drift unless 3D LiDAR or 140° camera fusion anchors tracking.",
+    "Drainage swales pitch 12–22% (7°–12°); pair 45% (24°) traction with 0.75mm–0.9mm blades to avoid wet-clay rutting.",
+    "Automating side alleys avoids $50–$110/visit crew fees while drawing $12–$24/year in electricity at $0.11–$0.34/kWh US rates."
+  ],
+  "comparisonTable": {
+    "caption": "Side-Yard Corridor Specs & 5-Year Economics (Two-Story US Lots)",
+    "headers": [
+      "System / Model",
+      "Min. Clear Width",
+      "Two-Story Wall Stability",
+      "Max Slope & Cut Height",
+      "Price & 5-Yr Power"
+    ],
+    "rows": [
+      [
+        "Legacy Perimeter Wire",
+        "28–34 in. wire gap",
+        "Immune to wall shadow",
+        "25–35% (14°–19°); 1.2–2.4 in.",
+        "$750–$1,100 + $180 repairs"
+      ],
+      [
+        "RTK-Only (No Vision)",
+        "48+ in. safe buffer",
+        "Poor (12–30 in. drift)",
+        "30–40% (17°–22°); 1.6–3.6 in.",
+        "$1,200–$1,800 + trimming"
+      ],
+      [
+        "Segway Navimow i110N",
+        "39.4 in. (1 m) channel",
+        "High (RTK + 140° Vision)",
+        "30% (16°); 2.0–3.6 in.",
+        "$1,099–$1,299; ~$75 / 5 yrs"
+      ],
+      [
+        "MOVA 1000 LiDAR",
+        "32–36 in. transit gap",
+        "High (360° LiDAR + AI)",
+        "45% (24°); 0.8–2.4 in.",
+        "$799–$1,299; ~$65 / 5 yrs"
+      ],
+      [
+        "Dreame Roboticmower A1 Pro",
+        "34–38 in. transit gap",
+        "High (1 cm 3D LiDAR)",
+        "45% (24°); 1.2–2.8 in.",
+        "$1,400–$1,999; ~$90 / 5 yrs"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Before buying an RTK-hybrid mower like the Segway Navimow i110N, plan to mount its reference antenna above the second-story fascia or on a backyard post with 110°+ open sky—never inside the shadowed side alley.",
+        "title": "Roof-Fascia RTK Antenna Placement"
+      },
+      "heading": "Why Two-Story Setbacks Disrupt Satellite Positioning",
+      "id": "two-story-canyon-signal-geometry",
+      "paragraphs": [
+        "Suburban US side-yard setbacks typically span 5 to 10 feet between 20-to-28-foot two-story walls, leaving less than 40° of open zenith sky. Pure RTK-GPS receivers lose satellite lock inside these narrow canyons and suffer multipath reflections off stucco, vinyl, or aluminum siding, shifting virtual boundary lines 12 to 30 inches onto concrete footings or mulch beds.",
+        "Modern US residential lawn automation bypasses canyon drift through optical and laser localization. The Dreame Roboticmower A1 Pro maps fences, walls, and HVAC condensers using 360°×59° 3D LiDAR (70-meter range, 1 cm precision) with zero sky view required. Similarly, the MOVA 1000 LiDAR pairs 3D scanning with AI vision, while the Segway Navimow i110N bridges GPS shadows with its 140° VisionFence camera."
+      ]
+    },
+    {
+      "bullets": [
+        "Dreame A1 Pro (8.7-in. cut): reserve 36 in. for transit, 48+ in. for U-turn stripes.",
+        "MOVA 1000 LiDAR (7.9-in. cut): navigates 32–36 in. pinch points with 3D obstacle avoidance.",
+        "Install flush pavers along gravel beds to protect 0.6mm–0.9mm blades from stone chips."
+      ],
+      "heading": "Measuring Net Corridor Width Past AC Pads and Downspouts",
+      "id": "corridor-width-and-obstacle-clearances",
+      "paragraphs": [
+        "A 6-foot property setback rarely provides 72 inches of mowable grass. Foundation aprons (8–12 inches), HVAC condenser pads (24–30 inches), gas meters, and downspout splash blocks routinely compress usable turf to 34–44 inches. Measure every pinch point 6 inches above grade, where outer bumper shells and deck housings clear walls.",
+        "Separate transit links from active mowing zones when planning geometry. Segway requires at least 39.4 inches (1 meter) width and 15.7 inches vertical clearance for a Navimow i110N mapped channel. Although its 7.1-inch cutting disc fits tighter gaps physically, any strip under 44 inches works best as a single-pass corridor rather than a multi-turn zone."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Schedule narrow corridors between 11:00 AM and 4:00 PM after shaded dew evaporates, and lock rain delays for 4–6 hours post-storm so lugged tires never carve ruts into soft swale clay.",
+        "title": "Prevent Wet-Swale Turf Rutting"
+      },
+      "heading": "Managing Side-Yard Drainage Swales, Shade Turf, and Gates",
+      "id": "grading-swales-gates-and-turf-health",
+      "paragraphs": [
+        "Builders grade V-shaped drainage swales between two-story houses at 12% to 22% side slopes (7° to 12°) to channel storm runoff away from foundations. Damp clay under deep eaves causes rear-drive mowers rated for 30% (16°) slopes—like the Navimow i110N—to crab sideways. Mowers rated to 45% (24°) with aggressive tread, including the MOVA 1000 LiDAR and Dreame A1 Pro, track straighter across swale troughs.",
+        "Heavy shade also stresses tall fescue and St. Augustine grass, making clean shearing vital against brown patch fungus. Raise cutting heights toward 2.5 to 3.5 inches where supported (up to 2.8\" on the A1 Pro, 3.6\" on the i110N) and swap 0.75mm–0.9mm razor blades every 45–60 days. Keep fence gate openings at 38+ inches or add a hinged flap."
+      ]
+    },
+    {
+      "bullets": [
+        "Set alleys narrower than 40 in. as transit-only links connecting front and back lawns.",
+        "Add 4-in. virtual no-go buffers around recessed sprinkler heads and PVC cleanouts.",
+        "Trim deep-shade corridor schedules to 2–3 passes weekly to prevent tire wear."
+      ],
+      "heading": "Step-by-Step Mapping Protocol for Tight Side-Yard Alleys",
+      "id": "mapping-workflow-for-tight-passages",
+      "paragraphs": [
+        "Begin this tight side-yard setup robot mower protocol on dry turf freshly cut to 2.5 inches so LiDAR and cameras detect crisp lawn-to-hardscape edges. Steer the mower manually via Bluetooth down the corridor centerline at half speed, maintaining an 8-inch buffer from rough brick siding and 12 inches from pop-up irrigation heads or exposed utility boxes.",
+        "Once the perimeter saves, divide the alley into a dedicated sub-zone inside the app with independent schedule and height settings. On a Dreame Roboticmower A1 Pro or MOVA 1000 LiDAR, turn off edge-hugging border cuts beside chain-link fences where wire loops snag bumpers, then verify two dry test runs before activating daily automation."
+      ]
+    },
+    {
+      "heading": "Five-Year TCO: Automated Corridors vs. US Lawn Crews",
+      "id": "five-year-tco-side-yard-automation",
+      "paragraphs": [
+        "Across a 0.25-to-0.50-acre US lot (10,890–21,780 sq ft), lawn crews charge $50 to $110 per visit over 28 to 32 annual cuts ($1,400–$3,520/year). Crews routinely skip locked 36-inch side gates or gouge drainage swales with heavy 36-inch stand-on decks, forcing homeowners to drag a walk-behind mower or string trimmer down narrow alleys every weekend.",
+        "Executing this robot lawn mower narrow side yard corridor setup guide captures full five-year labor savings. Charging a 2.5 Ah (MOVA 1000) to 5.1 Ah (Navimow i110N) lithium pack uses 75–130 kWh yearly—just $12–$21/year at the $0.16/kWh US average ($8–$44 across $0.11–$0.34/kWh tiers). Factoring $35/year for blades and one $150 battery pack in year four, five-year savings exceed $5,500."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "For single-pass transit with blades paused, 32 to 36 inches clears most 7.1-to-8.7-inch-deck mowers. Segway specifies 39.4 inches (1 meter) minimum for Navimow i110N mapped channels. To mow full back-and-forth stripes with safe wall buffers, keep at least 48 inches of clear turf.",
+      "question": "What is the minimum width for a robot mower side-yard corridor?"
+    },
+    {
+      "answer": "Two-story eaves cut sky visibility below 40° and bounce GPS signals off stucco, glass, or metal siding—producing 12 to 30 inches of multipath drift. Mounting the RTK antenna above your roofline solves many dropouts, or choose 3D LiDAR models like the Dreame A1 Pro or MOVA 1000.",
+      "question": "Why does my RTK mower lose positioning between two-story houses?"
+    },
+    {
+      "answer": "If the latch opening measures under 36 inches or stays locked, split the front and rear yards into separate drop-in zones, or frame a 16-inch-tall by 26-inch-wide hinged pet flap at the bottom of a wood fence panel for automatic daily passage.",
+      "question": "How do I route a robot mower past a locked side-yard gate?"
+    },
+    {
+      "answer": "Very little: a 2.5 Ah to 5.1 Ah battery mower uses roughly 75 to 130 kWh per year on a quarter-to-half-acre US property. At the $0.16/kWh national average, annual power runs $12 to $21—or $8 to $44 across $0.11 to $0.34/kWh utility markets.",
+      "question": "How much electricity does side-yard corridor mowing add annually?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "yard-prep-checklist-before-day-1-roots-holes-grates",
+    "diy-perimeter-boundary-wire-staking-vs-trenching-guide",
+    "how-to-install-guide-wire-husqvarna-gardena",
+    "how-to-find-and-repair-broken-boundary-wire"
+  ],
+  "amazonBrandsModels": [
+    "Dreame Roboticmower A1 Pro",
+    "MOVA 1000 LiDAR",
+    "Segway Navimow i110N"
+  ],
+  "wordCount": 1221,
+  "readTimeMinutes": 6
+}

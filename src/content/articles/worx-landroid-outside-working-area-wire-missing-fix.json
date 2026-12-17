@@ -1,0 +1,162 @@
+{
+  "id": 90,
+  "type": "informational",
+  "cluster": "brand-and-model-reviews",
+  "slug": "worx-landroid-outside-working-area-wire-missing-fix",
+  "primaryKeyword": "worx landroid wire missing outside working area fix",
+  "secondaryKeywords": [
+    "worx landroid wire missing outside working area fix guide",
+    "worx troubleshooting robot mower",
+    "us residential lawn automation",
+    "304 stainless steel wheel spikes for worx landroid m/l"
+  ],
+  "title": "Fixing Worx Landroid 'Wire Missing' & 'Outside Working Area'",
+  "metaDescription": "Step-by-step short-loop power supply test, corroded dock pin cleaning, and wheel-slip slope adjustments for WR147 and WR155 owners.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Worx Troubleshooting",
+  "directAnswer": "To fix a Worx Landroid 'Wire Missing' error, unplug the base, measure loop resistance with a multimeter (healthy loops read 2–15 ohms), trace breaks using a Kolsol F02 Underground Wire Locator, and splice with 3M Scotchlok 314 Waterproof Gel Connectors. For 'Outside Working Area' faults, pull the perimeter wire 12 inches inside slopes and bolt on wheel spikes.",
+  "keyTakeaways": [
+    "Healthy 500–900 ft Worx Landroid boundary loops measure 2–15 ohms; readings above 50 ohms or OL confirm corroded splices or snapped copper.",
+    "Swapping twist-on wire nuts for 3M Scotchlok 314 Waterproof Gel Connectors ($18/20-pack) stops moisture oxidation across US freeze-thaw cycles.",
+    "Bolting on 304 Stainless Steel Wheel Spikes ($32–$38) prevents rear-tire skidding on wet 20%–35% (11°–20°) slopes that causes 'Outside Working Area' shutoffs.",
+    "A $95 DIY diagnostic and traction kit avoids $150 dealer visits and protects $1,540–$2,660 in annual US mowing savings."
+  ],
+  "comparisonTable": {
+    "caption": "Worx Landroid Boundary Fault Diagnostics, Hardware Fixes, and US Cost Benchmarks",
+    "headers": [
+      "Fault / Symptom",
+      "Diagnostic Threshold",
+      "Recommended Hardware Fix",
+      "Estimated US Cost"
+    ],
+    "rows": [
+      [
+        "Wire Missing (Base LED Fault)",
+        "Loop > 50 ohms or OL (open break)",
+        "Kolsol F02 Locator + 3M Scotchlok 314",
+        "$55–$68 DIY kit"
+      ],
+      [
+        "Intermittent Wire Missing (Wet Turf)",
+        "20–120 ohms moisture corrosion drift",
+        "Replace wire nuts with 3M Scotchlok 314",
+        "$15–$22 (20-pack)"
+      ],
+      [
+        "Outside Working Area (Slope > 20%)",
+        "Rear tires skid past 12-in margin",
+        "304 Stainless Steel Wheel Spikes (M/L)",
+        "$32–$38 (pair)"
+      ],
+      [
+        "Outside Working Area (Flat Lawn)",
+        "Deck < 2.0 in or reversed island loop",
+        "Raise deck to 2.8–3.5 in; swap polarity",
+        "$0 adjustment"
+      ],
+      [
+        "Base Station Power / Transformer Drop",
+        "< 20V DC at charging paddles",
+        "Reset outdoor GFCI; verify 18–32 kWh/yr draw",
+        "$0–$65 replacement"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Zero multimeter probes together first so 0.2–0.5 ohms of test-lead resistance does not skew low-ohm readings.",
+        "Unplug both perimeter leads from the charging dock before testing; attached circuit boards distort resistance measurements.",
+        "Inspect the 2-foot zone behind the base station first, where string trimmers and core aerators most frequently nick wire."
+      ],
+      "heading": "Isolating 'Wire Missing' Faults at the Base Station Before Digging",
+      "id": "ohm-testing-base-station-loop",
+      "paragraphs": [
+        "Before pulling up buried wire across a 1/4-acre or 1/2-acre US yard, disconnect both boundary terminals from the Worx Landroid base and measure DC resistance with a digital multimeter. A continuous 500-to-900-foot loop of 18 AWG copper wire reads 2 to 15 ohms. Readings over 50 ohms point to an oxidized splice, whereas OL indicates a clean break. Also verify 20V–24V DC at the charging paddles and confirm the outdoor GFCI outlet has not tripped; a Landroid draws only 18–32 kWh per year ($2.50–$10.88 annually at $0.11–$0.34/kWh).",
+        "Run a two-minute isolation test by clamping a 10-foot scrap of 18 AWG wire directly into the base station terminals. If the status LED switches to steady green, the transformer, charging tower, and PCB are working properly and the break sits out in the lawn. If the fault LED persists on the 10-foot test loop, replace the power brick or base circuit board."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Chain-link fences, galvanized edging, and buried sprinkler valves couple RF signals across small wire gaps. Lower the Kolsol F02 transmitter gain by 30% and hold the wand perpendicular to the wire path so nearby metal does not mask the exact break point.",
+        "title": "Prevent False Signal Bleed Near Metal Edging"
+      },
+      "heading": "Pinpointing Buried Breaks with the Kolsol F02 Underground Wire Locator",
+      "id": "tracing-underground-breaks-rf-locator",
+      "paragraphs": [
+        "Guessing where a dog, gopher, or aeration tine severed your boundary loop wastes entire weekends. Using a Kolsol F02 Underground Wire Locator ($38–$48 on Amazon), clip the red transmitter lead onto one disconnected boundary leg and push a clean screwdriver into damp soil for the black ground clip. Leave the opposite boundary leg unhooked so the RF tone cannot loop backward around the yard.",
+        "Walk the perimeter slowly with the handheld inductive wand held 1 to 2 inches above the turf canopy. The receiver emits a steady audio tone directly above intact copper until passing the break, where volume drops sharply within a 3-inch to 6-inch window. Repeat the walk from the opposite terminal leg to catch double breaks caused by edging spades or trenchers."
+      ]
+    },
+    {
+      "bullets": [
+        "Never strip insulation before inserting wire into 3M Scotchlok 314 ports; internal brass U-contacts slice jackets cleanly.",
+        "Splice in a 12-inch slack jumper whenever tensioned wire snaps so winter frost heave cannot pull the joint apart.",
+        "Confirm 2–15 ohms back at the base station before hammering turf flaps closed."
+      ],
+      "heading": "Permanent Weatherproof Splices Using 3M Scotchlok 314 Gel Connectors",
+      "id": "waterproof-splicing-and-burial-depth",
+      "paragraphs": [
+        "Standard twist-on wire nuts and vinyl electrical tape fail rapidly in irrigated US lawns. Ground moisture wicks along copper strands, forming green copper-oxide corrosion that drives loop resistance above 50 ohms and triggers recurring 'Wire Missing' shutdowns after every thunderstorm or sprinkler cycle.",
+        "Use 3M Scotchlok 314 Waterproof Gel Connectors ($15–$22 per 20-pack on Amazon) for permanent underground repairs. Push unstripped wire ends flush into the translucent housing—two ports for a straight splice or three ports when adding a short jumper—and crimp the blue cap flat with slip-joint pliers. Mineral-oil gel seals the brass blades watertight. Stake the repaired span flush at 0 inches or tuck it 1.5 to 2.0 inches deep."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Crossing the two parallel feeder wires leading to a tree or flowerbed island reverses the magnetic phase, tricking the mower into reading the entire interior yard as 'Outside Working Area.' Keep both feeder wires parallel and touching under the same turf stake.",
+        "title": "Verify Island Loop Polarity After Any Repair"
+      },
+      "heading": "Stopping 'Outside Working Area' Errors on Wet US Turf and Slopes",
+      "id": "fixing-outside-working-area-slope-traction",
+      "paragraphs": [
+        "Unlike 'Wire Missing,' an 'Outside Working Area' alert means the base signal is active, but the Landroid's front or rear Hall-effect sensors crossed outside the perimeter loop. On Worx M and L models (WR140, WR147, WR155), smooth OEM plastic tires lose traction on slopes steeper than 20% (11°) or during heavy morning dew, causing the rear axle to skid 4 to 8 inches past the wire during sharp turns.",
+        "Two physical upgrades solve traction overshoot permanently. First, bolt 304 Stainless Steel Wheel Spikes for Worx Landroid M/L ($32–$38 on Amazon) onto the rear drive hubs to restore mechanical bite up to the rated 35% (20°) grade. Second, raise the cutting height from 1.6 inches to 2.8–3.5 inches in dense tall fescue or St. Augustine so deck belly drag cannot push the mower sideways, and keep wires 12 inches back from concrete curbs."
+      ]
+    },
+    {
+      "heading": "5-Year TCO Math: DIY Boundary Repairs vs. US Lawn Care Services",
+      "id": "diy-repair-budget-vs-lawn-service-tco",
+      "paragraphs": [
+        "Investing once in proper diagnostic hardware keeps robotic lawn care economics strongly in your favor. A complete homeowner troubleshooting kit—a Kolsol F02 Underground Wire Locator ($42), a 20-pack of 3M Scotchlok 314 Waterproof Gel Connectors ($18), and 304 Stainless Steel Wheel Spikes ($35)—costs roughly $95 total and lasts for years, beating a single $125–$185 dealer perimeter-wire service visit.",
+        "Over five years, hiring a US residential mowing crew at $55–$95 per weekly cut across a 28-week growing season totals $7,700 to $13,300 ($1,540–$2,660 annually). By comparison, a $1,099 Worx Landroid plus $50 in 5-year electricity (40Wh–80Wh battery pack), $125 in 0.75mm replacement razor blades, and your $95 DIY repair kit equals roughly $1,369 in five-year TCO—delivering over $6,300 in net homeowner savings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Factory rain sensors pause mowing during downpours, yet morning dew still makes smooth OEM tires skid on slopes over 20% (11°). Installing 304 Stainless Steel Wheel Spikes for Worx Landroid M/L and shifting start times to 9:30 AM keeps rear traction locked inside the 12-inch perimeter setback.",
+      "question": "Can a Worx Landroid mow damp grass without triggering 'Outside Working Area'?"
+    },
+    {
+      "answer": "Worx Hall-effect sensors reliably detect 18 AWG boundary wire buried up to 2.0 inches deep in US loam or clay soil. Burying wire deeper than 3.0 inches attenuates the magnetic field, especially near steel-reinforced concrete driveways, leading to intermittent 'Wire Missing' alerts or boundary overshoot.",
+      "question": "How deep can I bury Worx Landroid boundary wire without losing signal?"
+    },
+    {
+      "answer": "Rainwater seeps into unsealed twist-on wire nuts or nicked jackets, creating a high-resistance ground fault that bleeds perimeter signal into damp soil. Measure loop resistance after rain—anything above 20 ohms signals corroded copper—and rebuild every exposed joint using 3M Scotchlok 314 Waterproof Gel Connectors.",
+      "question": "Why does 'Wire Missing' appear only after heavy rainstorms?"
+    },
+    {
+      "answer": "No. Because a Worx Landroid weighs only 20–24 lbs, 2.0mm-thick 304 stainless steel spikes act like light micro-aeration rather than tearing runners. Set cutting height to 2.5–3.2 inches on Bermuda or 3.0–3.8 inches on St. Augustine to eliminate belly drag and protect turf stolons.",
+      "question": "Will 304 stainless steel wheel spikes tear up St. Augustine or Bermuda turf?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "segway-navimow-i105n-review",
+    "mammotion-luba-rtk-relocation-and-map-shift-rules",
+    "segway-navimow-x3-series-review",
+    "how-much-electricity-does-a-robot-lawn-mower-use"
+  ],
+  "amazonBrandsModels": [
+    "304 Stainless Steel Wheel Spikes for Worx Landroid M/L",
+    "Kolsol F02 Underground Wire Locator",
+    "3M Scotchlok 314 Waterproof Gel Connectors"
+  ],
+  "wordCount": 1390,
+  "readTimeMinutes": 6
+}

@@ -1,0 +1,164 @@
+{
+  "id": 186,
+  "type": "informational",
+  "cluster": "cost-and-roi-planning",
+  "slug": "resale-value-and-used-robot-lawn-mower-buying-guide",
+  "primaryKeyword": "buying a used robot lawn mower depreciation and checklist",
+  "secondaryKeywords": [
+    "buying a used robot lawn mower depreciation and checklist guide",
+    "depreciation & used math robot mower",
+    "us residential lawn automation",
+    "segway navimow i105n"
+  ],
+  "title": "Robot Mower Resale Value & Used Buying Checklist (Avoid Lemons)",
+  "metaDescription": "How fast robotic mowers depreciate, how to check battery cycles and PIN/cloud unbinding before buying used, and when new sub-$1,000 models beat used deals.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Depreciation & Used Math",
+  "directAnswer": "Buying a used robot lawn mower typically saves 35% to 55% off MSRP, as first-year depreciation drops $300 to $750 off models like the Segway Navimow i105N, Husqvarna Automower 115H (4G), and Worx Landroid M WR147. Before paying cash, verify battery cycle counts, wheel-motor amperage, RTK or 4G account unbinding, and charging-station voltage to avoid $250–$450 repairs.",
+  "keyTakeaways": [
+    "First-year depreciation cuts 35%–45% off retail price, while 2- to 3-year-old boundary-wire mowers routinely trade 50%–62% below MSRP.",
+    "Budget $110–$220 immediately for an OEM lithium pack if runtime drops below 75% capacity or exceeds 500 cycles.",
+    "A clean $525 used unit replaces $1,700–$2,500 in seasonal US lawn crew visits ($65/cut), paying back inside 9 weeks.",
+    "Require live app unbinding before paying; cloud-locked Segway, Husqvarna, or Worx chassis can need $180 dealer resets."
+  ],
+  "comparisonTable": {
+    "caption": "US Used Robot Mower Depreciation, Specs, and Repair Benchmarks",
+    "headers": [
+      "Model or Part",
+      "New US Price",
+      "Year-2 Resale",
+      "Yard & Slope Spec",
+      "Primary Used Risk"
+    ],
+    "rows": [
+      [
+        "Segway Navimow i105N",
+        "$999",
+        "$550–$650",
+        "0.125 ac, 30% (17°), 2.0\"–3.6\"",
+        "Missing RTK base or cloud lock"
+      ],
+      [
+        "Husqvarna Automower 115H (4G)",
+        "$999–$1,199",
+        "$480–$620",
+        "0.4 ac, 30% (17°), 2.0\"–3.6\"",
+        "PIN lock or dead 4G plan"
+      ],
+      [
+        "Worx Landroid M WR147",
+        "$999",
+        "$420–$540",
+        "0.25 ac, 35% (20°), 1.5\"–3.5\"",
+        "80Wh battery sag & wheel gears"
+      ],
+      [
+        "OEM Lithium Battery Pack",
+        "$110–$220",
+        "Consumable",
+        "50–108 Wh, 500–800 cycles",
+        "Swollen cells or <70% capacity"
+      ],
+      [
+        "Rear Wheel Motor Assembly",
+        "$140–$260",
+        "+$90 labor",
+        "Brushless DC, 1.5–3.0A load",
+        "Shaft seal water intrusion"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "How Robot Mower Depreciation Works in US Markets",
+      "id": "us-robot-mower-depreciation-curve",
+      "paragraphs": [
+        "Robotic mowers shed value faster than gas walk-behinds because lithium cells age by calendar year and navigation hardware evolves quickly. Expect 35%–45% depreciation after one season and 50%–62% after two or three seasons. Across US Facebook Marketplace and eBay listings, a $999 Segway Navimow i105N or Husqvarna Automower 115H (4G) typically lands between $480 and $650 after 50 weeks of active mowing.",
+        "Compare that against US lawn service rates of $55 to $95 per weekly visit, or $1,500 to $2,400 across a 26-week season on 0.25-acre to 0.4-acre lots. Buying a healthy used bot for $550 plus $16 in fresh 0.75mm titanium blades and $14 in annual electricity ($0.16/kWh average) recovers your hardware outlay in eight to ten weekly cuts."
+      ]
+    },
+    {
+      "bullets": [
+        "Test a 10-minute climb on a 25%–30% (14°–17°) slope to expose slipping treads or stalling wheel motors.",
+        "Check breather vents and underbody pins for grass-juice stains caused by pressure-washing past IPX4/IPX5 seals.",
+        "Cycle the height adjuster from 1.5\" to 3.6\" to verify smooth stepper-motor travel."
+      ],
+      "heading": "Bench-Testing Battery Packs, Motors, and Water Seals",
+      "id": "battery-drivetrain-bench-checklist",
+      "paragraphs": [
+        "Lithium-ion packs are the single priciest wear item on any used mower, ranging from 40Wh units to Worx's 20V 4.0Ah (80Wh) PowerShare battery. After 400 to 600 charge cycles or three unheated garage winters, capacity typically drops 20% to 30%. Always run the mower on 3.5-inch tall fescue during inspection; a healthy pack holds steady cutting speed without premature dock returns.",
+        "Flip the chassis with the safety key removed to examine the underside. Check the spinning disc for hairline cracks, wobble in the main spindle bearing, and stripped blade-screw threads. Spin both drive wheels by hand to detect notched planetary gears, and test the charging dock's brass pins with a multimeter for stable 24V–28V DC open-circuit output before paying."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Have the seller remove the mower's serial number from their Segway, Husqvarna Automower Connect, or Worx app on the spot, then pair it to your phone. Theft-locked units become expensive paperweights without original dealer receipts.",
+        "title": "Verify Cloud Account Unbinding Before Leaving"
+      },
+      "heading": "Comparing Used Boundary-Wire Bots and RTK Models",
+      "id": "boundary-wire-vs-rtk-used-risks",
+      "paragraphs": [
+        "Pre-owned boundary-wire models like the Husqvarna Automower 115H (4G) and Worx Landroid M WR147 rarely include usable perimeter cable because buried 16-gauge copper stays in the seller's yard. Factor $75 to $140 into your budget for 500–800 feet of fresh solid-core wire, 200 plastic stakes, and waterproof gel-filled 3M Scotchlok connectors before scheduling your first weekend installation.",
+        "Used wire-free RTK systems such as the Segway Navimow i105N eliminate trenching, yet carry strict hardware dependencies. Confirm the external RTK reference antenna, mounting pole, extension cable, and dual power bricks sit in the box. Missing RTK base components or scratched vision camera lenses can stall setup for weeks while waiting on backordered manufacturer parts."
+      ]
+    },
+    {
+      "bullets": [
+        "Seller refuses a live 10-minute mowing and auto-docking demonstration on real lawn turf.",
+        "App fault logs show recurring 'Loop Signal Lost', 'Wheel Motor Overcurrent', or 'IMU Calibration' errors.",
+        "Missing power supply brick, RTK reference station, or original PIN code for chassis unlock."
+      ],
+      "heading": "All-In Used Ownership Math and Walk-Away Flags",
+      "id": "all-in-used-math-and-red-flags",
+      "paragraphs": [
+        "Never compare a used asking price directly against new MSRP without adding day-one consumables. Start with the seller's price, then add $18 for thirty 0.75mm razor blades, $85 for perimeter wire and pegs on wired platforms, $30 for rear wheel traction spikes on sloped turf, and $130 if battery telemetry shows over 350 lifetime charge cycles.",
+        "Walk away whenever total acquisition plus immediate repairs crosses 65% to 70% of current discounted Amazon street pricing. For example, paying $560 for a used Worx Landroid M WR147 that needs a $120 battery and $90 wire kit puts your spend at $770—far too close to a brand-new, warrantied machine during spring or Prime Day sales."
+      ]
+    },
+    {
+      "heading": "Timing US Seasonal Drops and Spring Commissioning",
+      "id": "seasonal-buying-windows-and-commissioning",
+      "paragraphs": [
+        "Used inventory peaks twice annually in the United States. October through November brings sharp price drops across USDA Zones 4–6 as homeowners clear garage space before frost or upgrade to newer wire-free models. A second wave hits in March and April as early adopters switch platforms; late-fall buyers regularly negotiate 15% to 25% below peak spring prices.",
+        "Once your used mower arrives home, spend 45 minutes on preventative commissioning. Flash the latest firmware, install fresh 0.75mm or 0.9mm blades, clean charging contacts with isopropyl alcohol, and start cutting at 3.2\"–3.6\" to avoid scalping crown tissue. Expect seasonal power draw near 75–110 kWh, costing just $12–$18 yearly at $0.16/kWh or $24–$35 at $0.32/kWh."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Most residential lithium-ion packs last 3 to 5 years, or 500 to 800 charge cycles, before capacity drops below 70%. A 2-year-old 40Wh to 80Wh battery typically loses 15%–25% of original runtime per charge. Plan $110–$220 for an OEM replacement pack and subtract that from your offer.",
+      "question": "How long does a used robot mower battery usually last?"
+    },
+    {
+      "answer": "The Segway Navimow i105N requires zero boundary wire, using RTK satellite and vision instead—just verify the external RTK base antenna and cables are included. A used Husqvarna Automower 115H (4G) requires perimeter cable, so budget $75–$140 for fresh 16-gauge wire, pegs, and waterproof splices.",
+      "question": "Is a used Segway Navimow i105N or Husqvarna 115H safe without boundary wire?"
+    },
+    {
+      "answer": "Both the Husqvarna Automower 115H (4G) and Segway Navimow i105N are rated up to 30% (17°) slopes, while the Worx Landroid M WR147 handles 35% (20°). Worn rear tire lugs on used units cut traction by 5%–8%, often requiring $25–$40 aftermarket wheel spikes on damp hills.",
+      "question": "Can a pre-owned robot mower climb slopes steeper than 25%?"
+    },
+    {
+      "answer": "Very little—roughly 60 to 120 kWh per season on a 0.25-acre US lawn. At the national $0.16/kWh average, charging adds $10 to $19 annually, or $20 to $38 in $0.32/kWh states like California and Massachusetts. That saves over 95% compared to $65 weekly lawn crews.",
+      "question": "How much electricity does a used robot mower cost per year?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-measure-mowable-lawn-square-footage-google-earth",
+    "robot-mower-4g-cellular-subscription-fees-explained",
+    "robot-mower-warranty-extended-protection-cost-worth-it",
+    "mammotion-luba-2-awd-vs-segway-navimow-i110n"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Husqvarna Automower 115H (4G)",
+    "Worx Landroid M WR147"
+  ],
+  "wordCount": 1193,
+  "readTimeMinutes": 6
+}

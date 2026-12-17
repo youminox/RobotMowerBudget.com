@@ -1,0 +1,168 @@
+{
+  "id": 156,
+  "type": "informational",
+  "cluster": "cost-and-roi-planning",
+  "slug": "how-to-measure-mowable-lawn-square-footage-google-earth",
+  "primaryKeyword": "how to measure mowable lawn size for a robot mower",
+  "secondaryKeywords": [
+    "how to measure mowable lawn size for a robot mower guide",
+    "acreage sizing math robot mower",
+    "us residential lawn automation",
+    "segway navimow i105n"
+  ],
+  "title": "How to Measure Exact Mowable Lawn Area (Don't Overbuy Capacity)",
+  "metaDescription": "A 0.50-acre residential lot rarely has 0.50 acres of grass. Subtract house footprint, driveway, patio, and beds in 3 minutes using Google Earth.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Acreage Sizing Math",
+  "directAnswer": "To measure mowable lawn size for a robot mower, subtract your home footprint, driveway, patio, walkways, and mulch beds from total parcel square footage using satellite mapping, then multiply by a 1.15–1.25 complexity factor. Most 0.25-acre US suburban lots (10,890 sq ft) contain only 4,200–5,500 sq ft of actual turf—saving $300–$1,300 by preventing mower oversizing.",
+  "keyTakeaways": [
+    "A 0.25-acre (10,890 sq ft) US suburban lot typically holds just 4,200–5,500 sq ft of real grass after hardscape deductions.",
+    "Multiply net turf by 1.15–1.25 when slopes exceed 20% (11°), narrow gates restrict transit, or cool-season grass surges.",
+    "Verifying 4,800 sq ft of grass lets you buy a $999 Segway Navimow i105N instead of a $1,299 i110N.",
+    "Right-sized battery duty cycles keep US electricity at $6–$18/year ($0.16/kWh) while extending pack life past four years."
+  ],
+  "comparisonTable": {
+    "caption": "US Lot Acreage vs. Net Mowable Turf & Matched Robot Mower Budget",
+    "headers": [
+      "Gross US Lot",
+      "Net Turf (sq ft)",
+      "Target (+20%)",
+      "Matched Hardware Tier",
+      "Price & 5-Yr Power"
+    ],
+    "rows": [
+      [
+        "0.15 ac (6,534 sq ft)",
+        "2,400–3,200",
+        "2,880–3,840",
+        "1/8-Acre (Segway Navimow i105N)",
+        "$999 + ~$32 (@ $0.16/kWh)"
+      ],
+      [
+        "0.25 ac (10,890 sq ft)",
+        "4,200–5,500",
+        "5,040–6,600",
+        "1/8–1/4 Acre (i105N or i110N)",
+        "$999–$1,299 + ~$45"
+      ],
+      [
+        "0.35 ac (15,246 sq ft)",
+        "7,500–9,200",
+        "9,000–11,040",
+        "1/4-Acre (Segway Navimow i110N)",
+        "$1,299 + ~$62"
+      ],
+      [
+        "0.50 ac (21,780 sq ft)",
+        "12,000–15,500",
+        "14,400–18,600",
+        "0.4–0.5 Acre RTK Tier",
+        "$1,699–$2,199 + ~$78"
+      ],
+      [
+        "1.00 ac (43,560 sq ft)",
+        "24,000–29,000",
+        "28,800–34,800",
+        "0.75-Acre AWD (LUBA 2 AWD 3000)",
+        "$2,599 + ~$95"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "When mapping confirms 4,850 sq ft of turf on a 0.25-acre lot, the $999 Segway Navimow i105N (rated to 5,382 sq ft) fits cleanly without jumping to the $1,299 i110N.",
+        "title": "The $300 Oversizing Trap"
+      },
+      "heading": "Why Deeded Acreage Overstates Mowable Turf by 45%–60%",
+      "id": "gross-parcel-vs-net-turf",
+      "paragraphs": [
+        "The costliest error in US residential lawn automation is sizing a robotic mower to your county tax parcel instead of walkable grass. A standard 0.25-acre suburban lot equals 10,890 square feet, yet a 2,100-square-foot home footprint, 850-square-foot driveway, 400-square-foot patio, and 1,600 square feet of mulch beds instantly erase nearly half that area. Subtracting sidewalks and fence setbacks leaves just 4,200 to 5,500 square feet of mowable turf.",
+        "Human lawn crews bid $55 to $85 per visit on overall lot appearance and string-trimming labor, whereas a robot mower's battery and blade disc only work on grass. Overestimating turf by 4,000 square feet pushes buyers up a hardware tier unnecessarily, wasting $300 to $1,300 upfront without improving cut quality."
+      ]
+    },
+    {
+      "bullets": [
+        "Trace front, side, and back lawns as separate closed polygons in Google Earth Pro.",
+        "Exclude gravel dog runs, AC pads, sheds, walkways, and pool decks.",
+        "Measure gates under 40 inches wide and log peak slopes with a phone clinometer."
+      ],
+      "heading": "Mapping Lawn Polygons and Ground-Truthing Canopy Shadows",
+      "id": "satellite-mapping-and-ground-truthing",
+      "paragraphs": [
+        "Open Google Earth Pro or your county GIS parcel viewer and select the polygon area tool set to square feet. Trace your front yard, side-yard strips, and backyard as separate closed polygons rather than one loop around the house. Sum those grass zones and divide by 43,560 to convert square feet into exact decimal acres.",
+        "Aerial imagery still hides one costly trap: mature oak and maple crowns obscure 15% to 25% of suburban turf borders during summer leaf-out. Before ordering hardware, walk shaded edges with a $20 measuring wheel or 100-foot fiberglass tape to confirm mulch bed curves, check gate clearances between 30 and 42 inches wide, and deduct large circular tree rings."
+      ]
+    },
+    {
+      "heading": "Acreage Sizing Math: Slopes, Zones, and Growth Buffers",
+      "id": "acreage-sizing-math-and-complexity-factors",
+      "paragraphs": [
+        "Manufacturer acreage ratings assume a flat, single-zone rectangle running 10 to 14 hours daily. Real US yards rarely cooperate, so apply this formula: Target Rated Capacity = Net Turf Sq Ft × Complexity Factor (1.15 to 1.25). Use 1.15 for open two-zone yards under 15% grade (8.5°), and 1.25 when steep banks or fragmented layouts force extra turns.",
+        "Yard geometry governs throughput just as much as square footage. A 7.1-inch single disc on the Segway Navimow i110N (2.0–3.6 inch cut) loses productive runtime dead-heading through a 34-inch gate several times daily. Slopes reaching 20% to 30% (11°–17°) also spike drive current, making 15.7-inch dual-disc AWD machines like the Mammotion LUBA 2 AWD 3000 smart on hilly mid-size parcels."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Running sprinklers three mornings weekly plus HOA quiet hours trims available mowing time by 25%. Apply the 1.25x buffer whenever watering schedules block daytime passes.",
+        "title": "Irrigation & HOA Lockouts"
+      },
+      "heading": "Battery Duty Cycles, Grass Height, and Scheduling Windows",
+      "id": "matching-turf-area-to-duty-cycles",
+      "paragraphs": [
+        "Your turf species and target cutting height directly shift real-world capacity. Warm-season Bermudagrass or Zoysia held at 1.5 to 2.2 inches creates minimal blade drag compared with thick northern tall fescue or Kentucky bluegrass cut at 3.2 to 3.8 inches. Heavy May cool-season growth typically trims effective single-charge coverage by 15% to 20%.",
+        "Running a 2.55 Ah pack—such as the i105N's 60-minute runtime and 90-minute recharge—at 95% rated capacity leaves zero margin for storms or irrigation. Targeting 70% to 85% utilization reduces daily charge cycles, protects 0.6mm–0.9mm razor-blade edges, and holds annual electricity draw to roughly 40–110 kWh ($6–$18/year at $0.16/kWh, or $14–$37/year in $0.34/kWh coastal states)."
+      ]
+    },
+    {
+      "bullets": [
+        "Under 4,500 net sq ft (<30% slope): 1/8-acre tier ($999) maximizes 5-year ROI.",
+        "4,500–9,000 net sq ft (<30% slope): 1/4-acre tier ($1,299) avoids battery overwork.",
+        "Over 12,000 sq ft or >35% grades: dual-disc AWD capacity ($2,599) earns its keep."
+      ],
+      "heading": "How Exact Lawn Sizing Improves 5-Year Automation ROI",
+      "id": "five-year-tco-impact-of-right-sizing",
+      "paragraphs": [
+        "Precision sizing locks in the fastest payback against US lawn services. At $65 per weekly visit across a 28-week season, hiring a crew costs $1,820 annually, or $9,100 over five years. Matching a $999 Segway Navimow i105N to 4,600 square feet of verified turf recovers its cost in roughly seven months, whereas overbuying a $2,599 LUBA 2 AWD 3000 delays breakeven by over a full season.",
+        "Five-year ownership budgets still require consumables regardless of mower class. Set aside $25 to $40 yearly for 0.75mm replacement blade packs and $150 to $280 for one lithium-ion battery swap in year four or five. Keeping workload within the 70%–85% sweet spot extends battery health and reduces drive-gearbox stress."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No—add a 15% to 25% complexity buffer above your measured net turf. A mower rated for 5,382 sq ft like the Segway Navimow i105N performs best on 4,000 to 4,600 sq ft of real grass, leaving margin for rain delays, sprinkler lockouts, and May growth surges.",
+      "question": "Should I buy a robot mower rated for my exact measured square footage?"
+    },
+    {
+      "answer": "Trace open turf in Google Earth Pro first, then walk shaded edges with a $20 measuring wheel or 100-foot tape along tree drip lines. Subtract circular mulch rings around mature oaks or maples using π × r², which usually removes 50 to 150 sq ft per tree.",
+      "question": "How do I measure mowable lawn size under dense tree cover?"
+    },
+    {
+      "answer": "Yes. Grades above 20% (11°) increase wheel-motor draw and slow turns, trimming daily coverage by 15% to 30%. Front-wheel-drive units cap near 30% slope; if banks reach 35% to 80%, an all-wheel-drive model like the Mammotion LUBA 2 AWD 3000 is needed regardless of modest area.",
+      "question": "Do steep yard slopes reduce a robotic mower's effective acreage capacity?"
+    },
+    {
+      "answer": "Most residential robot mowers use just 40 to 110 kWh per season depending on turf size and climate. At the US average of $0.16/kWh, annual charging costs $6.40 to $17.60—or $13.60 to $37.40 in $0.34/kWh states. Right-sizing curbs unnecessary top-off cycles and protects battery longevity.",
+      "question": "How much electricity does a properly sized robot mower use annually?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-robot-mowers-to-replace-weekly-lawn-service",
+    "annual-robot-lawn-mower-maintenance-cost-breakdown",
+    "robot-lawn-mower-battery-lifespan-replacement-cost",
+    "best-rtk-antenna-roof-wall-pole-mounts"
+  ],
+  "amazonBrandsModels": [
+    "Segway Navimow i105N",
+    "Segway Navimow i110N",
+    "Mammotion LUBA 2 AWD 3000"
+  ],
+  "wordCount": 1207,
+  "readTimeMinutes": 6
+}

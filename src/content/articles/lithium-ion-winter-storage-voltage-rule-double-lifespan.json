@@ -1,0 +1,169 @@
+{
+  "id": 144,
+  "type": "informational",
+  "cluster": "maintenance-and-troubleshooting",
+  "slug": "lithium-ion-winter-storage-voltage-rule-double-lifespan",
+  "primaryKeyword": "best battery charge percentage for winter storage robot mower",
+  "secondaryKeywords": [
+    "best battery charge percentage for winter storage robot mower guide",
+    "battery chemistry care robot mower",
+    "us residential lawn automation",
+    "worx wa3578 20v 4.0ah powershare battery"
+  ],
+  "title": "The 50%–75% Lithium-Ion Winter Charge Rule (Double Pack Life)",
+  "metaDescription": "Why leaving a mower dead at 0% or plugged in at 100% in an unheated garage ruins cells by March—exact mid-winter top-up check protocol.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Battery Chemistry Care",
+  "directAnswer": "The best battery charge percentage for winter storage on a robot mower is 50% to 75% State of Charge (3.75V–3.95V per cell), stored indoors between 40°F and 68°F. Keeping packs at 100% on a powered dock accelerates cathode oxidation, cutting lifespan from 5–6 US mowing seasons to 2–3 and adding $70–$210 in premature replacement costs.",
+  "keyTakeaways": [
+    "Store packs at 50%–75% State of Charge (18.75V–19.75V on 5-cell packs) to halve winter calendar aging.",
+    "Keep batteries indoors at 40°F–68°F; freezing garages risk electrolyte breakdown and permanent BMS under-voltage lockouts.",
+    "Proper battery chemistry care robot mower habits prevent early $70–$185 Worx WA3578 or Husqvarna pack swaps.",
+    "Unplugging the dock saves 15–36 kWh ($3–$12 at $0.16/kWh) and eliminates continuous 4.20V float-heat stress."
+  ],
+  "comparisonTable": {
+    "caption": "5-Month Off-Season Lithium-Ion Storage Regimes: Capacity Fade & 5-Year US Pack Cost",
+    "headers": [
+      "Storage State & Environment",
+      "Resting Cell Voltage",
+      "5-Month Permanent Fade",
+      "Expected Pack Lifespan",
+      "5-Year US Pack Cost"
+    ],
+    "rows": [
+      [
+        "50%–75% SoC, Indoors (50°F–65°F)",
+        "3.75V–3.95V / cell",
+        "1%–2% loss",
+        "5–6 seasons (800+ cycles)",
+        "$70–$185 (1 pack)"
+      ],
+      [
+        "100% SoC, Indoors (68°F–75°F)",
+        "4.15V–4.20V / cell",
+        "8%–12% loss",
+        "3 seasons",
+        "$140–$370 (2 packs)"
+      ],
+      [
+        "100% SoC, Powered Dock (Garage)",
+        "4.20V continuous",
+        "15%–20% loss",
+        "2–2.5 seasons",
+        "$210–$555 (3 packs)"
+      ],
+      [
+        "<15% SoC, Unheated Shed (15°F)",
+        "<3.20V (lockout risk)",
+        "25%–100% (brick risk)",
+        "1–2 seasons",
+        "$210–$555 (3 packs)"
+      ],
+      [
+        "50%–75% SoC, Basement (45°F)",
+        "3.75V–3.90V / cell",
+        "<1% loss",
+        "6+ seasons",
+        "$70–$185 (1 pack)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "For 5S packs (Worx 20V Max or Husqvarna 18.5V), target 18.75V–19.75V after resting 30 minutes off the charger. For 7S (25.2V–28V) or 10S (36V) packs, aim for 26.25V–27.65V or 37.5V–39.5V.",
+        "title": "Target Open-Circuit Voltage Before Storage"
+      },
+      "heading": "Why 50%–75% State of Charge Stops Winter Cell Decay",
+      "id": "electrochemistry-behind-50-75-rule",
+      "paragraphs": [
+        "Most US residential robot mowers use 5-series (5S) lithium-ion NMC or NCA packs rated at 18.5V nominal or 20V max. At 100% State of Charge (4.20V per cell), lithium ions vacate the cathode completely, raising internal chemical stress. Over five dormant months, full voltage drives electrolyte oxidation and thickens the Solid Electrolyte Interphase (SEI) layer, spiking internal resistance permanently.",
+        "Draining cells near 0% triggers the opposite failure: anode copper current collectors begin dissolving once voltage drops below 2.50V. Holding 50% to 75% capacity keeps cells in a stable 3.75V–3.95V equilibrium. Consistent battery chemistry care limits winter calendar fade to 1%–2% instead of the 15%–20% capacity loss seen on powered docks."
+      ]
+    },
+    {
+      "heading": "5-Year TCO Math: Protecting Your Pack vs. Buying Replacements",
+      "id": "five-year-tco-worx-husqvarna",
+      "paragraphs": [
+        "Across US residential lawn automation budgets, battery swaps represent the largest recurring hardware expense after 0.6mm–0.9mm razor blade kits. A genuine Worx WA3578 20V 4.0Ah PowerShare Battery (80Wh) costs $69–$85 on Amazon, while a Husqvarna 18.5V Genuine Automower Replacement Battery (58Wh–92Wh) runs $145–$185. Poor off-season habits halve cell longevity, turning one 5-year battery into three purchases.",
+        "Unplugging the base station also trims standby electricity waste. A live dock pulls 4W–10W keeping perimeter loop boards and trickle chargers energized—consuming 15–36 kWh over five off-season months. Across US utility rates of $0.11–$0.34/kWh ($0.16/kWh average), that wastes $3–$12 yearly for zero mowing while steady float warmth degrades cells before spring."
+      ]
+    },
+    {
+      "bullets": [
+        "Northern US zones: Pull removable packs or the entire mower indoors before nighttime lows hit 35°F.",
+        "Southern US zones: Avoid uninsulated sheds or attics where afternoon heat climbs past 80°F.",
+        "Keep relative humidity below 70% to prevent corrosion on brass charging paddles and BMS pins.",
+        "Place packs on wood or plastic shelves rather than cold, damp concrete garage slabs."
+      ],
+      "heading": "Garage vs. Basement: Temperature Rules Across US Climate Zones",
+      "id": "temperature-windows-frost-zones",
+      "paragraphs": [
+        "Storage temperature determines whether a 60% charge survives winter intact. In Northern Midwest, Mountain, and Northeast states, unheated garages routinely fall to 0°F–25°F. While moderate chill slows self-discharge, deep freezes spike internal impedance, and attempting any top-up charge below 32°F plates metallic lithium onto the anode—permanently ruining capacity and creating short-circuit risks.",
+        "Southern homeowners face the reverse hazard: metal sheds in Texas, Arizona, or Florida frequently exceed 90°F during late-autumn warm spells, doubling chemical aging for every 18°F rise above 68°F. The sweet spot sits between 40°F and 68°F inside a dry basement, utility closet, or laundry room away from furnace vents."
+      ]
+    },
+    {
+      "bullets": [
+        "Scrub wet grass and mud from charging strips, wheel axles, and blade discs before storage.",
+        "Set a 60-day calendar reminder in January to inspect LED bars or resting voltage.",
+        "Top up for 15–20 minutes only if resting charge dips below 40% (18.4V on 5S packs).",
+        "Charge to 100% at room temperature 24 hours before your first spring mowing pass."
+      ],
+      "heading": "The 20-Minute Autumn Shutdown and Mid-Winter Checkup",
+      "id": "step-by-step-winterization-protocol",
+      "paragraphs": [
+        "Follow a repeatable best battery charge percentage for winter storage robot mower guide right after your final autumn trim at a 2.5-inch to 3.5-inch turf height. Let the mower run until onboard LEDs or the app report 55%–65% capacity, then switch off the main breaker. Never run the pack dead just to drain it, as deep cycles strain aging cells.",
+        "Slide out external batteries like the Worx WA3578 20V 4.0Ah PowerShare Battery for indoor storage while leaving the cleaned chassis in a dry garage. For sealed-chassis units housing a Husqvarna 18.5V Genuine Automower Replacement Battery, bring the entire cleaned mower indoors or verify the hard mechanical power switch disconnects internal electronics completely."
+      ]
+    },
+    {
+      "callout": {
+        "body": "If a mower sat in a 25°F garage, never plug it straight into a wall charger. Let the pack acclimate indoors at 60°F–68°F for 12 hours so condensation dries and cell cores warm above 41°F.",
+        "title": "Acclimate Cold Packs 12 Hours Before Charging"
+      },
+      "heading": "Preventing BMS Deep-Discharge Lockout and Spring Fault Codes",
+      "id": "diagnosing-bms-lockout-self-discharge",
+      "paragraphs": [
+        "Every lithium-ion mower pack houses a Battery Management System (BMS) that draws small quiescent current—roughly 0.5%–2% per month when removed, or up to 8% monthly inside a standby chassis. Over five months, a pack stored at 25% inside an unswitched mower can sink below the 15.0V threshold (3.0V/cell) on a 5S battery.",
+        "Once any cell group drops below the manufacturer cutoff (typically 2.5V–2.8V), the BMS latches into permanent lockout to block unsafe recharging. Homeowners see spring \"Battery Empty\", \"Temp Fault\", or \"Charging Current\" errors and blame the dock, when a $70–$185 replacement pack is now required because standard chargers cannot wake bricked BMS boards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Aim for 50% to 75% State of Charge, centered near 60% (3.80V–3.90V per lithium-ion cell). This midrange state minimizes high-voltage cathode oxidation and prevents deep-discharge copper dissolution over five dormant months, routinely extending pack life to 5–6 US mowing seasons instead of 2–3.",
+      "question": "What is the best battery charge percentage for winter storage on a robot mower?"
+    },
+    {
+      "answer": "No. Leaving a mower docked and powered all winter holds cells continuously near 4.20V while wasting 15–36 kWh of standby power ($3–$12 at typical US rates). Unplug the base station transformer, bring the power supply indoors, and store the battery at 50%–75% charge.",
+      "question": "Should I leave my robot mower on the charging dock all winter?"
+    },
+    {
+      "answer": "You can store the Worx Landroid chassis in a dry garage, but bring the removable Worx WA3578 20V 4.0Ah PowerShare Battery indoors. Unheated northern garages drop well below freezing, straining cold cells and risking permanent lithium plating if anyone slots the frozen pack onto a charger.",
+      "question": "Can I store a Worx WA3578 20V 4.0Ah PowerShare Battery in an unheated garage?"
+    },
+    {
+      "answer": "With consistent 50%–75% winter storage at 45°F–65°F and one mid-winter check, a Husqvarna 18.5V Genuine Automower Replacement Battery typically delivers 4 to 6 full US mowing seasons (roughly 1,500–2,000 mowing hours) before capacity drops below 80% and noticeably shortens daily cutting cycles.",
+      "question": "How long does a Husqvarna 18.5V Genuine Automower Replacement Battery last with winter care?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-often-to-replace-robot-lawn-mower-blades",
+    "fall-winterization-and-battery-storage-checklist",
+    "how-to-find-and-repair-broken-boundary-wire",
+    "best-camera-vision-robot-lawn-mowers"
+  ],
+  "amazonBrandsModels": [
+    "Worx WA3578 20V 4.0Ah PowerShare Battery",
+    "Husqvarna 18.5V Genuine Automower Replacement Battery"
+  ],
+  "wordCount": 1212,
+  "readTimeMinutes": 6
+}
