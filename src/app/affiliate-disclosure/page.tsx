@@ -26,7 +26,7 @@ export default function AffiliateDisclosurePage() {
         </p>
 
         <p>
-          All outbound commercial links to Amazon are strictly marked with <code>rel=&quot;nofollow sponsored&quot;</code> in compliance with Google Search Essentials and Federal Trade Commission (FTC) endorsement guidelines. Affiliate commissions never influence our Total Cost of Ownership math, model comparisons, or honest trade-offs.
+          All outbound commercial links to Amazon are clearly disclosed as affiliate links in compliance with Federal Trade Commission (FTC) endorsement guidelines. Affiliate commissions never influence our Total Cost of Ownership math, model comparisons, or honest trade-offs.
         </p>
 
         <p>
