@@ -37,6 +37,7 @@ export async function GET(
         priority: "0.85",
       })),
       { loc: `${SITE_URL}/about/`, lastmod: LAUNCH_DATE_ISO, priority: "0.5" },
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: LAUNCH_DATE_ISO, priority: "0.6" },
       { loc: `${SITE_URL}/affiliate-disclosure/`, lastmod: LAUNCH_DATE_ISO, priority: "0.4" },
       { loc: `${SITE_URL}/privacy-policy/`, lastmod: LAUNCH_DATE_ISO, priority: "0.3" },
       { loc: `${SITE_URL}/terms-of-service/`, lastmod: LAUNCH_DATE_ISO, priority: "0.3" },
