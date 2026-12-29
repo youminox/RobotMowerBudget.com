@@ -15,6 +15,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ClientEffects from "@/components/ClientEffects";
 import ChatWidget from "@/components/ChatWidget";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
@@ -129,6 +130,7 @@ export default function RootLayout({
         <Footer />
         <ClientEffects />
         <ChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
